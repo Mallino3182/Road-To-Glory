@@ -1,5 +1,5 @@
 /* RTG app shell. Never cache or alter browser save data. Network-first navigation prevents stale releases. */
-const CACHE='rtg-pwa-0613-v1';
+const CACHE='rtg-pwa-0614-v1';
 const ROOT=new URL('./',self.location.href);
 const INDEX=new URL('index.html',ROOT).href;
 const ASSETS=['manifest.webmanifest','rtg-icon.svg','rtg-icon-180.png','rtg-icon-192.png','rtg-icon-512.png'].map(p=>new URL(p,ROOT).href);
