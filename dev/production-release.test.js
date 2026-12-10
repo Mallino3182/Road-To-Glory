@@ -3,7 +3,7 @@ const fs=require("node:fs"),assert=require("node:assert/strict"),path=require("n
 const root=path.join(__dirname,".."),read=p=>fs.readFileSync(path.join(root,p),"utf8");
 const s=read("index.html"),legacy=read("legacy-v0.6.18.html"),sw=read("sw.js");
 for(const m of s.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g))new Function(m[1]);new Function(sw);
-assert(s.includes("<title>RTG | Road to Glory v0.7.7</title>"));assert(s.includes("const STORE='rtg-v070-save'"));assert(legacy.includes("const STORE='rtg-v060-save'"));assert(s.includes("legacy-v0.6.18.html"));assert(s.includes("(function install71()"));
+assert(s.includes("<title>RTG | Road to Glory v0.7.8</title>"));assert(s.includes("const STORE='rtg-v070-save'"));assert(legacy.includes("const STORE='rtg-v060-save'"));assert(s.includes("legacy-v0.6.18.html"));assert(s.includes("(function install71()"));
 const data=JSON.parse(read("assets/portraits/index.json"));for(const a of data.entries)if(a.local){const p=path.resolve(root,a.local);assert(p.startsWith(path.resolve(root,"assets/portraits")+path.sep));const bytes=fs.readFileSync(p);assert(bytes.subarray(0,4).toString()==="RIFF"&&bytes.subarray(8,12).toString()==="WEBP");if(a.sha256)assert.equal(require("node:crypto").createHash("sha256").update(bytes).digest("hex"),a.sha256)}
 const fake=new Map([["rtg-v060-save","legacy"],["rtg07-synergy-preview-save",JSON.stringify({version:"0.6.3",S:{coachMode07:true},roster:Array(5).fill(null)})]]);const mig=[...s.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].find(m=>m[1].includes("function migrateRTG070"));assert(mig);new Function("localStorage",mig[1])({getItem:k=>fake.get(k)??null,setItem:(k,v)=>fake.set(k,v)});assert.equal(fake.get("rtg-v060-save"),"legacy");assert.equal(fake.get("rtg-v070-save"),fake.get("rtg07-synergy-preview-save"));
 console.log("Production HTML, legacy storage, and "+data.entries.filter(a=>a.local).length+" WebP hashes verified.");
@@ -51,3 +51,18 @@ assert(desktop16.includes('repeat(auto-fill,minmax(clamp(88px,5.6vw,144px),1fr))
 assert(desktop16.includes('repeat(auto-fill,minmax(clamp(158px,10vw,220px),1fr))'));
 assert([...desktop16.matchAll(/^([^\n{}]+)\{/gm)].filter(m=>!m[1].startsWith('@')).every(m=>m[1].split(',').every(x=>x.trim().startsWith('html:not(.mobile63)'))));
 console.log('Fluid desktop width, adaptive grids and mobile preview isolation verified.');
+
+const comfort17=s.match(/<style id="desktopComfort17">([\s\S]*?)<\/style>/)[1];
+assert(comfort17.includes('@media(min-width:701px)'));
+assert([...comfort17.matchAll(/^([^\n{}]+)\{/gm)].filter(m=>!m[1].startsWith('@')).every(m=>m[1].split(',').every(x=>x.trim().startsWith('html:not(.mobile63)'))));
+assert(comfort17.includes('grid-template-rows:18px var(--draftCard17) var(--draftCard17)'));
+assert(comfort17.includes('grid-template-columns:repeat(6,minmax(0,1fr))'));
+assert(comfort17.includes('@media(min-width:701px) and (max-width:900px)'));
+const cap17=(min,v,max)=>Math.min(max,Math.max(min,v));
+for(const w of [768,900,1024,1366,1920,2560,3440]){
+ const h=cap17(50,w*.03,64),icon=cap17(32,w*.0215,46),market=cap17(43,w*.027,56);
+ assert(h>=50&&h<=64&&icon+8<=h&&market>=43&&market<=56);
+ const available=w-2*cap17(12,w*.0115,32)-64;
+ assert((available-8*4)/5>=100);
+}
+console.log('Desktop draft/market responsive size bounds, six-slot grid and mobile isolation verified.');
