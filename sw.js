@@ -2,7 +2,7 @@
 const ROOT=new URL("./",self.location.href);
 const INDEX=new URL("index.html",ROOT).href;
 const MANIFEST=new URL("assets/portraits/index.json",ROOT).href;
-const CACHE="rtg-pwa-0707-v1",LOCAL_CACHE="rtg-local-portraits-v2",META_CACHE="rtg-portrait-manifest-v1";
+const CACHE="rtg-pwa-0708-v1",LOCAL_CACHE="rtg-local-portraits-v2",META_CACHE="rtg-portrait-manifest-v1";
 const REMOTE_PREFIX="rtg-portraits-v3-",WEEK=7*86400000,LOCAL_LIMIT=1500;
 const REMOTE_HOSTS=new Set(["upload.wikimedia.org","yt3.ggpht.com","yt3.googleusercontent.com","static.wikia.nocookie.net","static.lolesports.com","images.loldle.net","lol.fandom.com","image.ajunews.com","static.invenglobal.com","static.inven.co.kr","images.squarespace-cdn.com","cdn.oneesports.vn","liquipedia.net","image.xportsnews.com","moegirl.uk","news.nateimg.co.kr","kprofiles.com"]);
 const ASSETS=["manifest.webmanifest","rtg-icon.svg","rtg-icon-180.png","rtg-icon-192.png","rtg-icon-512.png"].map(p=>new URL(p,ROOT).href);
