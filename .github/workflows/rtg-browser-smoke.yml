@@ -1,4 +1,4 @@
-name: RTG browser smoke test (v0.6.16)
+name: RTG browser smoke test (v0.6.17)
 on:
   push:
     branches: ['qa/browser-smoke-0616']
@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/upload-artifact@v4
         with:
-          name: rtg-local-browser-source-0616
+          name: rtg-local-browser-source-0617
           path: |
             index.html
             sw.js
@@ -33,6 +33,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: rtg-browser-qa-0616
+          name: rtg-browser-qa-0617
           path: qa-results/
           retention-days: 7
