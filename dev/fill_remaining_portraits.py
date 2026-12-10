@@ -125,9 +125,142 @@ def score(c,t):
     yr=c.get("year")
     distance=min((abs(yr-x["year"]) for x in t["cards"]),default=0) if yr else 100
     return (not matching_team(c["file"],t["cards"]),distance,not c.get("roleEvidence"),c["url"])
+
+# Second independent source: the public Commons person categories, not guessed
+# CDN paths. Exact category membership, named single-person image, role and
+# license validation must all pass before a file may be assigned.
+from PIL import Image
+import import_portraits as licensed
+from threading import Lock
+COMMONS_LOCK=Lock()
+COMMONS_CATS=None
+COMMONS_PARENTS=("League of Legends players","League of Legends coaches","League of Legends commentators")
+COMMONS_ALIASES={"전용준":["Jeon Yong-jun"],"illuSioN":["Illusion"],"Kkramer":["Kramer"],"Crumbz":["Crumbzz"],"CptJack":["Cpt Jack"],"IWDominate":["IWillDominate"]}
+MULTI=re.compile(r"\b(?:and|with|versus|vs\.?|group|team photo|roster|lineup|collage)\b|&",re.I)
+def exact_word(value,needle):
+    # Do not allow Shy to match TheShy, or Cain to match a longer name.
+    return bool(re.search(r"(?<![^\W_])"+re.escape(needle).replace(r"\ ",r"[\s_-]+")+r"(?![^\W_])",value,re.I))
+def commons_session():
+    s=requests.Session();s.headers["User-Agent"]=licensed.USER_AGENT
+    return s
+def category_members(session,cat,kind):
+    params={"action":"query","format":"json","formatversion":2,"list":"categorymembers","cmtitle":"Category:"+cat,"cmtype":kind,"cmlimit":"500","maxlag":"5"}
+    out=[]
+    for _ in range(5):
+        data=licensed.api_json(session,params);out.extend(data.get("query",{}).get("categorymembers",[]))
+        if not data.get("continue"):return out
+        params.update(data["continue"])
+    raise ValueError("category scan incomplete")
+def commons_categories():
+    global COMMONS_CATS
+    with COMMONS_LOCK:
+        if COMMONS_CATS is not None:return COMMONS_CATS
+        result=defaultdict(set)
+        with commons_session() as session:
+            for parent in COMMONS_PARENTS:
+                for m in category_members(session,parent,"subcat"):
+                    title=m["title"].removeprefix("Category:")
+                    # Only plain identity or explicit esports occupation suffixes.
+                    base=re.sub(r"\s+\((?:gamer|commentator|League of Legends player|esports player|esports coach)(?:, born \d{4})?\)$","",title,flags=re.I)
+                    result[norm(base)].add(title)
+        COMMONS_CATS=result
+        return result
+def commons_collect(t,existing_hashes,existing_urls):
+    aliases=[t["name"],*COMMONS_ALIASES.get(t["name"],[]),*[p.split(" (")[0] for p in t["pages"]]]
+    catset=set()
+    for alias in aliases:catset.update(commons_categories().get(norm(alias),set()))
+    if len(catset)!=1:return None
+    cat=next(iter(catset))
+    # Distinct Chinese and Argentinian Ackerman cards require explicit team
+    # scope and must never share a category by case-insensitive nickname.
+    if norm(t["name"])=="ackerman":return None
+    other="player" if t["role"]=="coach" else "coach"
+    with commons_session() as session:
+        candidates=[]
+        for m in category_members(session,cat,"file"):
+            title=m["title"].removeprefix("File:")
+            if not re.search(r"\.(?:jpe?g|png|webp)$",title,re.I) or BAD.search(title) or MULTI.search(title):continue
+            if not any(exact_word(title,a) for a in aliases):continue
+            yr=year_from(title)
+            # For coaches who previously played, require an explicit coach /
+            # commentator label or a named image from their coaching period.
+            if t["role"]=="coach":
+                if not (ROLE.search(title) or (yr and t.get("minYear") and yr>=t["minYear"])):continue
+            elif ROLE.search(title):continue
+            # Reapered was already coaching from 2015; don't use those
+            # portraits for his historical playing cards.
+            if t["role"]=="player" and norm(t["name"])=="reapered" and (not yr or yr>=2015):continue
+            candidates.append((title,yr))
+        candidates.sort(key=lambda x:(not bool(ROLE.search(x[0])) if t["role"]=="coach" else False,min((abs(x[1]-c["year"]) for c in t["cards"] if c.get("year")),default=0) if x[1] else 100,len(x[0]),x[0]))
+        for title,yr in candidates[:5]:
+            try:
+                info,author,lic,license_url=licensed.lookup(session,{"file":title})
+                if info["url"] in existing_urls.get(other,set()):continue
+                # Prefer a portrait rather than a full stage/group scene.
+                w,h=info["width"],info["height"]
+                if w>h*1.35:continue
+                raw=licensed.download(session,info["url"])
+                data,size=licensed.make_webp(raw)
+                sha=hashlib.sha256(data).hexdigest()
+                if sha in existing_hashes.get(other,set()):continue
+                slug=hashlib.sha256((t["role"]+"|"+t["name"]+"|"+title).encode()).hexdigest()[:16]
+                path=ASSETS/t["role"]/("commons-"+slug+".webp")
+                path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(data)
+                a={"role":t["role"],"name":t["name"],"year":yr,"local":"./"+path.relative_to(ROOT).as_posix(),"remote":info["url"],"source":info["descriptionurl"],"credit":author+" · "+lic+" · WebP resized","licenseUrl":license_url,"bytes":len(data),"dimensions":size,"sha256":sha,"identityEvidence":"Exact esports person category and named individual image; license checked","identityCategory":cat}
+                if t["role"]=="player" and t.get("ambiguous"):
+                    a["cardScope"]=[{"team":c["team"],"region":c["region"],"year":c["year"]} for c in t["cards"]]
+                return a
+            except (requests.RequestException,ValueError,OSError,KeyError,TypeError):continue
+    return None
+def fandom_gallery(t):
+    # Use the exact person page's linked image list as a separate public
+    # metadata source when the Cargo table has no suitable headshot.
+    out=[]
+    for title in dict.fromkeys(t["pages"]):
+        with wiki_limit:
+            data=get(FANDOM,{"action":"query","format":"json","formatversion":"2","titles":title,"prop":"images","imlimit":"500"}).json()
+        if data.get("error"):raise ValueError(str(data["error"])[:180])
+        pages=data.get("query",{}).get("pages",[])
+        if len(pages)!=1 or pages[0].get("missing") or norm(pages[0].get("title",""))!=norm(title):continue
+        for im in pages[0].get("images",[]):
+            f=im["title"].removeprefix("File:")
+            if BAD.search(f) or MULTI.search(f) or not re.search(r"\.(?:png|jpe?g|webp)$",f,re.I):continue
+            if not any(exact_word(f,p.split(" (")[0]) for p in [t["name"],*t["pages"]]):continue
+            yr=year_from(f)
+            # Require the year/team/role metadata of a roster headshot;
+            # never pick unrelated logos or generic images from the page.
+            if not (yr or matching_team(f,t["cards"]) or ROLE.search(f)):continue
+            f=f.replace(" ","_");h=hashlib.md5(f.encode()).hexdigest()
+            url="https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/"+h[0]+"/"+h[:2]+"/"+quote(f,safe="")+"/revision/latest"
+            source="https://lol.fandom.com/wiki/"+quote(title.replace(" ","_"),safe="()_")
+            c=scoped(t,{"url":url,"file":f,"year":yr,"source":source,"credit":"Leaguepedia 개인 페이지 갤러리","context":title,"roleEvidence":bool(ROLE.search(f))})
+            if c:out.append(c)
+        if out:break
+    return out
+def audit_local(entries):
+    valid=[];invalid=[]
+    for a in entries:
+        if not a.get("local"):continue
+        try:
+            p=ROOT/a["local"].removeprefix("./")
+            if not p.is_file() or not p.resolve().is_relative_to(ASSETS.resolve()):raise ValueError("missing or invalid path")
+            raw=p.read_bytes()
+            if a.get("sha256") and hashlib.sha256(raw).hexdigest()!=a["sha256"]:raise ValueError("sha256 mismatch")
+            with Image.open(p) as im:
+                if im.format!="WEBP" or min(im.size)<48:raise ValueError("invalid portrait format or dimensions")
+                im.load()
+            valid.append(a)
+        except (ValueError,OSError,KeyError) as e:
+            invalid.append({"role":a.get("role"),"name":a.get("name"),"local":a.get("local"),"reason":str(e)[:180]})
+    return valid,invalid
+
 def wiki_collect(t,existing_hashes,existing_urls):
     errors=[]; candidates=[]
-    for provider in (fandom,liquid):
+    try:
+        a=commons_collect(t,existing_hashes,existing_urls)
+        if a:return a,{"role":t["role"],"name":t["name"],"status":"imported","source":a["source"],"year":a.get("year")}
+    except (requests.RequestException,ValueError,OSError,KeyError,TypeError) as e:errors.append({"provider":"commons","reason":str(e)[:180]})
+    for provider in (fandom,fandom_gallery,liquid):
         try:candidates.extend(provider(t))
         except (requests.RequestException,ValueError,KeyError,TypeError) as e:errors.append({"provider":provider.__name__,"reason":str(e)[:180]})
         if candidates:break
@@ -172,7 +305,8 @@ def main():
     p=ASSETS/"index.json";idx=json.loads(p.read_text(encoding="utf-8"))
     config=json.loads((ASSETS/"remaining-portrait-targets.json").read_text(encoding="utf-8"))
     existing=idx["entries"]
-    present={(a["role"],a["name"].casefold()) for a in existing if a.get("local")}
+    valid_before,invalid_before=audit_local(existing)
+    present={(a["role"],a["name"].casefold()) for a in valid_before}
     hashes=defaultdict(set);urls=defaultdict(set)
     for a in existing:
         if a.get("sha256"):hashes[a["role"]].add(a["sha256"])
@@ -200,7 +334,7 @@ def main():
         if a.get("profile") and a.get("source"):used_source.add(a["source"])
         seen.add(key);accepted.append(a)
     idx["entries"].extend(accepted)
-    local=[a for a in idx["entries"] if a.get("local")]
+    local,invalid=audit_local(idx["entries"])
     by=defaultdict(list)
     for a in local:by[(a["role"],a["name"].casefold())].append(a)
     def player_ok(c):
@@ -208,6 +342,10 @@ def main():
             if name and any(matches_card(a,c) for a in by.get(("player",name.casefold()),[])):return True
         return False
     result={"importedLocal":len(local),"newLocal":sum(bool(a.get("local")) for a in accepted),"newRemote":sum(not a.get("local") for a in accepted),"localBytes":sum(a["bytes"] for a in local),"playerCards":len(config["playerCards"]),"playerCardsWithLocal":sum(player_ok(c) for c in config["playerCards"]),"coachCards":len(config["coachCards"]),"coachCardsWithLocal":sum(c["name"]=="Mallino" or bool(by.get(("coach",c["name"].casefold()))) for c in config["coachCards"]),"linkedProfiles":sum(not a.get("local") and bool(a.get("remote")) for a in idx["entries"])}
+    result["invalidLocal"]=len(invalid)
+    result["invalidFiles"]=invalid
+    result["remainingPlayerCards"]=[c for c in config["playerCards"] if not player_ok(c)]
+    result["remainingCoachCards"]=[c for c in config["coachCards"] if c["name"]!="Mallino" and not by.get(("coach",c["name"].casefold()))]
     p.write_text(json.dumps(idx,ensure_ascii=False,separators=(",",":"))+"\n",encoding="utf-8")
     (ASSETS/"coverage-report.json").write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     (ASSETS/"remaining-portrait-report.json").write_text(json.dumps({**result,"accepted":[{"role":a["role"],"name":a["name"],"source":a.get("source"),"local":a.get("local")} for a in accepted],"results":sorted(report,key=lambda r:(r["role"],r["name"].casefold()))},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
