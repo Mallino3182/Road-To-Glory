@@ -1,0 +1,692 @@
+{
+  "targets": 130,
+  "imported": 30,
+  "totalLocal": 1137,
+  "results": [
+    {
+      "name": "Acorn",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Bang",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/9d4f299325b38f9183bdb90b8849d912",
+      "channelTitle": "뱅"
+    },
+    {
+      "name": "Bengi",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Cain",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "CaptainFlowers",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Chashao",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "CorGi",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "CuVee",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Daeny",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "DanDy",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Deficio",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Despa1r",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Dian",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Dobby 도비",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Dopa",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/c847a58a1599988f6154446c75366523",
+      "channelTitle": "도파"
+    },
+    {
+      "name": "Duffman",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Dylan Falco",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Easyhoon",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Flame",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/8b3e8e3a13201cff0836c69cfab62f45",
+      "channelTitle": "플레임"
+    },
+    {
+      "name": "Fury",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "GBM",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "GrabbZ",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Heart",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Helper",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Hirai",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Homme",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Huni",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "IWDominate",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "InSec",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/47c49bff55111a6cfd30bb299e9d2e5d",
+      "channelTitle": "인섹"
+    },
+    {
+      "name": "Jatt",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "KenZhu",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Khan",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Kkramer",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "LS",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Locodoco",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Mac",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Mafa",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Maokai",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Mata",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Minit",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Mithy",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Moment",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Mowgli",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Museong",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "NoFe",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/f20881fce506174330ecb58342c4c70d",
+      "channelTitle": "노페"
+    },
+    {
+      "name": "OnAir",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Peter Dun",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "PoohManDu",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "PraY",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "RapidStar",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Reapered",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Reignover",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Roach",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Ryu",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Score",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Shine",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Shy",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Sky",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Sonstar",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Tabe",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "WarHorse",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "YamatoCannon",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "YoungBuck",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "Zaboutine",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "cCarter",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "cvMax",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "감스트",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "강퀴",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "검을뽑아라",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "과로사",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "괴물쥐",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/c7ded8ea6b0605d3c78e18650d2df83b",
+      "channelTitle": "괴물쥐"
+    },
+    {
+      "name": "김도",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "김민교",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "김뿡",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/17f0cfcba4ff608de5eabb5110d134d0",
+      "channelTitle": "김뿡"
+    },
+    {
+      "name": "김성회",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "김진우",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "꽃핀",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/a86031fdfeb1b223ad1172cf6ba4b94e",
+      "channelTitle": "꽃핀"
+    },
+    {
+      "name": "남봉",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/ac6a03808bffbe58b3bfb0e25271836e",
+      "channelTitle": "남봉"
+    },
+    {
+      "name": "녹두로",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/6e06f5e1907f17eff543abd06cb62891",
+      "channelTitle": "녹두로"
+    },
+    {
+      "name": "다주",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/bdc57cc4217173f0e89f63fba2f1c6e5",
+      "channelTitle": "다주"
+    },
+    {
+      "name": "담유이",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/b82e8bc2505e37156b2d1140ba1fc05c",
+      "channelTitle": "담유이"
+    },
+    {
+      "name": "디디디용",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/798e100206987b59805cfb75f927e965",
+      "channelTitle": "디디디용"
+    },
+    {
+      "name": "따효니",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/0dad8baf12a436f722faa8e5001c5011",
+      "channelTitle": "따효니"
+    },
+    {
+      "name": "땅우양",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "랄로",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/3497a9a7221cc3ee5d3f95991d9f95e9",
+      "channelTitle": "랄로"
+    },
+    {
+      "name": "롤 사관학교",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "롤교매누이",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "롤데리아",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "롤모델",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "롤박사 해도리",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "롤읽남",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "롤한입",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "룩삼",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/8803cee946a9e610a76fbdee98d98c61",
+      "channelTitle": "룩삼"
+    },
+    {
+      "name": "릴카",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/4d0b7d3f825ea982b95f0a5c2b4782d3",
+      "channelTitle": "릴카"
+    },
+    {
+      "name": "마왕루야",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "망내",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "빛돌",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "서새봄",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "성승헌",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "소니쇼",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/cd04c50c6ff488ac96f8900e26e5b993",
+      "channelTitle": "소니쇼"
+    },
+    {
+      "name": "소풍왔니",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/089185efc29a8fbe14ea294dc85f9661",
+      "channelTitle": "소풍왔니"
+    },
+    {
+      "name": "아야",
+      "status": "unavailable",
+      "errors": [
+        {
+          "provider": "chzzk",
+          "reason": "multiple verified channel identities"
+        }
+      ]
+    },
+    {
+      "name": "아이리 칸나",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "악어",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "얍얍",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/dec8d19f0bc4be90a4e8b5d57df9c071",
+      "channelTitle": "얍얍"
+    },
+    {
+      "name": "연두부",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "오화요",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "우왁굳",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "이상호",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "저라뎃",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "전용준",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "진영준",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "쫀득",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "철면수심",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/c892177b4d613127d8c587e9da11d384",
+      "channelTitle": "철면수심"
+    },
+    {
+      "name": "침착맨",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "코렛트",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "킴성태",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "타요",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "탬탬버린",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/a7e175625fdea5a7d98428302b7aa57f",
+      "channelTitle": "탬탬버린"
+    },
+    {
+      "name": "텔론",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "토키노 메리",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/792acf9ca28b42918710327e14b06b68",
+      "channelTitle": "토키노 메리"
+    },
+    {
+      "name": "파카",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/42597020c1a79fb151bd9b9beaa9779b",
+      "channelTitle": "파카"
+    },
+    {
+      "name": "포니",
+      "status": "unavailable",
+      "errors": []
+    },
+    {
+      "name": "풍월량",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/7ce8032370ac5121dcabce7bad375ced",
+      "channelTitle": "풍월량"
+    },
+    {
+      "name": "프로관전러 P.S.",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/6c105b79e59c37c76534d2d05bdb1ea5",
+      "channelTitle": "프로관전러PS"
+    },
+    {
+      "name": "피닉스박",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/c100f81959d1c17044be0541eed56f5b",
+      "channelTitle": "피닉스박"
+    },
+    {
+      "name": "하나요 히요리",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/49d2c3cf8f0b2843d934ec15e82bb54c",
+      "channelTitle": "하나요 히요리"
+    },
+    {
+      "name": "한동숙",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/75cbf189b3bb8f9f687d2aca0d0a382b",
+      "channelTitle": "한동숙"
+    },
+    {
+      "name": "허니츄러스",
+      "status": "imported",
+      "source": "https://chzzk.naver.com/c0d9723cbb75dc223c6aa8a9d4f56002",
+      "channelTitle": "허니츄러스"
+    },
+    {
+      "name": "홍방장",
+      "status": "unavailable",
+      "errors": []
+    }
+  ]
+}
