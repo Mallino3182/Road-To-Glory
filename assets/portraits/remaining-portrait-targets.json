@@ -250,8 +250,8 @@
       "role": "player",
       "name": "UNFORGIVEN",
       "pages": [
-        "UNFORGIVEN",
-        "UNFORGIVEN"
+        "UNF0RGIVEN",
+        "Unforgiven (William Nieminen)"
       ],
       "ambiguous": false,
       "cards": [
@@ -264,6 +264,10 @@
             "MAD Lions"
           ]
         }
+      ],
+      "verifiedPages": [
+        "UNF0RGIVEN",
+        "Unforgiven (William Nieminen)"
       ]
     },
     {
@@ -292,8 +296,7 @@
       "role": "player",
       "name": "Dreams",
       "pages": [
-        "Dreams",
-        "Dreams"
+        "Dreams (Han Min-kook)"
       ],
       "ambiguous": true,
       "cards": [
@@ -315,6 +318,9 @@
             "SK Gaming"
           ]
         }
+      ],
+      "verifiedPages": [
+        "Dreams (Han Min-kook)"
       ]
     },
     {
@@ -464,8 +470,7 @@
       "role": "player",
       "name": "Crownshot",
       "pages": [
-        "Crownshot",
-        "Crownshot"
+        "Crownie"
       ],
       "ambiguous": false,
       "cards": [
@@ -478,6 +483,9 @@
             "SK Gaming"
           ]
         }
+      ],
+      "verifiedPages": [
+        "Crownie"
       ]
     },
     {
@@ -827,8 +835,7 @@
       "role": "player",
       "name": "Emperor",
       "pages": [
-        "Emperor",
-        "Emperor"
+        "Emperor (Kim Jin-hyun)"
       ],
       "ambiguous": false,
       "cards": [
@@ -840,6 +847,9 @@
             "G2"
           ]
         }
+      ],
+      "verifiedPages": [
+        "Emperor (Kim Jin-hyun)"
       ]
     },
     {
@@ -1932,8 +1942,7 @@
       "role": "player",
       "name": "ackerman",
       "pages": [
-        "Ackerman (Chinese Player)",
-        "GoDlike"
+        "GodLike"
       ],
       "ambiguous": true,
       "cards": [
@@ -1945,6 +1954,9 @@
             "LMQ"
           ]
         }
+      ],
+      "verifiedPages": [
+        "GodLike"
       ]
     },
     {
@@ -1988,6 +2000,25 @@
           "team": "DWG",
           "teamAliases": [
             "DWG",
+            "DAMWON"
+          ]
+        }
+      ],
+      "coachHistory": [
+        {
+          "team": "DWG",
+          "year": 2020,
+          "teamAliases": [
+            "DWG",
+            "DAMWON"
+          ]
+        },
+        {
+          "team": "DK",
+          "year": 2022,
+          "teamAliases": [
+            "DK",
+            "DWG KIA",
             "DAMWON"
           ]
         }
@@ -2141,6 +2172,16 @@
             "SK Telecom T1"
           ]
         }
+      ],
+      "coachHistory": [
+        {
+          "team": "SKT",
+          "year": 2017,
+          "teamAliases": [
+            "SKT",
+            "SK Telecom T1"
+          ]
+        }
       ]
     },
     {
@@ -2178,6 +2219,26 @@
             "DWG KIA"
           ]
         }
+      ],
+      "coachHistory": [
+        {
+          "team": "DK",
+          "year": 2021,
+          "teamAliases": [
+            "DK",
+            "DWG KIA",
+            "Dplus"
+          ]
+        },
+        {
+          "team": "DK",
+          "year": 2025,
+          "teamAliases": [
+            "DK",
+            "DWG KIA",
+            "Dplus"
+          ]
+        }
       ]
     },
     {
@@ -2192,6 +2253,15 @@
         {
           "year": 2024,
           "team": "T1",
+          "teamAliases": [
+            "T1"
+          ]
+        }
+      ],
+      "coachHistory": [
+        {
+          "team": "T1",
+          "year": 2024,
           "teamAliases": [
             "T1"
           ]
@@ -2340,7 +2410,27 @@
       ],
       "ambiguous": true,
       "minYear": 2022,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "GEN",
+          "year": 2022,
+          "teamAliases": [
+            "GEN",
+            "Gen.G",
+            "GenG"
+          ]
+        },
+        {
+          "team": "GEN",
+          "year": 2023,
+          "teamAliases": [
+            "GEN",
+            "Gen.G",
+            "GenG"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2360,7 +2450,32 @@
       ],
       "ambiguous": false,
       "minYear": 2018,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "T1",
+          "year": 2022,
+          "teamAliases": [
+            "T1"
+          ]
+        },
+        {
+          "team": "T1",
+          "year": 2023,
+          "teamAliases": [
+            "T1"
+          ]
+        },
+        {
+          "team": "DK",
+          "year": 2025,
+          "teamAliases": [
+            "DK",
+            "Dplus",
+            "Dplus Kia"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2380,7 +2495,41 @@
       ],
       "ambiguous": false,
       "minYear": 2015,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "G2",
+          "year": 2022,
+          "teamAliases": [
+            "G2",
+            "G2 Esports"
+          ]
+        },
+        {
+          "team": "G2",
+          "year": 2023,
+          "teamAliases": [
+            "G2",
+            "G2 Esports"
+          ]
+        },
+        {
+          "team": "G2",
+          "year": 2024,
+          "teamAliases": [
+            "G2",
+            "G2 Esports"
+          ]
+        },
+        {
+          "team": "G2",
+          "year": 2025,
+          "teamAliases": [
+            "G2",
+            "G2 Esports"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2400,7 +2549,33 @@
       ],
       "ambiguous": true,
       "minYear": 2016,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "TL",
+          "year": 2018,
+          "teamAliases": [
+            "TL",
+            "Team Liquid"
+          ]
+        },
+        {
+          "team": "TL",
+          "year": 2019,
+          "teamAliases": [
+            "TL",
+            "Team Liquid"
+          ]
+        },
+        {
+          "team": "TL",
+          "year": 2020,
+          "teamAliases": [
+            "TL",
+            "Team Liquid"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2430,7 +2605,25 @@
       ],
       "ambiguous": false,
       "minYear": 2016,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "G2",
+          "year": 2016,
+          "teamAliases": [
+            "G2",
+            "G2 Esports"
+          ]
+        },
+        {
+          "team": "G2",
+          "year": 2017,
+          "teamAliases": [
+            "G2",
+            "G2 Esports"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2461,7 +2654,41 @@
       ],
       "ambiguous": true,
       "minYear": 2016,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "RNG",
+          "year": 2017,
+          "teamAliases": [
+            "RNG",
+            "Royal Never Give Up"
+          ]
+        },
+        {
+          "team": "RNG",
+          "year": 2018,
+          "teamAliases": [
+            "RNG",
+            "Royal Never Give Up"
+          ]
+        },
+        {
+          "team": "EDG",
+          "year": 2019,
+          "teamAliases": [
+            "EDG",
+            "Edward Gaming"
+          ]
+        },
+        {
+          "team": "EDG",
+          "year": 2020,
+          "teamAliases": [
+            "EDG",
+            "Edward Gaming"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2471,7 +2698,18 @@
       ],
       "ambiguous": false,
       "minYear": 2016,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "DK",
+          "year": 2023,
+          "teamAliases": [
+            "DK",
+            "Dplus",
+            "Dplus Kia"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2491,7 +2729,33 @@
       ],
       "ambiguous": false,
       "minYear": 2012,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "SKT",
+          "year": 2015,
+          "teamAliases": [
+            "SKT",
+            "SK Telecom T1"
+          ]
+        },
+        {
+          "team": "SKT",
+          "year": 2016,
+          "teamAliases": [
+            "SKT",
+            "SK Telecom T1"
+          ]
+        },
+        {
+          "team": "SKT",
+          "year": 2017,
+          "teamAliases": [
+            "SKT",
+            "SK Telecom T1"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2511,7 +2775,43 @@
       ],
       "ambiguous": false,
       "minYear": 2020,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "GEN",
+          "year": 2022,
+          "teamAliases": [
+            "GEN",
+            "Gen.G",
+            "GenG"
+          ]
+        },
+        {
+          "team": "GEN",
+          "year": 2023,
+          "teamAliases": [
+            "GEN",
+            "Gen.G",
+            "GenG"
+          ]
+        },
+        {
+          "team": "KT",
+          "year": 2024,
+          "teamAliases": [
+            "KT",
+            "KT Rolster"
+          ]
+        },
+        {
+          "team": "KT",
+          "year": 2025,
+          "teamAliases": [
+            "KT",
+            "KT Rolster"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2521,7 +2821,25 @@
       ],
       "ambiguous": false,
       "minYear": 2018,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "KDF",
+          "year": 2024,
+          "teamAliases": [
+            "KDF",
+            "Kwangdong Freecs"
+          ]
+        },
+        {
+          "team": "DNF",
+          "year": 2025,
+          "teamAliases": [
+            "DNF",
+            "DN Freecs"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2531,7 +2849,33 @@
       ],
       "ambiguous": false,
       "minYear": 2019,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "C9",
+          "year": 2020,
+          "teamAliases": [
+            "C9",
+            "Cloud9"
+          ]
+        },
+        {
+          "team": "C9",
+          "year": 2021,
+          "teamAliases": [
+            "C9",
+            "Cloud9"
+          ]
+        },
+        {
+          "team": "MAD",
+          "year": 2022,
+          "teamAliases": [
+            "MAD",
+            "MAD Lions"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2541,7 +2885,17 @@
       ],
       "ambiguous": false,
       "minYear": 2020,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "C9",
+          "year": 2021,
+          "teamAliases": [
+            "C9",
+            "Cloud9"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2551,7 +2905,25 @@
       ],
       "ambiguous": false,
       "minYear": 2015,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "FNC",
+          "year": 2021,
+          "teamAliases": [
+            "FNC",
+            "Fnatic"
+          ]
+        },
+        {
+          "team": "FNC",
+          "year": 2022,
+          "teamAliases": [
+            "FNC",
+            "Fnatic"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2561,7 +2933,25 @@
       ],
       "ambiguous": false,
       "minYear": 2017,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "EG",
+          "year": 2021,
+          "teamAliases": [
+            "EG",
+            "Evil Geniuses"
+          ]
+        },
+        {
+          "team": "EG",
+          "year": 2022,
+          "teamAliases": [
+            "EG",
+            "Evil Geniuses"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2571,7 +2961,41 @@
       ],
       "ambiguous": true,
       "minYear": 2018,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "MAD",
+          "year": 2020,
+          "teamAliases": [
+            "MAD",
+            "MAD Lions"
+          ]
+        },
+        {
+          "team": "MAD",
+          "year": 2021,
+          "teamAliases": [
+            "MAD",
+            "MAD Lions"
+          ]
+        },
+        {
+          "team": "MAD",
+          "year": 2022,
+          "teamAliases": [
+            "MAD",
+            "MAD Lions"
+          ]
+        },
+        {
+          "team": "MAD",
+          "year": 2023,
+          "teamAliases": [
+            "MAD",
+            "MAD Lions"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2581,7 +3005,30 @@
       ],
       "ambiguous": true,
       "minYear": 2020,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "T1",
+          "year": 2020,
+          "teamAliases": [
+            "T1"
+          ]
+        },
+        {
+          "team": "T1",
+          "year": 2021,
+          "teamAliases": [
+            "T1"
+          ]
+        },
+        {
+          "team": "T1",
+          "year": 2022,
+          "teamAliases": [
+            "T1"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2591,7 +3038,16 @@
       ],
       "ambiguous": true,
       "minYear": 2023,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "T1",
+          "year": 2023,
+          "teamAliases": [
+            "T1"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2601,7 +3057,33 @@
       ],
       "ambiguous": false,
       "minYear": 2018,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "KT",
+          "year": 2018,
+          "teamAliases": [
+            "KT",
+            "KT Rolster"
+          ]
+        },
+        {
+          "team": "KT",
+          "year": 2019,
+          "teamAliases": [
+            "KT",
+            "KT Rolster"
+          ]
+        },
+        {
+          "team": "KT",
+          "year": 2025,
+          "teamAliases": [
+            "KT",
+            "KT Rolster"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2611,7 +3093,33 @@
       ],
       "ambiguous": false,
       "minYear": 2018,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "OPT",
+          "year": 2018,
+          "teamAliases": [
+            "OPT",
+            "OpTic"
+          ]
+        },
+        {
+          "team": "OPT",
+          "year": 2019,
+          "teamAliases": [
+            "OPT",
+            "OpTic"
+          ]
+        },
+        {
+          "team": "IMT",
+          "year": 2020,
+          "teamAliases": [
+            "IMT",
+            "Immortals"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2621,7 +3129,25 @@
       ],
       "ambiguous": false,
       "minYear": 2014,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "TSM",
+          "year": 2015,
+          "teamAliases": [
+            "TSM",
+            "Team SoloMid"
+          ]
+        },
+        {
+          "team": "TL",
+          "year": 2016,
+          "teamAliases": [
+            "TL",
+            "Team Liquid"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2774,15 +3300,6 @@
       "referenceOnly": true
     },
     {
-      "name": "감스트",
-      "handle": "gamst",
-      "expected": [
-        "감스트",
-        "감스트GAMST"
-      ],
-      "candidate": true
-    },
-    {
       "name": "과로사",
       "handle": "gworosa",
       "expected": [
@@ -2796,7 +3313,7 @@
       "handle": "yeondubu",
       "expected": [
         "연두부",
-        "연두부"
+        "연두부 Yeondubu"
       ],
       "candidate": true
     },
@@ -2814,7 +3331,7 @@
       "handle": "jinu",
       "expected": [
         "김진우",
-        "김진우"
+        "jinu"
       ],
       "candidate": true
     },
@@ -2823,7 +3340,7 @@
       "handle": "kimdo",
       "expected": [
         "김도",
-        "김도"
+        "Kim Do"
       ],
       "candidate": true
     },
@@ -2832,7 +3349,7 @@
       "handle": "kimseongtae",
       "expected": [
         "킴성태",
-        "킴성태"
+        "KimSeongtae"
       ],
       "candidate": true
     },
@@ -2842,15 +3359,6 @@
       "expected": [
         "타요",
         "타요"
-      ],
-      "candidate": true
-    },
-    {
-      "name": "롤읽남",
-      "handle": "lolreadman",
-      "expected": [
-        "롤읽남",
-        "롤읽남"
       ],
       "candidate": true
     },
@@ -2868,7 +3376,7 @@
       "handle": "IWillDominate",
       "expected": [
         "IWDominate",
-        "IWDominate"
+        "IWillDominate"
       ],
       "candidate": true
     },
@@ -2922,15 +3430,6 @@
       "channelId": "UCfIUuMA7U_jImP7oWfTe4Pw",
       "expected": [
         "이상호"
-      ],
-      "identityEvidence": "Public channel ID and identity/title independently checked"
-    },
-    {
-      "name": "저라뎃",
-      "channelId": "UC1dG3vI9FfHnH3YgyeKUz_A",
-      "expected": [
-        "저라뎃 JUSTLIKETHAT",
-        "저라뎃"
       ],
       "identityEvidence": "Public channel ID and identity/title independently checked"
     },
@@ -3020,6 +3519,61 @@
         "LoL Dobby"
       ],
       "identityEvidence": "Public channel ID and identity/title independently checked"
+    },
+    {
+      "name": "저라뎃",
+      "channelId": "UC1dG3vI9FfHnH3YgyeKUz_A",
+      "expected": [
+        "JUSTLIKETHAT",
+        "저라뎃 JUSTLIKETHAT",
+        "저라뎃"
+      ],
+      "identityEvidence": "Public channel ID, displayed title and topic cross-checked"
+    },
+    {
+      "name": "감스트",
+      "channelId": "UCbFzvzDu17eDZ3RIeaLRswQ",
+      "expected": [
+        "감스트GAMST",
+        "감스트",
+        "GAMST"
+      ],
+      "identityEvidence": "Public channel ID, displayed title and topic cross-checked"
+    },
+    {
+      "name": "진영준",
+      "channelId": "UCM81CAJ2_Y42-bvK1OQnAAA",
+      "expected": [
+        "정글선생 진 영준",
+        "진영준"
+      ],
+      "identityEvidence": "Public channel ID, displayed title and topic cross-checked"
+    },
+    {
+      "name": "롤읽남",
+      "channelId": "UCfJ9Iwih_Il_lxb_uIOh6zw",
+      "expected": [
+        "LOLNAM",
+        "롤읽남 LOLNAM",
+        "롤읽남"
+      ],
+      "identityEvidence": "Public channel ID, displayed title and topic cross-checked"
+    },
+    {
+      "name": "롤 사관학교",
+      "channelId": "UCVVGZJ8kjiPIwYUyOvaLhMg",
+      "expected": [
+        "롤 사관학교"
+      ],
+      "identityEvidence": "Public channel ID, displayed title and topic cross-checked"
+    },
+    {
+      "name": "롤교매누이",
+      "channelId": "UCGt6h41qCj0i4WR6cYFYrvA",
+      "expected": [
+        "롤교매누이"
+      ],
+      "identityEvidence": "Public channel ID, displayed title and topic cross-checked"
     }
   ],
   "playerCards": [

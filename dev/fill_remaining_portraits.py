@@ -59,15 +59,16 @@ def scoped(t,candidate):
     yr=candidate.get("year")
     cards=t["cards"]
     is_team=matching_team(f,cards)
+    verified_coaching_team=bool(yr and any(yr==h["year"] and matching_team(f,[h]) for h in t.get("coachHistory",[])))
     exact_verified_page=any(norm(context)==norm(p) for p in t.get("verifiedPages",[]))
     if t.get("ambiguous"):
         if t["role"]=="player" and not is_team and not matching_team(context,cards) and not exact_verified_page:return None
-        if t["role"]=="coach" and not candidate.get("roleEvidence"):return None
+        if t["role"]=="coach" and not candidate.get("roleEvidence") and not verified_coaching_team:return None
     if t["role"]=="player":
         if ROLE.search(f):return None
     else:
         minyr=t.get("minYear")
-        if not (ROLE.search(f) or (candidate.get("roleEvidence") and (minyr is None or (yr and yr>=minyr))) or (is_team and yr and minyr and yr>=minyr)):
+        if not (ROLE.search(f) or verified_coaching_team or (candidate.get("roleEvidence") and (minyr is None or (yr and yr>=minyr))) or (is_team and yr and minyr and yr>=minyr)):
             return None
     c=dict(candidate)
     if t["role"]=="player" and t.get("ambiguous"):
