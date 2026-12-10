@@ -390,8 +390,8 @@
       "role": "player",
       "name": "Sword",
       "pages": [
-        "Sword",
-        "Sword"
+        "Sw0rd",
+        "Sword (Choi Sung-won)"
       ],
       "ambiguous": true,
       "cards": [
@@ -404,6 +404,10 @@
             "Griffin"
           ]
         }
+      ],
+      "verifiedPages": [
+        "Sw0rd",
+        "Sword (Choi Sung-won)"
       ]
     },
     {
@@ -736,8 +740,8 @@
       "role": "player",
       "name": "Moon",
       "pages": [
-        "Moon",
-        "Moon"
+        "Galen",
+        "Moon (Galen Holgate)"
       ],
       "ambiguous": true,
       "cards": [
@@ -750,6 +754,10 @@
             "FlyQuest"
           ]
         }
+      ],
+      "verifiedPages": [
+        "Galen",
+        "Moon (Galen Holgate)"
       ]
     },
     {
@@ -797,7 +805,7 @@
       "name": "Optimus",
       "pages": [
         "Optimus",
-        "Optimus"
+        "Optimus (Trần Văn Cường)"
       ],
       "ambiguous": true,
       "cards": [
@@ -1014,7 +1022,8 @@
       "name": "Apollo",
       "pages": [
         "Apollo",
-        "Apollo"
+        "Apollo (Apollo Price)",
+        "WizFujiin"
       ],
       "ambiguous": false,
       "cards": [
@@ -1922,8 +1931,7 @@
       "role": "player",
       "name": "Space",
       "pages": [
-        "Space",
-        "Space"
+        "Space (Seon Ho-san)"
       ],
       "ambiguous": true,
       "cards": [
@@ -1936,6 +1944,9 @@
             "CJ Entus Frost"
           ]
         }
+      ],
+      "verifiedPages": [
+        "Space (Seon Ho-san)"
       ]
     },
     {
@@ -2020,6 +2031,45 @@
             "DK",
             "DWG KIA",
             "DAMWON"
+          ]
+        },
+        {
+          "team": "T1",
+          "year": 2021,
+          "teamAliases": [
+            "T1"
+          ]
+        },
+        {
+          "team": "WBG",
+          "year": 2023,
+          "teamAliases": [
+            "WBG",
+            "Weibo Gaming"
+          ]
+        },
+        {
+          "team": "WBG",
+          "year": 2024,
+          "teamAliases": [
+            "WBG",
+            "Weibo Gaming"
+          ]
+        },
+        {
+          "team": "IG",
+          "year": 2025,
+          "teamAliases": [
+            "IG",
+            "Invictus Gaming"
+          ]
+        },
+        {
+          "team": "BLG",
+          "year": 2026,
+          "teamAliases": [
+            "BLG",
+            "Bilibili Gaming"
           ]
         }
       ]
@@ -2634,7 +2684,79 @@
       ],
       "ambiguous": false,
       "minYear": 2017,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "GRF",
+          "year": 2018,
+          "teamAliases": [
+            "GRF",
+            "Griffin"
+          ]
+        },
+        {
+          "team": "GRF",
+          "year": 2019,
+          "teamAliases": [
+            "GRF",
+            "Griffin"
+          ]
+        },
+        {
+          "team": "DRX",
+          "year": 2020,
+          "teamAliases": [
+            "DRX"
+          ]
+        },
+        {
+          "team": "DRX",
+          "year": 2021,
+          "teamAliases": [
+            "DRX"
+          ]
+        },
+        {
+          "team": "KDF",
+          "year": 2023,
+          "teamAliases": [
+            "KDF",
+            "Kwangdong Freecs"
+          ]
+        },
+        {
+          "team": "KDF",
+          "year": 2024,
+          "teamAliases": [
+            "KDF",
+            "Kwangdong Freecs"
+          ]
+        },
+        {
+          "team": "JDG",
+          "year": 2025,
+          "teamAliases": [
+            "JDG",
+            "JD Gaming"
+          ]
+        },
+        {
+          "team": "DK",
+          "year": 2025,
+          "teamAliases": [
+            "DK",
+            "Dplus"
+          ]
+        },
+        {
+          "team": "DK",
+          "year": 2026,
+          "teamAliases": [
+            "DK",
+            "Dplus"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2715,11 +2837,46 @@
       "role": "coach",
       "name": "OnAir",
       "pages": [
-        "OnAir"
+        "OnAir",
+        "Onair"
       ],
       "ambiguous": false,
       "minYear": 2012,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "CJF",
+          "year": 2013,
+          "teamAliases": [
+            "CJF",
+            "CJ Entus Frost"
+          ]
+        },
+        {
+          "team": "CJF",
+          "year": 2014,
+          "teamAliases": [
+            "CJF",
+            "CJ Entus Frost"
+          ]
+        },
+        {
+          "team": "CJ",
+          "year": 2015,
+          "teamAliases": [
+            "CJ",
+            "CJ Entus"
+          ]
+        },
+        {
+          "team": "CJ",
+          "year": 2016,
+          "teamAliases": [
+            "CJ",
+            "CJ Entus"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -3363,15 +3520,6 @@
       "candidate": true
     },
     {
-      "name": "롤한입",
-      "handle": "lolonebite",
-      "expected": [
-        "롤한입",
-        "롤한입"
-      ],
-      "candidate": true
-    },
-    {
       "name": "IWDominate",
       "handle": "IWillDominate",
       "expected": [
@@ -3574,6 +3722,23 @@
         "롤교매누이"
       ],
       "identityEvidence": "Public channel ID, displayed title and topic cross-checked"
+    },
+    {
+      "name": "PraY",
+      "channelId": "UCSzHok6X5qXEO7cjvVnE62g",
+      "expected": [
+        "프레이 TV",
+        "프레이TV"
+      ],
+      "identityEvidence": "Official YouTube profile and linked SOOP stream, confirmed 2026-12-10"
+    },
+    {
+      "name": "롤한입",
+      "channelId": "UC6ZeliIDAOqjz5u-_1g0iRg",
+      "expected": [
+        "롤한입"
+      ],
+      "identityEvidence": "Unique public channel ID confirmed against two public statistics indexes"
     }
   ],
   "playerCards": [

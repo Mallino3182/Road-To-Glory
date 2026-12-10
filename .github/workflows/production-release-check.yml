@@ -1,0 +1,22 @@
+name: Production release checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'legacy-v0.6.18.html'
+      - 'sw.js'
+      - 'dev/production-release.test.js'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node dev/production-release.test.js
+      - run: node dev/portrait-sources.test.js
