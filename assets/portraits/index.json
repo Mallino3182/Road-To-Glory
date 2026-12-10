@@ -601,6 +601,15 @@
     },
     {
       "role": "coach",
+      "name": "비챤",
+      "year": null,
+      "remote": "https://yt3.googleusercontent.com/_SpIXJcnnC33oqOxcVsOcx3gd_EA0HQGRbf1d_1n6s6m_R9oyBEmEQ-5QRvalWej0kzBB6crqw=s900-c-k-c0x00ffffff-no-rj",
+      "source": "https://www.youtube.com/@viichan116",
+      "credit": "공개 개인 채널 프로필 · 외부 표시용",
+      "profile": true
+    },
+    {
+      "role": "coach",
       "name": "아리사",
       "year": null,
       "remote": "https://yt3.googleusercontent.com/pi8x5W_YFkQiqdiv6HbnbiKyyR2wvKENWLacvEqj9bd503LJx8eFE_uB_Rf9Zi-NPlS5ufH9OA=s900-c-k-c0x00ffffff-no-rj",
@@ -652,6 +661,1572 @@
       "source": "https://www.youtube.com/@coganerang",
       "credit": "공개 개인 채널 프로필 · 외부 표시용",
       "profile": true
+    },
+    {
+      "role": "player",
+      "name": "Acorn",
+      "year": null,
+      "local": "./assets/portraits/player/wd-acorn-84f0ceca.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Acorn_at_Worlds_2015.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Acorn_at_Worlds_2015.jpeg",
+      "credit": "Bruce Liu · CC BY-SA 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "bytes": 13128,
+      "dimensions": [
+        240,
+        320
+      ],
+      "sha256": "992175ba304ec149dc41c866db6e091cf7f1c1a1368dcfdc9e22b22d5ca8a8b8",
+      "identitySource": "http://www.wikidata.org/entity/Q97198865",
+      "liquipedia": "leagueoflegends/Acorn"
+    },
+    {
+      "role": "player",
+      "name": "Alex Ich",
+      "year": null,
+      "local": "./assets/portraits/player/wd-alex-ich-9e8c8e3a.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Alex_Ich_2014_interview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Alex_Ich_2014_interview.jpg",
+      "credit": "Gambit Esports · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 7006,
+      "dimensions": [
+        240,
+        320
+      ],
+      "sha256": "ff8e767e62aca580f1f89d4359d67e7b45f870fc50992675fa03cb900cd381d2",
+      "identitySource": "http://www.wikidata.org/entity/Q24809882",
+      "liquipedia": "leagueoflegends/Alex_Ich"
+    },
+    {
+      "role": "player",
+      "name": "aphromoo",
+      "year": null,
+      "local": "./assets/portraits/player/wd-aphromoo-f3d9e742.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/4/48/Aphromoo_at_NA_LCS_Spring_2016_Finals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Aphromoo_at_NA_LCS_Spring_2016_Finals.jpg",
+      "credit": "Kevin Chang for Team Liquid · CC BY-SA 4.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "bytes": 13436,
+      "dimensions": [
+        256,
+        320
+      ],
+      "sha256": "c4c62e4c6d550c19c720ab943bd285629449992310a8e6962f424f14cf598f29",
+      "identitySource": "http://www.wikidata.org/entity/Q23888377",
+      "liquipedia": "leagueoflegends/Aphromoo"
+    },
+    {
+      "role": "player",
+      "name": "Arrow",
+      "year": null,
+      "local": "./assets/portraits/player/wd-arrow-864ea39f.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Arrow_at_KT_Rolster_vs_KOO_Tigers%2C_18_October_2015_London_%28125678575%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Arrow_at_KT_Rolster_vs_KOO_Tigers,_18_October_2015_London_(125678575).jpg",
+      "credit": "Bruce Liu · CC BY-SA 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "bytes": 8740,
+      "dimensions": [
+        320,
+        213
+      ],
+      "sha256": "fd2c753ba71fc81126c67786e0f0ebb7a3c45833e332e207d80770704a7f5d60",
+      "identitySource": "http://www.wikidata.org/entity/Q97194644",
+      "liquipedia": "leagueoflegends/Arrow"
+    },
+    {
+      "role": "player",
+      "name": "Balls",
+      "year": null,
+      "local": "./assets/portraits/player/wd-balls-348d77e9.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/2/29/Balls_at_2015_Worlds.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Balls_at_2015_Worlds.jpeg",
+      "credit": "Bruce Liu · CC BY-SA 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "bytes": 14740,
+      "dimensions": [
+        238,
+        320
+      ],
+      "sha256": "2ded472d792b27ac56e691cf4e64be2a374b783342d8435d716f8c7767d1794c",
+      "identitySource": "http://www.wikidata.org/entity/Q24663903",
+      "liquipedia": "leagueoflegends/Balls"
+    },
+    {
+      "role": "player",
+      "name": "Biofrost",
+      "year": null,
+      "local": "./assets/portraits/player/wd-biofrost-01e000af.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Biofrost_at_the_NA_LCS_Summer_2016_Finals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Biofrost_at_the_NA_LCS_Summer_2016_Finals.jpg",
+      "credit": "Kevin Chang for Team Liquid · CC BY-SA 4.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "bytes": 11616,
+      "dimensions": [
+        286,
+        320
+      ],
+      "sha256": "78b9ce987da581c64fff93f174e1db785e2baf4383d7278529199170743977ec",
+      "identitySource": "http://www.wikidata.org/entity/Q25338571",
+      "liquipedia": "leagueoflegends/Biofrost"
+    },
+    {
+      "role": "player",
+      "name": "Bjergsen",
+      "year": null,
+      "local": "./assets/portraits/player/wd-bjergsen-ae68970c.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Bjergsen_at_2015_Worlds.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Bjergsen_at_2015_Worlds.jpeg",
+      "credit": "Bruce Liu · CC BY-SA 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "bytes": 9480,
+      "dimensions": [
+        196,
+        272
+      ],
+      "sha256": "02c3223a2b772638f32754ae4bbc4b788bf426b1bcb965d612b98a135226adc2",
+      "identitySource": "http://www.wikidata.org/entity/Q19959009",
+      "liquipedia": "leagueoflegends/Bjergsen"
+    },
+    {
+      "role": "player",
+      "name": "Blaber",
+      "year": null,
+      "local": "./assets/portraits/player/wd-blaber-96771e0b.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/6/66/Blaber_at_2021_Worlds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Blaber_at_2021_Worlds.jpg",
+      "credit": "Liga Latinoamérica (LLA) · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 15244,
+      "dimensions": [
+        300,
+        320
+      ],
+      "sha256": "42141c647c3ee532875ecae3587ed457321f078fb80cade0e7e977e71f46c15b",
+      "identitySource": "http://www.wikidata.org/entity/Q106812214",
+      "liquipedia": "leagueoflegends/Blaber"
+    },
+    {
+      "role": "player",
+      "name": "brTT",
+      "year": null,
+      "local": "./assets/portraits/player/wd-brtt-8345a04a.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BrTT_at_IEM_Sao_Paulo_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:BrTT_at_IEM_Sao_Paulo_2014.jpg",
+      "credit": "campuspartybrasil · CC BY-SA 2.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "bytes": 5634,
+      "dimensions": [
+        244,
+        320
+      ],
+      "sha256": "171aec08813697a51d9a3622daa9390614f62245491094af59ad952cfce979be",
+      "identitySource": "http://www.wikidata.org/entity/Q37491736",
+      "liquipedia": "leagueoflegends/BrTT"
+    },
+    {
+      "role": "player",
+      "name": "Bunny FuFuu",
+      "year": null,
+      "local": "./assets/portraits/player/wd-bunny-fufuu-47b22808.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/1/15/Bunny_FuFuu%2C_NA_LCS_2015_Summer_Split.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Bunny_FuFuu,_NA_LCS_2015_Summer_Split.jpg",
+      "credit": "YinChannel · CC BY 2.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "bytes": 8738,
+      "dimensions": [
+        227,
+        320
+      ],
+      "sha256": "6552d0d62546523f62d63f1b5b9a53db5f5afe85d3ec8d3525a64db182f1cb22",
+      "identitySource": "http://www.wikidata.org/entity/Q25001332",
+      "liquipedia": "leagueoflegends/Bunny_FuFuu"
+    },
+    {
+      "role": "player",
+      "name": "Bwipo",
+      "year": null,
+      "local": "./assets/portraits/player/wd-bwipo-725f4add.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/0/08/Bwipo_in_2024_-_03_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Bwipo_in_2024_-_03_(cropped).jpg",
+      "credit": "FlyQuest League of Legends · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 8886,
+      "dimensions": [
+        254,
+        320
+      ],
+      "sha256": "57f2763297ef875c70f9b34d360fcd296cf5c0170b08d7dc64af5313b3b87fc4",
+      "identitySource": "http://www.wikidata.org/entity/Q108242849",
+      "liquipedia": "leagueoflegends/Bwipo"
+    },
+    {
+      "role": "player",
+      "name": "Canna",
+      "year": null,
+      "local": "./assets/portraits/player/wd-canna-a9debe16.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/5/52/Canna_in_2020_interview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Canna_in_2020_interview.jpg",
+      "credit": "E레기 · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 9772,
+      "dimensions": [
+        286,
+        320
+      ],
+      "sha256": "d518ae9fe991817acf24236b181916862045297f8643c53b869d474277f479f2",
+      "identitySource": "http://www.wikidata.org/entity/Q96374369",
+      "liquipedia": "leagueoflegends/Canna"
+    },
+    {
+      "role": "player",
+      "name": "Caps",
+      "year": null,
+      "local": "./assets/portraits/player/wd-caps-70952352.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/1/18/Caps_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Caps_2025.jpg",
+      "credit": "Fomos Esports · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 11130,
+      "dimensions": [
+        275,
+        320
+      ],
+      "sha256": "11f02418c5560c4191a3725cf92d2ddcd47c313a4bdab20e1896d9c3a4737b1b",
+      "identitySource": "http://www.wikidata.org/entity/Q60734644",
+      "liquipedia": "leagueoflegends/CaPs"
+    },
+    {
+      "role": "player",
+      "name": "Clearlove",
+      "year": null,
+      "local": "./assets/portraits/player/wd-clearlove-c26f4ab1.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Clearlove%2C_2015_LPL_season.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Clearlove,_2015_LPL_season.jpeg",
+      "credit": "Bruce Liu · CC BY-SA 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "bytes": 10268,
+      "dimensions": [
+        272,
+        320
+      ],
+      "sha256": "9e0bae26bdc5dc50060330fc00aced02fc0d1a72f98e7f624c2488e67f7c8e0a",
+      "identitySource": "http://www.wikidata.org/entity/Q24450452",
+      "liquipedia": "leagueoflegends/Clearlove"
+    },
+    {
+      "role": "player",
+      "name": "CoreJJ",
+      "year": null,
+      "local": "./assets/portraits/player/wd-corejj-30901de7.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/1/10/CoreJJ%2C_NA_LCS_2015_Summer_Split_Week_6_Day_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:CoreJJ,_NA_LCS_2015_Summer_Split_Week_6_Day_2.jpg",
+      "credit": "YinChannel · CC BY 2.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "bytes": 9548,
+      "dimensions": [
+        259,
+        320
+      ],
+      "sha256": "de783f922635d8bf5ef1bdb4a09c53a84344024ff15846b8885ce541b0f50e42",
+      "identitySource": "http://www.wikidata.org/entity/Q97338637",
+      "liquipedia": "leagueoflegends/CoreJJ"
+    },
+    {
+      "role": "player",
+      "name": "Damonte",
+      "year": null,
+      "local": "./assets/portraits/player/wd-damonte-b95b0cde.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/6/65/Tanner_Damonte_%28October_2018%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Tanner_Damonte_(October_2018).jpg",
+      "credit": "Echo Fox · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 6616,
+      "dimensions": [
+        256,
+        320
+      ],
+      "sha256": "5d4bec26e7a461f6a1e7e452a7f2b379b03002d81e07c1bb632c0cb1d217e426",
+      "identitySource": "http://www.wikidata.org/entity/Q78033722",
+      "liquipedia": "leagueoflegends/Damonte"
+    },
+    {
+      "role": "player",
+      "name": "DanDy",
+      "year": null,
+      "local": "./assets/portraits/player/wd-dandy-61896435.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/4/45/DanDy_in_2015.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:DanDy_in_2015.jpeg",
+      "credit": "Bruce Liu · CC BY-SA 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "bytes": 7988,
+      "dimensions": [
+        214,
+        320
+      ],
+      "sha256": "f293f44c3549821dc334e0da4ed483964b0519768af019f7e695e2b14eb55577",
+      "identitySource": "http://www.wikidata.org/entity/Q97961577",
+      "liquipedia": "leagueoflegends/DanDy"
+    },
+    {
+      "role": "player",
+      "name": "Dardoch",
+      "year": null,
+      "local": "./assets/portraits/player/wd-dardoch-a08ec34b.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/8/8d/AMA_with_Dardoch_screenshot_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:AMA_with_Dardoch_screenshot_(cropped).jpg",
+      "credit": "Echo Fox · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 5266,
+      "dimensions": [
+        240,
+        320
+      ],
+      "sha256": "3fb50be1e55c1a25463d6a8d85ab31192ed26772029509b44fa5927eb20cadfc",
+      "identitySource": "http://www.wikidata.org/entity/Q24809940",
+      "liquipedia": "leagueoflegends/Dardoch"
+    },
+    {
+      "role": "player",
+      "name": "Darshan",
+      "year": null,
+      "local": "./assets/portraits/player/wd-darshan-64a0377a.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/7/75/Darshan_at_the_NA_LCS_Spring_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Darshan_at_the_NA_LCS_Spring_2016.jpg",
+      "credit": "Kevin Chang for Team Liquid · CC BY-SA 4.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "bytes": 10128,
+      "dimensions": [
+        272,
+        320
+      ],
+      "sha256": "d0b2dce7f8a21670bfc19d557f645e16874882302307b06d3496a8f76ed683d7",
+      "identitySource": "http://www.wikidata.org/entity/Q24005764",
+      "liquipedia": "leagueoflegends/Darshan"
+    },
+    {
+      "role": "player",
+      "name": "Diamondprox",
+      "year": null,
+      "local": "./assets/portraits/player/wd-diamondprox-b936b254.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Diamondprox_in_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Diamondprox_in_2016.jpg",
+      "credit": "Gambit Esports · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 10258,
+      "dimensions": [
+        293,
+        320
+      ],
+      "sha256": "0280cb385001f0b6af8ba21184c7f650470a6c789b75dac1f062f738425a21bc",
+      "identitySource": "http://www.wikidata.org/entity/Q24809883",
+      "liquipedia": "leagueoflegends/Diamondprox"
+    },
+    {
+      "role": "player",
+      "name": "Doinb",
+      "year": null,
+      "local": "./assets/portraits/player/wd-doinb-37c0c9a1.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Doinb_in_Journey_to_the_Top_-_2022_LPL_Spring_Split.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Doinb_in_Journey_to_the_Top_-_2022_LPL_Spring_Split.jpg",
+      "credit": "LPL · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 7904,
+      "dimensions": [
+        320,
+        292
+      ],
+      "sha256": "0fa1502e60e49756a309ea74b286fb66bfeafebf4f8353a430bd6d38e2104cfa",
+      "identitySource": "http://www.wikidata.org/entity/Q65029296",
+      "liquipedia": "leagueoflegends/Doinb"
+    },
+    {
+      "role": "player",
+      "name": "Doublelift",
+      "year": null,
+      "local": "./assets/portraits/player/wd-doublelift-cdd86ac2.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Doublelift.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Doublelift.jpg",
+      "credit": "G2 Esports - 0:11 · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 6250,
+      "dimensions": [
+        245,
+        320
+      ],
+      "sha256": "0daad4b558241a4249a0e1ec487a76cd9ddd59d514186a57943d2c3b38b89d5a",
+      "identitySource": "http://www.wikidata.org/entity/Q21621198",
+      "liquipedia": "leagueoflegends/Doublelift"
+    },
+    {
+      "role": "player",
+      "name": "Dyrus",
+      "year": null,
+      "local": "./assets/portraits/player/wd-dyrus-71539c30.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Dyrus_in_2015.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Dyrus_in_2015.jpeg",
+      "credit": "Bruce Liu · CC BY-SA 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "bytes": 10176,
+      "dimensions": [
+        244,
+        320
+      ],
+      "sha256": "dfe96d310bf95f713d1698b3e10b2c2078b3a2594a03204c0a130e043d2fcc06",
+      "identitySource": "http://www.wikidata.org/entity/Q16234631",
+      "liquipedia": "leagueoflegends/Dyrus"
+    },
+    {
+      "role": "player",
+      "name": "Edward",
+      "year": null,
+      "local": "./assets/portraits/player/wd-edward-2632ec06.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f4/DH_Leipzig16_EDward_GoSu_Pepper.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:DH_Leipzig16_EDward_GoSu_Pepper.JPG",
+      "credit": "Tmv23 · CC BY-SA 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "bytes": 10434,
+      "dimensions": [
+        308,
+        320
+      ],
+      "sha256": "369a80b407df6f6fbe9f905d1b661abe5b6c50170e0f7075b623bef28952f2e0",
+      "identitySource": "http://www.wikidata.org/entity/Q128387152",
+      "liquipedia": "leagueoflegends/Edward"
+    },
+    {
+      "role": "player",
+      "name": "Expect",
+      "year": null,
+      "local": "./assets/portraits/player/wd-expect-77f2f036.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/1/10/Expect_AMA_with_G2_Esports.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Expect_AMA_with_G2_Esports.jpg",
+      "credit": "G2 Esports · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 7380,
+      "dimensions": [
+        249,
+        320
+      ],
+      "sha256": "55f133ee26ab928818bd6f671923878f927bf5832b36d195b20afd1cb8d503a0",
+      "identitySource": "http://www.wikidata.org/entity/Q25340124",
+      "liquipedia": "leagueoflegends/Expect"
+    },
+    {
+      "role": "player",
+      "name": "Febiven",
+      "year": null,
+      "local": "./assets/portraits/player/wd-febiven-2e9557fa.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/7/71/Febiven%2C_EU_LCS_Spring_2016_Playoffs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Febiven,_EU_LCS_Spring_2016_Playoffs.jpg",
+      "credit": "stolkie97 · CC BY 2.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "bytes": 7134,
+      "dimensions": [
+        230,
+        320
+      ],
+      "sha256": "1e852afd4250a14d707e812f3583776564e03d330ee66a8c103bc93ce4d73fee",
+      "identitySource": "http://www.wikidata.org/entity/Q26251125",
+      "liquipedia": "leagueoflegends/FEBIVEN"
+    },
+    {
+      "role": "player",
+      "name": "Fenix",
+      "year": null,
+      "local": "./assets/portraits/player/wd-fenix-b170f30d.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Fenix_on_Fox_Tales.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Fenix_on_Fox_Tales.jpg",
+      "credit": "Echo Fox · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 6090,
+      "dimensions": [
+        302,
+        320
+      ],
+      "sha256": "7e6afe595b94d70e0be88576818e6b702575a8ccaded81e3beee085e22fcf547",
+      "identitySource": "http://www.wikidata.org/entity/Q16178349",
+      "liquipedia": "leagueoflegends/Fenix"
+    },
+    {
+      "role": "player",
+      "name": "Flame",
+      "year": null,
+      "local": "./assets/portraits/player/wd-flame-bd9dc5f7.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/5/56/Flame_at_Worlds_2015.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Flame_at_Worlds_2015.jpeg",
+      "credit": "Bruce Liu · CC BY-SA 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "bytes": 10120,
+      "dimensions": [
+        250,
+        320
+      ],
+      "sha256": "8410e1bbe61f893f4cccd8e4a94a705c1e9d87ed8c25f79d08a63697b50f9230",
+      "identitySource": "http://www.wikidata.org/entity/Q16182689",
+      "liquipedia": "leagueoflegends/Flame"
+    },
+    {
+      "role": "player",
+      "name": "FORG1VEN",
+      "year": null,
+      "local": "./assets/portraits/player/wd-forg1ven-0f31cfee.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Forg1ven%2C_EU_LCS_Spring_2016_Playoffs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Forg1ven,_EU_LCS_Spring_2016_Playoffs.jpg",
+      "credit": "stolkie97 · CC BY 2.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "bytes": 9350,
+      "dimensions": [
+        263,
+        320
+      ],
+      "sha256": "7b71be620f7ffdb3ea410894710061dbad6dac9be52104e5fe789635eebbe4e7",
+      "identitySource": "http://www.wikidata.org/entity/Q24809884",
+      "liquipedia": "leagueoflegends/FORG1VEN"
+    },
+    {
+      "role": "player",
+      "name": "Froggen",
+      "year": null,
+      "local": "./assets/portraits/player/wd-froggen-dd187a9c.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Froggen_at_All-Star_Los_Angeles_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Froggen_at_All-Star_Los_Angeles_2015.jpg",
+      "credit": "Kevin Chang for Team Liquid · CC BY-SA 4.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "bytes": 10118,
+      "dimensions": [
+        247,
+        320
+      ],
+      "sha256": "17e99b3b900fc725490f65f3cf26e96513ad9c4e71f320f9ad0fb7e392899fa7",
+      "identitySource": "http://www.wikidata.org/entity/Q21730858",
+      "liquipedia": "leagueoflegends/Froggen"
+    },
+    {
+      "role": "player",
+      "name": "GodV",
+      "year": null,
+      "local": "./assets/portraits/player/wd-godv-0e64cda3.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/3/38/GodV_at_Worlds_2015.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:GodV_at_Worlds_2015.jpeg",
+      "credit": "Bruce Liu · CC BY-SA 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "bytes": 19414,
+      "dimensions": [
+        246,
+        320
+      ],
+      "sha256": "5ee4f02fea8514a282b8505aa569277f8680da20417b89e3dcc164c2138c2619",
+      "identitySource": "http://www.wikidata.org/entity/Q22774420",
+      "liquipedia": "leagueoflegends/GODV"
+    },
+    {
+      "role": "player",
+      "name": "Gogoing",
+      "year": null,
+      "local": "./assets/portraits/player/wd-gogoing-ec98ecb8.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Gogoing%2C_2015_LPL_season.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Gogoing,_2015_LPL_season.jpeg",
+      "credit": "Bruce Liu · CC BY-SA 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "bytes": 10638,
+      "dimensions": [
+        276,
+        320
+      ],
+      "sha256": "870b6abc49ad9f957f68d03484e60b681bb4f103dc1f4aef9edd8d820c1a7579",
+      "identitySource": "http://www.wikidata.org/entity/Q22774505",
+      "liquipedia": "leagueoflegends/Gogoing"
+    },
+    {
+      "role": "player",
+      "name": "Gori",
+      "year": null,
+      "local": "./assets/portraits/player/wd-gori-f1174614.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Gori_at_MSI_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Gori_at_MSI_2023.jpg",
+      "credit": "E레기 · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 14990,
+      "dimensions": [
+        269,
+        320
+      ],
+      "sha256": "c991cb37f85c0d3eb2073c8157a7034f323396d75a12721d8be3ff45955c925d",
+      "identitySource": "http://www.wikidata.org/entity/Q105705272",
+      "liquipedia": "leagueoflegends/Gori"
+    },
+    {
+      "role": "player",
+      "name": "GorillA",
+      "year": null,
+      "local": "./assets/portraits/player/wd-gorilla-541f42d7.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/e/e4/GorillA_%28Kang_Beom-hyun_%EA%B3%A0%EB%A6%B4%EB%9D%BC%29_at_LoL_Worlds_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:GorillA_(Kang_Beom-hyun_%EA%B3%A0%EB%A6%B4%EB%9D%BC)_at_LoL_Worlds_2015.jpg",
+      "credit": "Bruce Liu · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 14214,
+      "dimensions": [
+        271,
+        320
+      ],
+      "sha256": "9dffb1f355f11db0d70ad48abfab4e1468ad1584c3ce9de9d6ffbbda16179266",
+      "identitySource": "http://www.wikidata.org/entity/Q97338848",
+      "liquipedia": "leagueoflegends/GorillA"
+    },
+    {
+      "role": "player",
+      "name": "Hans Sama",
+      "year": null,
+      "local": "./assets/portraits/player/wd-hans-sama-2f425beb.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/0/02/Hans_Sama_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Hans_Sama_2025.jpg",
+      "credit": "Fomos Esports · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 12090,
+      "dimensions": [
+        271,
+        320
+      ],
+      "sha256": "ee0e902dea1269a181792ff890844fafaf5f034187f4b75465039d7dc8f33d6d",
+      "identitySource": "http://www.wikidata.org/entity/Q59209940",
+      "liquipedia": "leagueoflegends/Hans_Sama"
+    },
+    {
+      "role": "player",
+      "name": "Hauntzer",
+      "year": null,
+      "local": "./assets/portraits/player/wd-hauntzer-de921db4.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Hauntzer_at_the_NA_LCS_Spring_2016_Finals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Hauntzer_at_the_NA_LCS_Spring_2016_Finals.jpg",
+      "credit": "Kevin Chang for Team Liquid · CC BY-SA 4.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "bytes": 12940,
+      "dimensions": [
+        263,
+        320
+      ],
+      "sha256": "7ff68db87574c5e9de1ccc314955c3309f3b5dc988f7f67b46bdfe37f0d67fe1",
+      "identitySource": "http://www.wikidata.org/entity/Q22004840",
+      "liquipedia": "leagueoflegends/Hauntzer"
+    },
+    {
+      "role": "player",
+      "name": "Hojin",
+      "year": null,
+      "local": "./assets/portraits/player/wd-hojin-e4b6d7e0.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Hojin_%28Lee_Ho-jin_%EC%9D%B4%ED%98%B8%EC%A7%84%29_at_2015_LoL_Worlds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Hojin_(Lee_Ho-jin_%EC%9D%B4%ED%98%B8%EC%A7%84)_at_2015_LoL_Worlds.jpg",
+      "credit": "Bruce Liu · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 12136,
+      "dimensions": [
+        238,
+        320
+      ],
+      "sha256": "0fe4bc817f54e342c9346c0fa925b087cb1c1daa6cf1c0969baa8e0addb5a6a9",
+      "identitySource": "http://www.wikidata.org/entity/Q97961634",
+      "liquipedia": "leagueoflegends/Hojin"
+    },
+    {
+      "role": "player",
+      "name": "Huhi",
+      "year": null,
+      "local": "./assets/portraits/player/wd-huhi-797fa488.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/0/07/Huhi_at_the_NA_LCS_Spring_2016_Finals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Huhi_at_the_NA_LCS_Spring_2016_Finals.jpg",
+      "credit": "Kevin Chang for Team Liquid · CC BY-SA 4.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "bytes": 11626,
+      "dimensions": [
+        240,
+        320
+      ],
+      "sha256": "b65343b9a1115f11163d45fb0076d18747c14863d6972d25e7fcf3276221165d",
+      "identitySource": "http://www.wikidata.org/entity/Q23888389",
+      "liquipedia": "leagueoflegends/Huhi"
+    },
+    {
+      "role": "player",
+      "name": "Huni",
+      "year": null,
+      "local": "./assets/portraits/player/wd-huni-8ca03018.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/8/85/Heo_%22Huni%22_Seung-hoon_%28October_2018%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Heo_%22Huni%22_Seung-hoon_(October_2018).jpg",
+      "credit": "Echo Fox · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 7870,
+      "dimensions": [
+        253,
+        320
+      ],
+      "sha256": "1ce528717611927e67f1aa4e09f7697c8d8bc2330dd9800af2827421ce268356",
+      "identitySource": "http://www.wikidata.org/entity/Q22964633",
+      "liquipedia": "leagueoflegends/Huni"
+    },
+    {
+      "role": "player",
+      "name": "Hylissang",
+      "year": null,
+      "local": "./assets/portraits/player/wd-hylissang-ad6bbb67.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/7/74/Hylissang_at_IEM_San_Jose_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Hylissang_at_IEM_San_Jose_2015.jpg",
+      "credit": "Kevin Chang for Team Liquid · CC BY-SA 4.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "bytes": 9064,
+      "dimensions": [
+        262,
+        320
+      ],
+      "sha256": "c7f04bd6d738c36524b48bb1c309c91782f5d87e3b374665aff1759d51db6397",
+      "identitySource": "http://www.wikidata.org/entity/Q111091716",
+      "liquipedia": "leagueoflegends/Hylissang"
+    },
+    {
+      "role": "player",
+      "name": "Impact",
+      "year": null,
+      "local": "./assets/portraits/player/wd-impact-6f61f46c.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Impact_at_LoL_World_Championship_2013_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Impact_at_LoL_World_Championship_2013_(cropped).jpg",
+      "credit": "artubr · CC BY 2.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "bytes": 10934,
+      "dimensions": [
+        232,
+        320
+      ],
+      "sha256": "b9d581e67f910d84a8fd968e9cb7d573746cec6b518f8ad06a26766e8411a2a9",
+      "identitySource": "http://www.wikidata.org/entity/Q24852457",
+      "liquipedia": "leagueoflegends/Impact"
+    },
+    {
+      "role": "player",
+      "name": "Jankos",
+      "year": null,
+      "local": "./assets/portraits/player/wd-jankos-4430af97.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Marcin_Jankowski_%282019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Marcin_Jankowski_(2019).jpg",
+      "credit": "G2 Esports · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 3852,
+      "dimensions": [
+        189,
+        265
+      ],
+      "sha256": "fc22a73ca91eef35dc2b68baf590b56c275a8afa1e197b18ebab79bd823b6a25",
+      "identitySource": "http://www.wikidata.org/entity/Q63418190",
+      "liquipedia": "leagueoflegends/Jankos"
+    },
+    {
+      "role": "player",
+      "name": "Jensen",
+      "year": null,
+      "local": "./assets/portraits/player/wd-jensen-c87f42bd.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Jensen_at_NA_LCS_Summer_2016_Finals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Jensen_at_NA_LCS_Summer_2016_Finals.jpg",
+      "credit": "Kevin Chang for Team Liquid · CC BY-SA 4.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "bytes": 11264,
+      "dimensions": [
+        245,
+        320
+      ],
+      "sha256": "26d0ef4279d2b25b5eb7176fe1f34f918c473ec1dcc1d3161a3feaaa9dbd6d21",
+      "identitySource": "http://www.wikidata.org/entity/Q22278396",
+      "liquipedia": "leagueoflegends/Jensen"
+    },
+    {
+      "role": "player",
+      "name": "Kanavi",
+      "year": null,
+      "local": "./assets/portraits/player/wd-kanavi-3e693265.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Kanavi_2020_interview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Kanavi_2020_interview.jpg",
+      "credit": "E레기 · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 11214,
+      "dimensions": [
+        266,
+        320
+      ],
+      "sha256": "5444c0742768bae4193fe8ddf4aaed6338dbc251f867eac0c960aaefbb9660f2",
+      "identitySource": "http://www.wikidata.org/entity/Q97194967",
+      "liquipedia": "leagueoflegends/Kanavi"
+    },
+    {
+      "role": "player",
+      "name": "Karsa",
+      "year": null,
+      "local": "./assets/portraits/player/wd-karsa-451fdd4d.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Karsa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Karsa.jpg",
+      "credit": "Urielpunk · CC BY 4.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "bytes": 17660,
+      "dimensions": [
+        320,
+        213
+      ],
+      "sha256": "9960b5284b400f59cb4a8ba83154f6cc410050513d75249fb9a033578157a3ba",
+      "identitySource": "http://www.wikidata.org/entity/Q24663888",
+      "liquipedia": "leagueoflegends/Karsa"
+    },
+    {
+      "role": "player",
+      "name": "KiWiKiD",
+      "year": null,
+      "local": "./assets/portraits/player/wd-kiwikid-09f63c79.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/8/89/KiWiKiD%2C_NA_LCS_2015_Summer_Split_Week_6_Day_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:KiWiKiD,_NA_LCS_2015_Summer_Split_Week_6_Day_2.jpg",
+      "credit": "YinChannel · CC BY 2.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "bytes": 8602,
+      "dimensions": [
+        232,
+        320
+      ],
+      "sha256": "c47a3c47b2ab089e0f3083ad442248850c49b9e97bbda0b2e6cf05621a9b36e8",
+      "identitySource": "http://www.wikidata.org/entity/Q24900811",
+      "liquipedia": "leagueoflegends/KiWiKiD"
+    },
+    {
+      "role": "player",
+      "name": "Kuro",
+      "year": null,
+      "local": "./assets/portraits/player/wd-kuro-20d8a8ff.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/2/21/KurO_%28Lee_Seo-haeng_%EC%9D%B4%EC%84%9C%ED%96%89%29_at_2015_LoL_Worlds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:KurO_(Lee_Seo-haeng_%EC%9D%B4%EC%84%9C%ED%96%89)_at_2015_LoL_Worlds.jpg",
+      "credit": "Bruce Liu · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 8632,
+      "dimensions": [
+        264,
+        320
+      ],
+      "sha256": "57a1846f2609b6a0fb9fabd377d96a799ec329c57e1978f553d09327591dc7a9",
+      "identitySource": "http://www.wikidata.org/entity/Q97206304",
+      "liquipedia": "leagueoflegends/Kuro"
+    },
+    {
+      "role": "player",
+      "name": "LemonNation",
+      "year": null,
+      "local": "./assets/portraits/player/wd-lemonnation-5879b6bd.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/b/b6/LemonNation_at_IEM_2014_San_Jose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:LemonNation_at_IEM_2014_San_Jose.jpg",
+      "credit": "Silverfire (Kevin Chang for Team Liquid) · CC BY-SA 4.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "bytes": 12354,
+      "dimensions": [
+        245,
+        320
+      ],
+      "sha256": "6c860d96287e182da0d8dc9a05d4855ad135277a512c7fc5a13257d26964eda3",
+      "identitySource": "http://www.wikidata.org/entity/Q22690917",
+      "liquipedia": "leagueoflegends/LemonNation"
+    },
+    {
+      "role": "player",
+      "name": "Licorice",
+      "year": null,
+      "local": "./assets/portraits/player/wd-licorice-8a60896f.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Licorice_2019_Worlds_Interview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Licorice_2019_Worlds_Interview.jpg",
+      "credit": "Fomos Esports · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 11620,
+      "dimensions": [
+        262,
+        320
+      ],
+      "sha256": "feae1ee26215fad41663e9211fcb7f6c8f48a74050ed22581c972d2038514ab0",
+      "identitySource": "http://www.wikidata.org/entity/Q111952674",
+      "liquipedia": "leagueoflegends/Licorice"
+    },
+    {
+      "role": "player",
+      "name": "Looper",
+      "year": null,
+      "local": "./assets/portraits/player/wd-looper-63a2676c.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/7/72/Looper_at_Masters_3_vs_LGD_Gaming%2C_19_July_2015_Shanghai_%28115499849%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Looper_at_Masters_3_vs_LGD_Gaming,_19_July_2015_Shanghai_(115499849).jpg",
+      "credit": "Bruce Liu · CC BY-SA 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "bytes": 9300,
+      "dimensions": [
+        320,
+        213
+      ],
+      "sha256": "6f9363d581ccff9d3887b0e158feb28cff93febbce27c9623afa12b256aa8e11",
+      "identitySource": "http://www.wikidata.org/entity/Q97883802",
+      "liquipedia": "leagueoflegends/Looper"
+    },
+    {
+      "role": "player",
+      "name": "MadLife",
+      "year": null,
+      "local": "./assets/portraits/player/wd-madlife-0fd479c7.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/c/ca/141019_WCS_2014_%EB%A7%A4%EB%93%9C%EB%9D%BC%EC%9D%B4%ED%94%84%28MadLife%29_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:141019_WCS_2014_%EB%A7%A4%EB%93%9C%EB%9D%BC%EC%9D%B4%ED%94%84(MadLife)_(4).jpg",
+      "credit": "TOPCLASS · CC BY 4.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "bytes": 12416,
+      "dimensions": [
+        256,
+        320
+      ],
+      "sha256": "b850c05e28a9012d7b22d1a25b995853451f74c3c630f8315841f9a68ea37dc0",
+      "identitySource": "http://www.wikidata.org/entity/Q12625376",
+      "liquipedia": "leagueoflegends/MadLife"
+    },
+    {
+      "role": "player",
+      "name": "Mafa",
+      "year": null,
+      "local": "./assets/portraits/player/wd-mafa-bc1b3161.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/d/db/Mafa_%28Won_Sang-yeon_%EC%9B%90%EC%83%81%EC%97%B0%29_at_2015_LoL_Worlds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Mafa_(Won_Sang-yeon_%EC%9B%90%EC%83%81%EC%97%B0)_at_2015_LoL_Worlds.jpg",
+      "credit": "Bruce Liu · CC BY-SA 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "bytes": 6980,
+      "dimensions": [
+        232,
+        277
+      ],
+      "sha256": "62ccfb88f1eb3e83a2e42538add3c87284fbfeeacfaced1b50a3927e62129652",
+      "identitySource": "http://www.wikidata.org/entity/Q97961628",
+      "liquipedia": "leagueoflegends/Mafa"
+    },
+    {
+      "role": "player",
+      "name": "Mikyx",
+      "year": null,
+      "local": "./assets/portraits/player/wd-mikyx-f77811c1.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Mikyx.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Mikyx.png",
+      "credit": "G2 Esports · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 8738,
+      "dimensions": [
+        320,
+        240
+      ],
+      "sha256": "d57234186fac7a90d12aefc30b92537b0c4290e136ab8f10304c13985cbb5ee5",
+      "identitySource": "http://www.wikidata.org/entity/Q125255324",
+      "liquipedia": "leagueoflegends/Mikyx"
+    },
+    {
+      "role": "player",
+      "name": "Mithy",
+      "year": null,
+      "local": "./assets/portraits/player/wd-mithy-65599bb2.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Mithy_at_2015_League_of_Legends_World_Championship_quarter-finals_%281cun0140%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Mithy_at_2015_League_of_Legends_World_Championship_quarter-finals_(1cun0140)_(cropped).jpg",
+      "credit": "Bruce Liu · CC BY-SA 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "bytes": 10702,
+      "dimensions": [
+        266,
+        320
+      ],
+      "sha256": "01da865296b4a712fd887aadee2c81e19f8e5e8ac2029287cc44cef101313251",
+      "identitySource": "http://www.wikidata.org/entity/Q25338572",
+      "liquipedia": "leagueoflegends/Mithy"
+    },
+    {
+      "role": "player",
+      "name": "Morgan",
+      "year": null,
+      "local": "./assets/portraits/player/wd-morgan-d2a1ba78.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/2/24/LoL_Morgan_interview_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:LoL_Morgan_interview_2020.jpg",
+      "credit": "fomos esports · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 17594,
+      "dimensions": [
+        320,
+        320
+      ],
+      "sha256": "1727fc1c53dcc4a2e6580754b3e562c1d140c306da3c633915c8b3270014127d",
+      "identitySource": "http://www.wikidata.org/entity/Q112020814",
+      "liquipedia": "leagueoflegends/Morgan"
+    },
+    {
+      "role": "player",
+      "name": "Nagne",
+      "year": null,
+      "local": "./assets/portraits/player/wd-nagne-535ce24c.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/2/29/Nagne_%28Kim_Sang-moon_%EA%B9%80%EC%83%81%EB%AC%B8%29_at_2015_LoL_Worlds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Nagne_(Kim_Sang-moon_%EA%B9%80%EC%83%81%EB%AC%B8)_at_2015_LoL_Worlds.jpg",
+      "credit": "Bruce Liu · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 9060,
+      "dimensions": [
+        189,
+        261
+      ],
+      "sha256": "2a59eb7ab6be885b2cb433d9888241f2b56694a7be8caf955f96b3a64cb0378c",
+      "identitySource": "http://www.wikidata.org/entity/Q97961592",
+      "liquipedia": "leagueoflegends/Nagne"
+    },
+    {
+      "role": "player",
+      "name": "Perkz",
+      "year": null,
+      "local": "./assets/portraits/player/wd-perkz-355016cf.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/0/00/Perkz_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Perkz_2020.jpg",
+      "credit": "G2 Esports · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 11222,
+      "dimensions": [
+        292,
+        320
+      ],
+      "sha256": "9c29a905d7ca22c160851c26b40256efd5e5ab28dc0eaf4f70f2b0c08c92b3b1",
+      "identitySource": "http://www.wikidata.org/entity/Q25338570",
+      "liquipedia": "leagueoflegends/Perkz"
+    },
+    {
+      "role": "player",
+      "name": "Peyz",
+      "year": null,
+      "local": "./assets/portraits/player/wd-peyz-534ac05a.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/9/9a/GEN_Peyz_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:GEN_Peyz_2023.jpg",
+      "credit": "E레기 · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 10154,
+      "dimensions": [
+        320,
+        320
+      ],
+      "sha256": "4fe21348245efb5f7ed5b8db6293c52465f6f60b03498e37b49b3403833de41c",
+      "identitySource": "http://www.wikidata.org/entity/Q122945574",
+      "liquipedia": "leagueoflegends/Peyz"
+    },
+    {
+      "role": "player",
+      "name": "Piglet",
+      "year": null,
+      "local": "./assets/portraits/player/wd-piglet-3358acbe.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Piglet%2C_NA_LCS_2015_Summer_Split_Week.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Piglet,_NA_LCS_2015_Summer_Split_Week.jpg",
+      "credit": "YinChannel · CC BY 2.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "bytes": 8586,
+      "dimensions": [
+        249,
+        320
+      ],
+      "sha256": "8144b96f26d080cbafcf5570a62e05513e786b9c5bbb42a7e40f6588f0c48001",
+      "identitySource": "http://www.wikidata.org/entity/Q25190446",
+      "liquipedia": "leagueoflegends/Piglet"
+    },
+    {
+      "role": "player",
+      "name": "Pobelter",
+      "year": null,
+      "local": "./assets/portraits/player/wd-pobelter-c08d8cbe.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/9/97/Pobelter_at_the_NA_LCS_Summer_2016_playoffs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Pobelter_at_the_NA_LCS_Summer_2016_playoffs.jpg",
+      "credit": "Kevin Chang for Team Liquid · CC BY-SA 4.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "bytes": 11108,
+      "dimensions": [
+        256,
+        320
+      ],
+      "sha256": "4c364e19a61f5c79453559b75dd5be96af5f36a22de1ba7a645c6a225a9d9bce",
+      "identitySource": "http://www.wikidata.org/entity/Q24006248",
+      "liquipedia": "leagueoflegends/Pobelter"
+    },
+    {
+      "role": "player",
+      "name": "PowerOfEvil",
+      "year": null,
+      "local": "./assets/portraits/player/wd-powerofevil-0e8de87f.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d2/PowerOfEvil_at_IEM_2015_San_Jose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:PowerOfEvil_at_IEM_2015_San_Jose.jpg",
+      "credit": "Kevin Chang for Team Liquid · CC BY-SA 4.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "bytes": 12006,
+      "dimensions": [
+        254,
+        320
+      ],
+      "sha256": "14d98c40cd95214382cd62827ea859e425156ac2b8b3e3c57174b9e8e4c4de0b",
+      "identitySource": "http://www.wikidata.org/entity/Q111145870",
+      "liquipedia": "leagueoflegends/PowerOfEvil"
+    },
+    {
+      "role": "player",
+      "name": "Quas",
+      "year": null,
+      "local": "./assets/portraits/player/wd-quas-2969e7b8.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/5/51/Quas%2C_NA_LCS_2015_Summer_Split_Week_6_Day_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Quas,_NA_LCS_2015_Summer_Split_Week_6_Day_2.jpg",
+      "credit": "YinChannel · CC BY 2.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "bytes": 6268,
+      "dimensions": [
+        278,
+        320
+      ],
+      "sha256": "d753d9e2eae5943d3f783b8cae25f7bae2fd8fd523ac84a8087ad3fd431ff286",
+      "identitySource": "http://www.wikidata.org/entity/Q25190525",
+      "liquipedia": "leagueoflegends/Quas"
+    },
+    {
+      "role": "player",
+      "name": "Reapered",
+      "year": null,
+      "local": "./assets/portraits/player/wd-reapered-3bd593cc.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Reapered_at_NA_LCS_Summer_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Reapered_at_NA_LCS_Summer_2016.jpg",
+      "credit": "Kevin Chang for Team Liquid · CC BY-SA 4.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "bytes": 9020,
+      "dimensions": [
+        288,
+        320
+      ],
+      "sha256": "5c0aed78286a77871d1fe2a42c153fa6f54298097b650c1c46abc8d8e2165ba9",
+      "identitySource": "http://www.wikidata.org/entity/Q16181072",
+      "liquipedia": "leagueoflegends/Reapered"
+    },
+    {
+      "role": "player",
+      "name": "Reginald",
+      "year": null,
+      "local": "./assets/portraits/player/wd-reginald-be37e56f.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Andy_%22Reginald%22_Dinh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Andy_%22Reginald%22_Dinh.jpg",
+      "credit": "RISE · CC BY 2.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "bytes": 8468,
+      "dimensions": [
+        266,
+        320
+      ],
+      "sha256": "4e91c8c4b5d0430f20e35db6d36651494f92c11b89da199d6b74510ce2ea3c8f",
+      "identitySource": "http://www.wikidata.org/entity/Q4760603",
+      "liquipedia": "leagueoflegends/Reginald"
+    },
+    {
+      "role": "player",
+      "name": "Reignover",
+      "year": null,
+      "local": "./assets/portraits/player/wd-reignover-96241b38.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Reignover_at_the_NA_LCS_Spring_2016_playoffs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Reignover_at_the_NA_LCS_Spring_2016_playoffs.jpg",
+      "credit": "Kevin Chang for Team Liquid · CC BY-SA 4.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "bytes": 8418,
+      "dimensions": [
+        251,
+        320
+      ],
+      "sha256": "e0c4ac6a954d38eea9a3e211f0ffb801beac3bdb6a65c704c84b11451c85216d",
+      "identitySource": "http://www.wikidata.org/entity/Q24006247",
+      "liquipedia": "leagueoflegends/Reignover"
+    },
+    {
+      "role": "player",
+      "name": "Rush",
+      "year": null,
+      "local": "./assets/portraits/player/wd-rush-2d1fd008.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Rush_on_Fox_Tales.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Rush_on_Fox_Tales.jpg",
+      "credit": "Echo Fox · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 5910,
+      "dimensions": [
+        268,
+        320
+      ],
+      "sha256": "ac1cde18b999b77681a901d79c184d947bd5f9e186ec4204d9aaa7ae6069ab0c",
+      "identitySource": "http://www.wikidata.org/entity/Q24549952",
+      "liquipedia": "leagueoflegends/Rush"
+    },
+    {
+      "role": "player",
+      "name": "Santorin",
+      "year": null,
+      "local": "./assets/portraits/player/wd-santorin-48302144.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Santorin_at_2015_Worlds.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Santorin_at_2015_Worlds.jpeg",
+      "credit": "Bruce Liu · CC BY-SA 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "bytes": 7554,
+      "dimensions": [
+        198,
+        250
+      ],
+      "sha256": "51704f15dc2268490072d6e62d3a1d03578d8cb35d4679988f8be585e7e50efc",
+      "identitySource": "http://www.wikidata.org/entity/Q27923620",
+      "liquipedia": "leagueoflegends/Santorin"
+    },
+    {
+      "role": "player",
+      "name": "Score",
+      "year": null,
+      "local": "./assets/portraits/player/wd-score-a575b798.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Score_%28Go_Dong-bin_%EA%B3%A0%EB%8F%99%EB%B9%88%29_at_2015_LoL_Worlds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Score_(Go_Dong-bin_%EA%B3%A0%EB%8F%99%EB%B9%88)_at_2015_LoL_Worlds.jpg",
+      "credit": "Bruce Liu · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 7086,
+      "dimensions": [
+        171,
+        235
+      ],
+      "sha256": "bec785210c632b264a1a2e258b6ca7b60817f140c717efa8e5e08888e3658baf",
+      "identitySource": "http://www.wikidata.org/entity/Q97420131",
+      "liquipedia": "leagueoflegends/Score"
+    },
+    {
+      "role": "player",
+      "name": "Smeb",
+      "year": null,
+      "local": "./assets/portraits/player/wd-smeb-c80a45f3.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/5/50/Smeb_2018_interview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Smeb_2018_interview.jpg",
+      "credit": "Fomos Esports · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 12966,
+      "dimensions": [
+        246,
+        320
+      ],
+      "sha256": "5403c93b28fdcc6b6bfe885b2259b0db3e3b1a6419a8755e0a2599b5c830ce64",
+      "identitySource": "http://www.wikidata.org/entity/Q24084741",
+      "liquipedia": "leagueoflegends/Smeb"
+    },
+    {
+      "role": "player",
+      "name": "Sneaky",
+      "year": null,
+      "local": "./assets/portraits/player/wd-sneaky-f00dbe22.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Sneaky_at_NA_LCS_Summer_2016_Finals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Sneaky_at_NA_LCS_Summer_2016_Finals.jpg",
+      "credit": "Kevin Chang for Team Liquid · CC BY-SA 4.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "bytes": 11174,
+      "dimensions": [
+        245,
+        320
+      ],
+      "sha256": "79a40367311dfdf6663b06e6ac85eea4fdbdb2d6f446d4282a8896dca6c6b8ec",
+      "identitySource": "http://www.wikidata.org/entity/Q22058826",
+      "liquipedia": "leagueoflegends/Sneaky"
+    },
+    {
+      "role": "player",
+      "name": "sOAZ",
+      "year": null,
+      "local": "./assets/portraits/player/wd-soaz-9c126a70.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Soaz_at_IEM_2015_San_Jose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Soaz_at_IEM_2015_San_Jose.jpg",
+      "credit": "Kevin Chang for Team Liquid · CC BY-SA 4.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "bytes": 11386,
+      "dimensions": [
+        230,
+        320
+      ],
+      "sha256": "ff37bb76c149a8d265e6d592b43e792a411632e1ec280f6b3bfa31b1c18b95eb",
+      "identitySource": "http://www.wikidata.org/entity/Q32945112",
+      "liquipedia": "leagueoflegends/SOAZ"
+    },
+    {
+      "role": "player",
+      "name": "Spirit",
+      "year": null,
+      "local": "./assets/portraits/player/wd-spirit-a68999ad.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Spirit_in_2015_LPL_season.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Spirit_in_2015_LPL_season.jpeg",
+      "credit": "Bruce Liu · CC BY-SA 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "bytes": 9476,
+      "dimensions": [
+        259,
+        320
+      ],
+      "sha256": "3861f1b544a999297be9d1907fd2df018929130041e41aa10580d468ae3c626c",
+      "identitySource": "http://www.wikidata.org/entity/Q28421678",
+      "liquipedia": "leagueoflegends/Spirit"
+    },
+    {
+      "role": "player",
+      "name": "Ssumday",
+      "year": null,
+      "local": "./assets/portraits/player/wd-ssumday-02b1a09b.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Ssumday_at_2015_Worlds.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Ssumday_at_2015_Worlds.jpeg",
+      "credit": "Bruce Liu · CC BY-SA 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "bytes": 6794,
+      "dimensions": [
+        168,
+        228
+      ],
+      "sha256": "626322ae90287a16c621f83ae477c9f5d53725bfa13712fe4de7ac7b64dcbf66",
+      "identitySource": "http://www.wikidata.org/entity/Q97196508",
+      "liquipedia": "leagueoflegends/Ssumday"
+    },
+    {
+      "role": "player",
+      "name": "Stixxay",
+      "year": null,
+      "local": "./assets/portraits/player/wd-stixxay-535f57b8.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Stixxay_at_the_NA_LCS_Spring_2016_Finals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Stixxay_at_the_NA_LCS_Spring_2016_Finals.jpg",
+      "credit": "Kevin Chang for Team Liquid · CC BY-SA 4.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "bytes": 13650,
+      "dimensions": [
+        270,
+        320
+      ],
+      "sha256": "6f75afa748ad574c41fa9eea779702849c095a235e055b47ac00687acc6a4f7e",
+      "identitySource": "http://www.wikidata.org/entity/Q23888232",
+      "liquipedia": "leagueoflegends/Stixxay"
+    },
+    {
+      "role": "player",
+      "name": "Svenskeren",
+      "year": null,
+      "local": "./assets/portraits/player/wd-svenskeren-f62d74eb.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/d/df/Svenskeren_at_the_NA_LCS_Summer_2016_Finals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Svenskeren_at_the_NA_LCS_Summer_2016_Finals.jpg",
+      "credit": "Kevin Chang for Team Liquid · CC BY-SA 4.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "bytes": 9040,
+      "dimensions": [
+        235,
+        320
+      ],
+      "sha256": "c378ff7d5f911a14d1c9338e2dacea440a4a527e5616fcb834107c73b1afb850",
+      "identitySource": "http://www.wikidata.org/entity/Q22122588",
+      "liquipedia": "leagueoflegends/Svenskeren"
+    },
+    {
+      "role": "player",
+      "name": "Targamas",
+      "year": null,
+      "local": "./assets/portraits/player/wd-targamas-d96f562f.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Targamas_G2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Targamas_G2.png",
+      "credit": "G2 Esports · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 12110,
+      "dimensions": [
+        224,
+        320
+      ],
+      "sha256": "6467b9d33a0e7e9e91351ee6a552ae34c2b368e1a5e9c2404a07602865e8fdfc",
+      "identitySource": "http://www.wikidata.org/entity/Q121298161",
+      "liquipedia": "leagueoflegends/Targamas"
+    },
+    {
+      "role": "player",
+      "name": "Toyz",
+      "year": null,
+      "local": "./assets/portraits/player/wd-toyz-c2992c71.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Kurtis_%22Toyz%22_Lau_Wai-kin_%28April_2020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Kurtis_%22Toyz%22_Lau_Wai-kin_(April_2020).jpg",
+      "credit": "健人蓋伊 · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 5530,
+      "dimensions": [
+        253,
+        320
+      ],
+      "sha256": "89b97d493c6d4fc368a3b11cf3d341ee757505abb8c5ca6805026bdb39586cce",
+      "identitySource": "http://www.wikidata.org/entity/Q17499254",
+      "liquipedia": "leagueoflegends/Toyz"
+    },
+    {
+      "role": "player",
+      "name": "Ucal",
+      "year": null,
+      "local": "./assets/portraits/player/wd-ucal-da4a50c1.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/9/9e/180908_LCK_SUMMER_FINAL_%EC%9D%B8%EC%B2%9C_%EC%82%BC%EC%82%B0%EC%B2%B4%EC%9C%A1%EA%B4%80_vsGRF_-KTRolster_-Ucal_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:180908_LCK_SUMMER_FINAL_%EC%9D%B8%EC%B2%9C_%EC%82%BC%EC%82%B0%EC%B2%B4%EC%9C%A1%EA%B4%80_vsGRF_-KTRolster_-Ucal_(3).jpg",
+      "credit": "TEENAGE DREAM · CC BY 4.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "bytes": 8832,
+      "dimensions": [
+        224,
+        320
+      ],
+      "sha256": "c7655de8eef1289040cfc3cd13dfab033c8e4a57c88b150e7eb872d57534331f",
+      "identitySource": "http://www.wikidata.org/entity/Q97197596",
+      "liquipedia": "leagueoflegends/Ucal"
+    },
+    {
+      "role": "player",
+      "name": "Vulcan",
+      "year": null,
+      "local": "./assets/portraits/player/wd-vulcan-4e8ff5bd.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Vulcan_at_2021_Worlds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Vulcan_at_2021_Worlds.jpg",
+      "credit": "Liga Latinoamérica (LLA) · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 10962,
+      "dimensions": [
+        320,
+        245
+      ],
+      "sha256": "3fc78903505b047a6e94475a6d7bfbc3ba9df85b148b8162a01d863dec9b98cb",
+      "identitySource": "http://www.wikidata.org/entity/Q111830979",
+      "liquipedia": "leagueoflegends/Vulcan"
+    },
+    {
+      "role": "player",
+      "name": "WildTurtle",
+      "year": null,
+      "local": "./assets/portraits/player/wd-wildturtle-8998dba4.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Wildturtle_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Wildturtle_2019.jpg",
+      "credit": "dGon - 2:44 · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 8328,
+      "dimensions": [
+        277,
+        320
+      ],
+      "sha256": "47bef46f25fb13f1acb7909a453461f3d4400cd56fe107014fd65eec512b1695",
+      "identitySource": "http://www.wikidata.org/entity/Q24006186",
+      "liquipedia": "leagueoflegends/WildTurtle"
+    },
+    {
+      "role": "player",
+      "name": "Wunder",
+      "year": null,
+      "local": "./assets/portraits/player/wd-wunder-7b73fe3b.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Wunder_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Wunder_in_2021.jpg",
+      "credit": "G2 Esports · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 8084,
+      "dimensions": [
+        292,
+        320
+      ],
+      "sha256": "ff17d104f5a3002526e258467473e589514a06c37afc8ec7dabffbaab9d49957",
+      "identitySource": "http://www.wikidata.org/entity/Q64563088",
+      "liquipedia": "leagueoflegends/Wunder"
+    },
+    {
+      "role": "player",
+      "name": "XiaoWeiXiao",
+      "year": null,
+      "local": "./assets/portraits/player/wd-xiaoweixiao-731af178.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/a/ab/XiaoWeiXiao%2C_NA_LCS_2015_Summer_Split.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:XiaoWeiXiao,_NA_LCS_2015_Summer_Split.jpg",
+      "credit": "YinChannel · CC BY 2.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "bytes": 9826,
+      "dimensions": [
+        246,
+        320
+      ],
+      "sha256": "73ea5e0d9fa24da21183be9eb86a895f261be2b825f18aec01c8a781c7e61a2c",
+      "identitySource": "http://www.wikidata.org/entity/Q24851517",
+      "liquipedia": "leagueoflegends/XiaoWeiXiao"
+    },
+    {
+      "role": "player",
+      "name": "Xmithie",
+      "year": null,
+      "local": "./assets/portraits/player/wd-xmithie-c57d845b.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Xmithie_at_the_NA_LCS_Spring_2016_Finals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Xmithie_at_the_NA_LCS_Spring_2016_Finals.jpg",
+      "credit": "Kevin Chang for Team Liquid · CC BY-SA 4.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "bytes": 8236,
+      "dimensions": [
+        320,
+        303
+      ],
+      "sha256": "d1c87a0a708ff63b5c7f5a1d340cea98e601eb062eba99a8965fc9680d2f639b",
+      "identitySource": "http://www.wikidata.org/entity/Q23888383",
+      "liquipedia": "leagueoflegends/Xmithie"
+    },
+    {
+      "role": "player",
+      "name": "Xpecial",
+      "year": null,
+      "local": "./assets/portraits/player/wd-xpecial-3de5363c.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/9/90/Xpecial%2C_NA_LCS_2015_Summer_Split_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Xpecial,_NA_LCS_2015_Summer_Split_(2).jpg",
+      "credit": "YinChannel · CC BY 2.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "bytes": 9060,
+      "dimensions": [
+        249,
+        320
+      ],
+      "sha256": "66c4ac72dba0e62d3cb17b1d9b3f3a0c3f4bc182b481b82390e9968fff915f0b",
+      "identitySource": "http://www.wikidata.org/entity/Q22077925",
+      "liquipedia": "leagueoflegends/Xpecial"
+    },
+    {
+      "role": "player",
+      "name": "xPeke",
+      "year": null,
+      "local": "./assets/portraits/player/wd-xpeke-67fb2ded.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/4/4e/XPeke_at_2015_League_of_Legends_Worlds_crop.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeke_at_2015_League_of_Legends_Worlds_crop.jpeg",
+      "credit": "Bruce Liu · CC BY-SA 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "bytes": 10226,
+      "dimensions": [
+        249,
+        320
+      ],
+      "sha256": "b767524f73a1ff07a2ad0a2913fd9b6643cd9db91142326878317898f5ba43df",
+      "identitySource": "http://www.wikidata.org/entity/Q21039401",
+      "liquipedia": "leagueoflegends/XPeke"
+    },
+    {
+      "role": "player",
+      "name": "YellOwStaR",
+      "year": null,
+      "local": "./assets/portraits/player/wd-yellowstar-4667b7ac.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/4/43/YellOwStaR_at_the_NA_LCS_Spring_2016_Finals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:YellOwStaR_at_the_NA_LCS_Spring_2016_Finals.jpg",
+      "credit": "Kevin Chang for Team Liquid · CC BY-SA 4.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "bytes": 11190,
+      "dimensions": [
+        276,
+        320
+      ],
+      "sha256": "3b87aa05be5c728f670a2dc64140f36df42dfa154cc8e5d574b7254deed7d8b7",
+      "identitySource": "http://www.wikidata.org/entity/Q22122590",
+      "liquipedia": "leagueoflegends/YellOwStaR"
+    },
+    {
+      "role": "player",
+      "name": "Zven",
+      "year": null,
+      "local": "./assets/portraits/player/wd-zven-1454dc66.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/6/64/Zven_at_2015_League_of_Legends_Worlds_crop.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Zven_at_2015_League_of_Legends_Worlds_crop.jpeg",
+      "credit": "Bruce Liu · CC BY-SA 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "bytes": 10866,
+      "dimensions": [
+        253,
+        320
+      ],
+      "sha256": "db2a6674f2a998aec023b38c9130a724783e3b6b1e536ef709e770e74b2b2c3b",
+      "identitySource": "http://www.wikidata.org/entity/Q28225776",
+      "liquipedia": "leagueoflegends/Zven"
     }
   ]
 }

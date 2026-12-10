@@ -1,0 +1,886 @@
+{
+  "entries": [
+    {
+      "role": "player",
+      "name": "Acorn",
+      "slug": "wd-acorn-84f0ceca",
+      "file": "Acorn at Worlds 2015.jpeg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q97198865",
+      "liquipedia": "leagueoflegends/Acorn"
+    },
+    {
+      "role": "player",
+      "name": "Alex Ich",
+      "slug": "wd-alex-ich-9e8c8e3a",
+      "file": "Alex Ich 2014 interview.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q24809882",
+      "liquipedia": "leagueoflegends/Alex_Ich"
+    },
+    {
+      "role": "player",
+      "name": "aphromoo",
+      "slug": "wd-aphromoo-f3d9e742",
+      "file": "Aphromoo at NA LCS Spring 2016 Finals.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q23888377",
+      "liquipedia": "leagueoflegends/Aphromoo"
+    },
+    {
+      "role": "player",
+      "name": "Arrow",
+      "slug": "wd-arrow-864ea39f",
+      "file": "Arrow at KT Rolster vs KOO Tigers, 18 October 2015 London (125678575).jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q97194644",
+      "liquipedia": "leagueoflegends/Arrow"
+    },
+    {
+      "role": "player",
+      "name": "Balls",
+      "slug": "wd-balls-348d77e9",
+      "file": "Balls at 2015 Worlds.jpeg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q24663903",
+      "liquipedia": "leagueoflegends/Balls"
+    },
+    {
+      "role": "player",
+      "name": "Biofrost",
+      "slug": "wd-biofrost-01e000af",
+      "file": "Biofrost at the NA LCS Summer 2016 Finals.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q25338571",
+      "liquipedia": "leagueoflegends/Biofrost"
+    },
+    {
+      "role": "player",
+      "name": "Bjergsen",
+      "slug": "wd-bjergsen-ae68970c",
+      "file": "Bjergsen at 2015 Worlds.jpeg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q19959009",
+      "liquipedia": "leagueoflegends/Bjergsen"
+    },
+    {
+      "role": "player",
+      "name": "Blaber",
+      "slug": "wd-blaber-96771e0b",
+      "file": "Blaber at 2021 Worlds.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q106812214",
+      "liquipedia": "leagueoflegends/Blaber"
+    },
+    {
+      "role": "player",
+      "name": "brTT",
+      "slug": "wd-brtt-8345a04a",
+      "file": "BrTT at IEM Sao Paulo 2014.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q37491736",
+      "liquipedia": "leagueoflegends/BrTT"
+    },
+    {
+      "role": "player",
+      "name": "Bunny FuFuu",
+      "slug": "wd-bunny-fufuu-47b22808",
+      "file": "Bunny FuFuu, NA LCS 2015 Summer Split.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q25001332",
+      "liquipedia": "leagueoflegends/Bunny_FuFuu"
+    },
+    {
+      "role": "player",
+      "name": "Bwipo",
+      "slug": "wd-bwipo-725f4add",
+      "file": "Bwipo in 2024 - 03 (cropped).jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q108242849",
+      "liquipedia": "leagueoflegends/Bwipo"
+    },
+    {
+      "role": "player",
+      "name": "Cabochard",
+      "slug": "wd-cabochard-2331ed80",
+      "file": "KC Cabochard.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q27733803",
+      "liquipedia": "leagueoflegends/Cabochard"
+    },
+    {
+      "role": "player",
+      "name": "Caliste",
+      "slug": "wd-caliste-c136d68c",
+      "file": "Caliste au KCX4.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q132277933",
+      "liquipedia": "leagueoflegends/Caliste"
+    },
+    {
+      "role": "player",
+      "name": "Canna",
+      "slug": "wd-canna-a9debe16",
+      "file": "Canna in 2020 interview.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q96374369",
+      "liquipedia": "leagueoflegends/Canna"
+    },
+    {
+      "role": "player",
+      "name": "Caps",
+      "slug": "wd-caps-70952352",
+      "file": "Caps 2025.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q60734644",
+      "liquipedia": "leagueoflegends/CaPs"
+    },
+    {
+      "role": "player",
+      "name": "Clearlove",
+      "slug": "wd-clearlove-c26f4ab1",
+      "file": "Clearlove, 2015 LPL season.jpeg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q24450452",
+      "liquipedia": "leagueoflegends/Clearlove"
+    },
+    {
+      "role": "player",
+      "name": "CoreJJ",
+      "slug": "wd-corejj-30901de7",
+      "file": "CoreJJ, NA LCS 2015 Summer Split Week 6 Day 2.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q97338637",
+      "liquipedia": "leagueoflegends/CoreJJ"
+    },
+    {
+      "role": "player",
+      "name": "Damonte",
+      "slug": "wd-damonte-b95b0cde",
+      "file": "Tanner Damonte (October 2018).jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q78033722",
+      "liquipedia": "leagueoflegends/Damonte"
+    },
+    {
+      "role": "player",
+      "name": "DanDy",
+      "slug": "wd-dandy-61896435",
+      "file": "DanDy in 2015.jpeg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q97961577",
+      "liquipedia": "leagueoflegends/DanDy"
+    },
+    {
+      "role": "player",
+      "name": "Dardoch",
+      "slug": "wd-dardoch-a08ec34b",
+      "file": "AMA with Dardoch screenshot (cropped).jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q24809940",
+      "liquipedia": "leagueoflegends/Dardoch"
+    },
+    {
+      "role": "player",
+      "name": "Darshan",
+      "slug": "wd-darshan-64a0377a",
+      "file": "Darshan at the NA LCS Spring 2016.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q24005764",
+      "liquipedia": "leagueoflegends/Darshan"
+    },
+    {
+      "role": "player",
+      "name": "Diamondprox",
+      "slug": "wd-diamondprox-b936b254",
+      "file": "Diamondprox in 2016.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q24809883",
+      "liquipedia": "leagueoflegends/Diamondprox"
+    },
+    {
+      "role": "player",
+      "name": "Doinb",
+      "slug": "wd-doinb-37c0c9a1",
+      "file": "Doinb in Journey to the Top - 2022 LPL Spring Split.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q65029296",
+      "liquipedia": "leagueoflegends/Doinb"
+    },
+    {
+      "role": "player",
+      "name": "Doublelift",
+      "slug": "wd-doublelift-cdd86ac2",
+      "file": "Doublelift.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q21621198",
+      "liquipedia": "leagueoflegends/Doublelift"
+    },
+    {
+      "role": "player",
+      "name": "Dyrus",
+      "slug": "wd-dyrus-71539c30",
+      "file": "Dyrus in 2015.jpeg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q16234631",
+      "liquipedia": "leagueoflegends/Dyrus"
+    },
+    {
+      "role": "player",
+      "name": "Edward",
+      "slug": "wd-edward-2632ec06",
+      "file": "DH Leipzig16 EDward GoSu Pepper.JPG",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q128387152",
+      "liquipedia": "leagueoflegends/Edward"
+    },
+    {
+      "role": "player",
+      "name": "Expect",
+      "slug": "wd-expect-77f2f036",
+      "file": "Expect AMA with G2 Esports.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q25340124",
+      "liquipedia": "leagueoflegends/Expect"
+    },
+    {
+      "role": "player",
+      "name": "Febiven",
+      "slug": "wd-febiven-2e9557fa",
+      "file": "Febiven, EU LCS Spring 2016 Playoffs.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q26251125",
+      "liquipedia": "leagueoflegends/FEBIVEN"
+    },
+    {
+      "role": "player",
+      "name": "Fenix",
+      "slug": "wd-fenix-b170f30d",
+      "file": "Fenix on Fox Tales.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q16178349",
+      "liquipedia": "leagueoflegends/Fenix"
+    },
+    {
+      "role": "player",
+      "name": "Flame",
+      "slug": "wd-flame-bd9dc5f7",
+      "file": "Flame at Worlds 2015.jpeg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q16182689",
+      "liquipedia": "leagueoflegends/Flame"
+    },
+    {
+      "role": "player",
+      "name": "FORG1VEN",
+      "slug": "wd-forg1ven-0f31cfee",
+      "file": "Forg1ven, EU LCS Spring 2016 Playoffs.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q24809884",
+      "liquipedia": "leagueoflegends/FORG1VEN"
+    },
+    {
+      "role": "player",
+      "name": "Froggen",
+      "slug": "wd-froggen-dd187a9c",
+      "file": "Froggen at All-Star Los Angeles 2015.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q21730858",
+      "liquipedia": "leagueoflegends/Froggen"
+    },
+    {
+      "role": "player",
+      "name": "GodV",
+      "slug": "wd-godv-0e64cda3",
+      "file": "GodV at Worlds 2015.jpeg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q22774420",
+      "liquipedia": "leagueoflegends/GODV"
+    },
+    {
+      "role": "player",
+      "name": "Gogoing",
+      "slug": "wd-gogoing-ec98ecb8",
+      "file": "Gogoing, 2015 LPL season.jpeg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q22774505",
+      "liquipedia": "leagueoflegends/Gogoing"
+    },
+    {
+      "role": "player",
+      "name": "Gori",
+      "slug": "wd-gori-f1174614",
+      "file": "Gori at MSI 2023.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q105705272",
+      "liquipedia": "leagueoflegends/Gori"
+    },
+    {
+      "role": "player",
+      "name": "GorillA",
+      "slug": "wd-gorilla-541f42d7",
+      "file": "GorillA (Kang Beom-hyun 고릴라) at LoL Worlds 2015.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q97338848",
+      "liquipedia": "leagueoflegends/GorillA"
+    },
+    {
+      "role": "player",
+      "name": "Hans Sama",
+      "slug": "wd-hans-sama-2f425beb",
+      "file": "Hans Sama 2025.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q59209940",
+      "liquipedia": "leagueoflegends/Hans_Sama"
+    },
+    {
+      "role": "player",
+      "name": "Hauntzer",
+      "slug": "wd-hauntzer-de921db4",
+      "file": "Hauntzer at the NA LCS Spring 2016 Finals.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q22004840",
+      "liquipedia": "leagueoflegends/Hauntzer"
+    },
+    {
+      "role": "player",
+      "name": "Hojin",
+      "slug": "wd-hojin-e4b6d7e0",
+      "file": "Hojin (Lee Ho-jin 이호진) at 2015 LoL Worlds.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q97961634",
+      "liquipedia": "leagueoflegends/Hojin"
+    },
+    {
+      "role": "player",
+      "name": "Huhi",
+      "slug": "wd-huhi-797fa488",
+      "file": "Huhi at the NA LCS Spring 2016 Finals.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q23888389",
+      "liquipedia": "leagueoflegends/Huhi"
+    },
+    {
+      "role": "player",
+      "name": "Huni",
+      "slug": "wd-huni-8ca03018",
+      "file": "Heo \"Huni\" Seung-hoon (October 2018).jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q22964633",
+      "liquipedia": "leagueoflegends/Huni"
+    },
+    {
+      "role": "player",
+      "name": "Hylissang",
+      "slug": "wd-hylissang-ad6bbb67",
+      "file": "Hylissang at IEM San Jose 2015.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q111091716",
+      "liquipedia": "leagueoflegends/Hylissang"
+    },
+    {
+      "role": "player",
+      "name": "Impact",
+      "slug": "wd-impact-6f61f46c",
+      "file": "Impact at LoL World Championship 2013 (cropped).jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q24852457",
+      "liquipedia": "leagueoflegends/Impact"
+    },
+    {
+      "role": "player",
+      "name": "Jankos",
+      "slug": "wd-jankos-4430af97",
+      "file": "Marcin Jankowski (2019).jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q63418190",
+      "liquipedia": "leagueoflegends/Jankos"
+    },
+    {
+      "role": "player",
+      "name": "Jensen",
+      "slug": "wd-jensen-c87f42bd",
+      "file": "Jensen at NA LCS Summer 2016 Finals.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q22278396",
+      "liquipedia": "leagueoflegends/Jensen"
+    },
+    {
+      "role": "player",
+      "name": "Kanavi",
+      "slug": "wd-kanavi-3e693265",
+      "file": "Kanavi 2020 interview.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q97194967",
+      "liquipedia": "leagueoflegends/Kanavi"
+    },
+    {
+      "role": "player",
+      "name": "Karsa",
+      "slug": "wd-karsa-451fdd4d",
+      "file": "Karsa.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q24663888",
+      "liquipedia": "leagueoflegends/Karsa"
+    },
+    {
+      "role": "player",
+      "name": "KiWiKiD",
+      "slug": "wd-kiwikid-09f63c79",
+      "file": "KiWiKiD, NA LCS 2015 Summer Split Week 6 Day 2.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q24900811",
+      "liquipedia": "leagueoflegends/KiWiKiD"
+    },
+    {
+      "role": "player",
+      "name": "Knight",
+      "slug": "wd-knight-ce1d801d",
+      "file": "Knight in 2021 - 01.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q97200322",
+      "liquipedia": "leagueoflegends/Knight"
+    },
+    {
+      "role": "player",
+      "name": "Kuro",
+      "slug": "wd-kuro-20d8a8ff",
+      "file": "KurO (Lee Seo-haeng 이서행) at 2015 LoL Worlds.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q97206304",
+      "liquipedia": "leagueoflegends/Kuro"
+    },
+    {
+      "role": "player",
+      "name": "LemonNation",
+      "slug": "wd-lemonnation-5879b6bd",
+      "file": "LemonNation at IEM 2014 San Jose.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q22690917",
+      "liquipedia": "leagueoflegends/LemonNation"
+    },
+    {
+      "role": "player",
+      "name": "Licorice",
+      "slug": "wd-licorice-8a60896f",
+      "file": "Licorice 2019 Worlds Interview.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q111952674",
+      "liquipedia": "leagueoflegends/Licorice"
+    },
+    {
+      "role": "player",
+      "name": "Looper",
+      "slug": "wd-looper-63a2676c",
+      "file": "Looper at Masters 3 vs LGD Gaming, 19 July 2015 Shanghai (115499849).jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q97883802",
+      "liquipedia": "leagueoflegends/Looper"
+    },
+    {
+      "role": "player",
+      "name": "MadLife",
+      "slug": "wd-madlife-0fd479c7",
+      "file": "141019 WCS 2014 매드라이프(MadLife) (4).jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q12625376",
+      "liquipedia": "leagueoflegends/MadLife"
+    },
+    {
+      "role": "player",
+      "name": "Mafa",
+      "slug": "wd-mafa-bc1b3161",
+      "file": "Mafa (Won Sang-yeon 원상연) at 2015 LoL Worlds.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q97961628",
+      "liquipedia": "leagueoflegends/Mafa"
+    },
+    {
+      "role": "player",
+      "name": "Meteos",
+      "slug": "wd-meteos-9d3d937d",
+      "file": "Meteos during match 2014 LCS Spring.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q30121889",
+      "liquipedia": "leagueoflegends/Meteos"
+    },
+    {
+      "role": "player",
+      "name": "Mikyx",
+      "slug": "wd-mikyx-f77811c1",
+      "file": "Mikyx.png",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q125255324",
+      "liquipedia": "leagueoflegends/Mikyx"
+    },
+    {
+      "role": "player",
+      "name": "Mithy",
+      "slug": "wd-mithy-65599bb2",
+      "file": "Mithy at 2015 League of Legends World Championship quarter-finals (1cun0140) (cropped).jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q25338572",
+      "liquipedia": "leagueoflegends/Mithy"
+    },
+    {
+      "role": "player",
+      "name": "Morgan",
+      "slug": "wd-morgan-d2a1ba78",
+      "file": "LoL Morgan interview 2020.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q112020814",
+      "liquipedia": "leagueoflegends/Morgan"
+    },
+    {
+      "role": "player",
+      "name": "Nagne",
+      "slug": "wd-nagne-535ce24c",
+      "file": "Nagne (Kim Sang-moon 김상문) at 2015 LoL Worlds.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q97961592",
+      "liquipedia": "leagueoflegends/Nagne"
+    },
+    {
+      "role": "player",
+      "name": "Oner",
+      "slug": "wd-oner-a6018459",
+      "file": "Oner at Worlds 2025.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q105705427",
+      "liquipedia": "leagueoflegends/Oner"
+    },
+    {
+      "role": "player",
+      "name": "Perkz",
+      "slug": "wd-perkz-355016cf",
+      "file": "Perkz 2020.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q25338570",
+      "liquipedia": "leagueoflegends/Perkz"
+    },
+    {
+      "role": "player",
+      "name": "Peyz",
+      "slug": "wd-peyz-534ac05a",
+      "file": "GEN Peyz 2023.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q122945574",
+      "liquipedia": "leagueoflegends/Peyz"
+    },
+    {
+      "role": "player",
+      "name": "Piglet",
+      "slug": "wd-piglet-3358acbe",
+      "file": "Piglet, NA LCS 2015 Summer Split Week.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q25190446",
+      "liquipedia": "leagueoflegends/Piglet"
+    },
+    {
+      "role": "player",
+      "name": "Pobelter",
+      "slug": "wd-pobelter-c08d8cbe",
+      "file": "Pobelter at the NA LCS Summer 2016 playoffs.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q24006248",
+      "liquipedia": "leagueoflegends/Pobelter"
+    },
+    {
+      "role": "player",
+      "name": "PowerOfEvil",
+      "slug": "wd-powerofevil-0e8de87f",
+      "file": "PowerOfEvil at IEM 2015 San Jose.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q111145870",
+      "liquipedia": "leagueoflegends/PowerOfEvil"
+    },
+    {
+      "role": "player",
+      "name": "Quas",
+      "slug": "wd-quas-2969e7b8",
+      "file": "Quas, NA LCS 2015 Summer Split Week 6 Day 2.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q25190525",
+      "liquipedia": "leagueoflegends/Quas"
+    },
+    {
+      "role": "player",
+      "name": "Reapered",
+      "slug": "wd-reapered-3bd593cc",
+      "file": "Reapered at NA LCS Summer 2016.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q16181072",
+      "liquipedia": "leagueoflegends/Reapered"
+    },
+    {
+      "role": "player",
+      "name": "Reginald",
+      "slug": "wd-reginald-be37e56f",
+      "file": "Andy \"Reginald\" Dinh.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q4760603",
+      "liquipedia": "leagueoflegends/Reginald"
+    },
+    {
+      "role": "player",
+      "name": "Reignover",
+      "slug": "wd-reignover-96241b38",
+      "file": "Reignover at the NA LCS Spring 2016 playoffs.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q24006247",
+      "liquipedia": "leagueoflegends/Reignover"
+    },
+    {
+      "role": "player",
+      "name": "Rekkles",
+      "slug": "wd-rekkles-d866dcab",
+      "file": "Rekkles in 2021.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q18608567",
+      "liquipedia": "leagueoflegends/Rekkles"
+    },
+    {
+      "role": "player",
+      "name": "Rush",
+      "slug": "wd-rush-2d1fd008",
+      "file": "Rush on Fox Tales.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q24549952",
+      "liquipedia": "leagueoflegends/Rush"
+    },
+    {
+      "role": "player",
+      "name": "Santorin",
+      "slug": "wd-santorin-48302144",
+      "file": "Santorin at 2015 Worlds.jpeg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q27923620",
+      "liquipedia": "leagueoflegends/Santorin"
+    },
+    {
+      "role": "player",
+      "name": "Scarra",
+      "slug": "wd-scarra-cbc6f9f9",
+      "file": "Scarra 2020.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q100384568",
+      "liquipedia": "leagueoflegends/Scarra"
+    },
+    {
+      "role": "player",
+      "name": "Score",
+      "slug": "wd-score-a575b798",
+      "file": "Score (Go Dong-bin 고동빈) at 2015 LoL Worlds.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q97420131",
+      "liquipedia": "leagueoflegends/Score"
+    },
+    {
+      "role": "player",
+      "name": "Smeb",
+      "slug": "wd-smeb-c80a45f3",
+      "file": "Smeb 2018 interview.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q24084741",
+      "liquipedia": "leagueoflegends/Smeb"
+    },
+    {
+      "role": "player",
+      "name": "Sneaky",
+      "slug": "wd-sneaky-f00dbe22",
+      "file": "Sneaky at NA LCS Summer 2016 Finals.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q22058826",
+      "liquipedia": "leagueoflegends/Sneaky"
+    },
+    {
+      "role": "player",
+      "name": "sOAZ",
+      "slug": "wd-soaz-9c126a70",
+      "file": "Soaz at IEM 2015 San Jose.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q32945112",
+      "liquipedia": "leagueoflegends/SOAZ"
+    },
+    {
+      "role": "player",
+      "name": "SofM",
+      "slug": "wd-sofm-502596e4",
+      "file": "SofM.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q99228005",
+      "liquipedia": "leagueoflegends/SofM"
+    },
+    {
+      "role": "player",
+      "name": "Spirit",
+      "slug": "wd-spirit-a68999ad",
+      "file": "Spirit in 2015 LPL season.jpeg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q28421678",
+      "liquipedia": "leagueoflegends/Spirit"
+    },
+    {
+      "role": "player",
+      "name": "Ssumday",
+      "slug": "wd-ssumday-02b1a09b",
+      "file": "Ssumday at 2015 Worlds.jpeg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q97196508",
+      "liquipedia": "leagueoflegends/Ssumday"
+    },
+    {
+      "role": "player",
+      "name": "Stixxay",
+      "slug": "wd-stixxay-535f57b8",
+      "file": "Stixxay at the NA LCS Spring 2016 Finals.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q23888232",
+      "liquipedia": "leagueoflegends/Stixxay"
+    },
+    {
+      "role": "player",
+      "name": "Svenskeren",
+      "slug": "wd-svenskeren-f62d74eb",
+      "file": "Svenskeren at the NA LCS Summer 2016 Finals.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q22122588",
+      "liquipedia": "leagueoflegends/Svenskeren"
+    },
+    {
+      "role": "player",
+      "name": "Targamas",
+      "slug": "wd-targamas-d96f562f",
+      "file": "Targamas G2.png",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q121298161",
+      "liquipedia": "leagueoflegends/Targamas"
+    },
+    {
+      "role": "player",
+      "name": "Toyz",
+      "slug": "wd-toyz-c2992c71",
+      "file": "Kurtis \"Toyz\" Lau Wai-kin (April 2020).jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q17499254",
+      "liquipedia": "leagueoflegends/Toyz"
+    },
+    {
+      "role": "player",
+      "name": "Trick",
+      "slug": "wd-trick-f39d5149",
+      "file": "Trick in 2017.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q25340127",
+      "liquipedia": "leagueoflegends/Trick"
+    },
+    {
+      "role": "player",
+      "name": "Ucal",
+      "slug": "wd-ucal-da4a50c1",
+      "file": "180908 LCK SUMMER FINAL 인천 삼산체육관 vsGRF -KTRolster -Ucal (3).jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q97197596",
+      "liquipedia": "leagueoflegends/Ucal"
+    },
+    {
+      "role": "player",
+      "name": "Vulcan",
+      "slug": "wd-vulcan-4e8ff5bd",
+      "file": "Vulcan at 2021 Worlds.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q111830979",
+      "liquipedia": "leagueoflegends/Vulcan"
+    },
+    {
+      "role": "player",
+      "name": "WildTurtle",
+      "slug": "wd-wildturtle-8998dba4",
+      "file": "Wildturtle 2019.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q24006186",
+      "liquipedia": "leagueoflegends/WildTurtle"
+    },
+    {
+      "role": "player",
+      "name": "Wunder",
+      "slug": "wd-wunder-7b73fe3b",
+      "file": "Wunder in 2021.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q64563088",
+      "liquipedia": "leagueoflegends/Wunder"
+    },
+    {
+      "role": "player",
+      "name": "XiaoWeiXiao",
+      "slug": "wd-xiaoweixiao-731af178",
+      "file": "XiaoWeiXiao, NA LCS 2015 Summer Split.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q24851517",
+      "liquipedia": "leagueoflegends/XiaoWeiXiao"
+    },
+    {
+      "role": "player",
+      "name": "Xmithie",
+      "slug": "wd-xmithie-c57d845b",
+      "file": "Xmithie at the NA LCS Spring 2016 Finals.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q23888383",
+      "liquipedia": "leagueoflegends/Xmithie"
+    },
+    {
+      "role": "player",
+      "name": "Xpecial",
+      "slug": "wd-xpecial-3de5363c",
+      "file": "Xpecial, NA LCS 2015 Summer Split (2).jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q22077925",
+      "liquipedia": "leagueoflegends/Xpecial"
+    },
+    {
+      "role": "player",
+      "name": "xPeke",
+      "slug": "wd-xpeke-67fb2ded",
+      "file": "XPeke at 2015 League of Legends Worlds crop.jpeg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q21039401",
+      "liquipedia": "leagueoflegends/XPeke"
+    },
+    {
+      "role": "player",
+      "name": "YellOwStaR",
+      "slug": "wd-yellowstar-4667b7ac",
+      "file": "YellOwStaR at the NA LCS Spring 2016 Finals.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q22122590",
+      "liquipedia": "leagueoflegends/YellOwStaR"
+    },
+    {
+      "role": "player",
+      "name": "Yike",
+      "slug": "wd-yike-f83e2cfd",
+      "file": "Px-KC Yike LEC Versus 2026.jped.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q138818774",
+      "liquipedia": "leagueoflegends/Yike"
+    },
+    {
+      "role": "player",
+      "name": "Zeus",
+      "slug": "wd-zeus-5667ef73",
+      "file": "Zeus 2024 post-match interview.jpg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q105488493",
+      "liquipedia": "leagueoflegends/Zeus"
+    },
+    {
+      "role": "player",
+      "name": "Zven",
+      "slug": "wd-zven-1454dc66",
+      "file": "Zven at 2015 League of Legends Worlds crop.jpeg",
+      "year": null,
+      "wikidata": "http://www.wikidata.org/entity/Q28225776",
+      "liquipedia": "leagueoflegends/Zven"
+    }
+  ]
+}
