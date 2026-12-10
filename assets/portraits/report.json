@@ -1,6 +1,6 @@
 {
-  "imported": 20,
-  "preserved": 9,
+  "imported": 0,
+  "preserved": 29,
   "total": 38,
   "results": [
     {
@@ -12,13 +12,13 @@
     {
       "name": "호날두",
       "file": "Cristiano Ronaldo 2018.jpg",
-      "status": "imported",
+      "status": "preserved",
       "bytes": 10604
     },
     {
       "name": "Chovy",
       "file": "Chovy Season Kickoff 2023.jpg",
-      "status": "imported",
+      "status": "preserved",
       "bytes": 10646
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "Peanut",
       "file": "GEN Peanut 2019.jpg",
-      "status": "imported",
+      "status": "preserved",
       "bytes": 8242
     },
     {
@@ -54,7 +54,7 @@
     {
       "name": "Faker",
       "file": "T1 Faker Lee Sang-Hyeok in a 2026 Interview.png",
-      "status": "imported",
+      "status": "preserved",
       "bytes": 6922
     },
     {
@@ -78,7 +78,7 @@
     {
       "name": "Doran",
       "file": "Doran 2025.jpg",
-      "status": "imported",
+      "status": "preserved",
       "bytes": 7752
     },
     {
@@ -90,25 +90,25 @@
     {
       "name": "Bengi",
       "file": "Bengi 2017 interview.jpg",
-      "status": "imported",
+      "status": "preserved",
       "bytes": 9192
     },
     {
       "name": "호날두",
       "file": "CR7Portugal24.jpg",
-      "status": "imported",
+      "status": "preserved",
       "bytes": 16878
     },
     {
       "name": "kkOma",
       "file": "KkOma at 2015 League of Legends World Championship.jpg",
-      "status": "imported",
+      "status": "preserved",
       "bytes": 6232
     },
     {
       "name": "kkOma",
       "file": "KkOma 2017 interview.jpg",
-      "status": "imported",
+      "status": "preserved",
       "bytes": 18172
     },
     {
@@ -120,19 +120,19 @@
     {
       "name": "kkOma",
       "file": "Kkoma 2025.jpg",
-      "status": "imported",
+      "status": "preserved",
       "bytes": 4298
     },
     {
       "name": "Caedrel",
       "file": "Caedrel ohnePixel 2025 01.png",
-      "status": "imported",
+      "status": "preserved",
       "bytes": 6842
     },
     {
       "name": "Kobe",
       "file": "Kobe at the 2015 League of Legends World Championship group stage (124648409).jpg",
-      "status": "imported",
+      "status": "preserved",
       "bytes": 7760
     },
     {
@@ -144,19 +144,19 @@
     {
       "name": "Deft",
       "file": "Deft, 2015 LPL season.jpeg",
-      "status": "imported",
+      "status": "preserved",
       "bytes": 13516
     },
     {
       "name": "Deft",
       "file": "Deft interview in 2022.jpg",
-      "status": "imported",
+      "status": "preserved",
       "bytes": 7644
     },
     {
       "name": "Deft",
       "file": "Deft at Worlds 2023 Swiss (cropped).jpg",
-      "status": "imported",
+      "status": "preserved",
       "bytes": 5880
     },
     {
@@ -168,7 +168,7 @@
     {
       "name": "Keria",
       "file": "Keria, 2023 worlds winning team interview.jpg",
-      "status": "imported",
+      "status": "preserved",
       "bytes": 5856
     },
     {
@@ -204,13 +204,13 @@
     {
       "name": "Canyon",
       "file": "Canyon at Worlds 2023 Swiss (cropped).jpg",
-      "status": "imported",
+      "status": "preserved",
       "bytes": 2366
     },
     {
       "name": "ShowMaker",
       "file": "Showmaker, fomos esports 2019.png",
-      "status": "imported",
+      "status": "preserved",
       "bytes": 8652
     },
     {
@@ -222,13 +222,13 @@
     {
       "name": "Peanut",
       "file": "Peanut 2025.jpg",
-      "status": "imported",
+      "status": "preserved",
       "bytes": 9536
     },
     {
       "name": "Mata",
       "file": "Mata in 2015 LPL Summer.jpeg",
-      "status": "imported",
+      "status": "preserved",
       "bytes": 10534
     }
   ]

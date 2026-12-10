@@ -1,0 +1,595 @@
+{
+  "imported": 87,
+  "preserved": 0,
+  "total": 98,
+  "results": [
+    {
+      "name": "Acorn",
+      "file": "Acorn at Worlds 2015.jpeg",
+      "status": "imported",
+      "bytes": 13128
+    },
+    {
+      "name": "Alex Ich",
+      "file": "Alex Ich 2014 interview.jpg",
+      "status": "imported",
+      "bytes": 7006
+    },
+    {
+      "name": "aphromoo",
+      "file": "Aphromoo at NA LCS Spring 2016 Finals.jpg",
+      "status": "imported",
+      "bytes": 13436
+    },
+    {
+      "name": "Arrow",
+      "file": "Arrow at KT Rolster vs KOO Tigers, 18 October 2015 London (125678575).jpg",
+      "status": "imported",
+      "bytes": 8740
+    },
+    {
+      "name": "Balls",
+      "file": "Balls at 2015 Worlds.jpeg",
+      "status": "imported",
+      "bytes": 14740
+    },
+    {
+      "name": "Biofrost",
+      "file": "Biofrost at the NA LCS Summer 2016 Finals.jpg",
+      "status": "imported",
+      "bytes": 11616
+    },
+    {
+      "name": "Bjergsen",
+      "file": "Bjergsen at 2015 Worlds.jpeg",
+      "status": "imported",
+      "bytes": 9480
+    },
+    {
+      "name": "Blaber",
+      "file": "Blaber at 2021 Worlds.jpg",
+      "status": "imported",
+      "bytes": 15244
+    },
+    {
+      "name": "brTT",
+      "file": "BrTT at IEM Sao Paulo 2014.jpg",
+      "status": "imported",
+      "bytes": 5634
+    },
+    {
+      "name": "Bunny FuFuu",
+      "file": "Bunny FuFuu, NA LCS 2015 Summer Split.jpg",
+      "status": "imported",
+      "bytes": 8738
+    },
+    {
+      "name": "Bwipo",
+      "file": "Bwipo in 2024 - 03 (cropped).jpg",
+      "status": "imported",
+      "bytes": 8886
+    },
+    {
+      "name": "Cabochard",
+      "file": "KC Cabochard.jpg",
+      "status": "skipped",
+      "reason": "Image exceeds download limit"
+    },
+    {
+      "name": "Caliste",
+      "file": "Caliste au KCX4.jpg",
+      "status": "skipped",
+      "reason": "License not on allowlist: CC0"
+    },
+    {
+      "name": "Canna",
+      "file": "Canna in 2020 interview.jpg",
+      "status": "imported",
+      "bytes": 9772
+    },
+    {
+      "name": "Caps",
+      "file": "Caps 2025.jpg",
+      "status": "imported",
+      "bytes": 11130
+    },
+    {
+      "name": "Clearlove",
+      "file": "Clearlove, 2015 LPL season.jpeg",
+      "status": "imported",
+      "bytes": 10268
+    },
+    {
+      "name": "CoreJJ",
+      "file": "CoreJJ, NA LCS 2015 Summer Split Week 6 Day 2.jpg",
+      "status": "imported",
+      "bytes": 9548
+    },
+    {
+      "name": "Damonte",
+      "file": "Tanner Damonte (October 2018).jpg",
+      "status": "imported",
+      "bytes": 6616
+    },
+    {
+      "name": "DanDy",
+      "file": "DanDy in 2015.jpeg",
+      "status": "imported",
+      "bytes": 7988
+    },
+    {
+      "name": "Dardoch",
+      "file": "AMA with Dardoch screenshot (cropped).jpg",
+      "status": "imported",
+      "bytes": 5266
+    },
+    {
+      "name": "Darshan",
+      "file": "Darshan at the NA LCS Spring 2016.jpg",
+      "status": "imported",
+      "bytes": 10128
+    },
+    {
+      "name": "Diamondprox",
+      "file": "Diamondprox in 2016.jpg",
+      "status": "imported",
+      "bytes": 10258
+    },
+    {
+      "name": "Doinb",
+      "file": "Doinb in Journey to the Top - 2022 LPL Spring Split.jpg",
+      "status": "imported",
+      "bytes": 7904
+    },
+    {
+      "name": "Doublelift",
+      "file": "Doublelift.jpg",
+      "status": "imported",
+      "bytes": 6250
+    },
+    {
+      "name": "Dyrus",
+      "file": "Dyrus in 2015.jpeg",
+      "status": "imported",
+      "bytes": 10176
+    },
+    {
+      "name": "Edward",
+      "file": "DH Leipzig16 EDward GoSu Pepper.JPG",
+      "status": "imported",
+      "bytes": 10434
+    },
+    {
+      "name": "Expect",
+      "file": "Expect AMA with G2 Esports.jpg",
+      "status": "imported",
+      "bytes": 7380
+    },
+    {
+      "name": "Febiven",
+      "file": "Febiven, EU LCS Spring 2016 Playoffs.jpg",
+      "status": "imported",
+      "bytes": 7134
+    },
+    {
+      "name": "Fenix",
+      "file": "Fenix on Fox Tales.jpg",
+      "status": "imported",
+      "bytes": 6090
+    },
+    {
+      "name": "Flame",
+      "file": "Flame at Worlds 2015.jpeg",
+      "status": "imported",
+      "bytes": 10120
+    },
+    {
+      "name": "FORG1VEN",
+      "file": "Forg1ven, EU LCS Spring 2016 Playoffs.jpg",
+      "status": "imported",
+      "bytes": 9350
+    },
+    {
+      "name": "Froggen",
+      "file": "Froggen at All-Star Los Angeles 2015.jpg",
+      "status": "imported",
+      "bytes": 10118
+    },
+    {
+      "name": "GodV",
+      "file": "GodV at Worlds 2015.jpeg",
+      "status": "imported",
+      "bytes": 19414
+    },
+    {
+      "name": "Gogoing",
+      "file": "Gogoing, 2015 LPL season.jpeg",
+      "status": "imported",
+      "bytes": 10638
+    },
+    {
+      "name": "Gori",
+      "file": "Gori at MSI 2023.jpg",
+      "status": "imported",
+      "bytes": 14990
+    },
+    {
+      "name": "GorillA",
+      "file": "GorillA (Kang Beom-hyun 고릴라) at LoL Worlds 2015.jpg",
+      "status": "imported",
+      "bytes": 14214
+    },
+    {
+      "name": "Hans Sama",
+      "file": "Hans Sama 2025.jpg",
+      "status": "imported",
+      "bytes": 12090
+    },
+    {
+      "name": "Hauntzer",
+      "file": "Hauntzer at the NA LCS Spring 2016 Finals.jpg",
+      "status": "imported",
+      "bytes": 12940
+    },
+    {
+      "name": "Hojin",
+      "file": "Hojin (Lee Ho-jin 이호진) at 2015 LoL Worlds.jpg",
+      "status": "imported",
+      "bytes": 12136
+    },
+    {
+      "name": "Huhi",
+      "file": "Huhi at the NA LCS Spring 2016 Finals.jpg",
+      "status": "imported",
+      "bytes": 11626
+    },
+    {
+      "name": "Huni",
+      "file": "Heo \"Huni\" Seung-hoon (October 2018).jpg",
+      "status": "imported",
+      "bytes": 7870
+    },
+    {
+      "name": "Hylissang",
+      "file": "Hylissang at IEM San Jose 2015.jpg",
+      "status": "imported",
+      "bytes": 9064
+    },
+    {
+      "name": "Impact",
+      "file": "Impact at LoL World Championship 2013 (cropped).jpg",
+      "status": "imported",
+      "bytes": 10934
+    },
+    {
+      "name": "Jankos",
+      "file": "Marcin Jankowski (2019).jpg",
+      "status": "imported",
+      "bytes": 3852
+    },
+    {
+      "name": "Jensen",
+      "file": "Jensen at NA LCS Summer 2016 Finals.jpg",
+      "status": "imported",
+      "bytes": 11264
+    },
+    {
+      "name": "Kanavi",
+      "file": "Kanavi 2020 interview.jpg",
+      "status": "imported",
+      "bytes": 11214
+    },
+    {
+      "name": "Karsa",
+      "file": "Karsa.jpg",
+      "status": "imported",
+      "bytes": 17660
+    },
+    {
+      "name": "KiWiKiD",
+      "file": "KiWiKiD, NA LCS 2015 Summer Split Week 6 Day 2.jpg",
+      "status": "imported",
+      "bytes": 8602
+    },
+    {
+      "name": "Knight",
+      "file": "Knight in 2021 - 01.jpg",
+      "status": "skipped",
+      "reason": "Commons copyright or review warning"
+    },
+    {
+      "name": "Kuro",
+      "file": "KurO (Lee Seo-haeng 이서행) at 2015 LoL Worlds.jpg",
+      "status": "imported",
+      "bytes": 8632
+    },
+    {
+      "name": "LemonNation",
+      "file": "LemonNation at IEM 2014 San Jose.jpg",
+      "status": "imported",
+      "bytes": 12354
+    },
+    {
+      "name": "Licorice",
+      "file": "Licorice 2019 Worlds Interview.jpg",
+      "status": "imported",
+      "bytes": 11620
+    },
+    {
+      "name": "Looper",
+      "file": "Looper at Masters 3 vs LGD Gaming, 19 July 2015 Shanghai (115499849).jpg",
+      "status": "imported",
+      "bytes": 9300
+    },
+    {
+      "name": "MadLife",
+      "file": "141019 WCS 2014 매드라이프(MadLife) (4).jpg",
+      "status": "imported",
+      "bytes": 12416
+    },
+    {
+      "name": "Mafa",
+      "file": "Mafa (Won Sang-yeon 원상연) at 2015 LoL Worlds.jpg",
+      "status": "imported",
+      "bytes": 6980
+    },
+    {
+      "name": "Meteos",
+      "file": "Meteos during match 2014 LCS Spring.jpg",
+      "status": "skipped",
+      "reason": "Commons copyright or review warning"
+    },
+    {
+      "name": "Mikyx",
+      "file": "Mikyx.png",
+      "status": "imported",
+      "bytes": 8738
+    },
+    {
+      "name": "Mithy",
+      "file": "Mithy at 2015 League of Legends World Championship quarter-finals (1cun0140) (cropped).jpg",
+      "status": "imported",
+      "bytes": 10702
+    },
+    {
+      "name": "Morgan",
+      "file": "LoL Morgan interview 2020.jpg",
+      "status": "imported",
+      "bytes": 17594
+    },
+    {
+      "name": "Nagne",
+      "file": "Nagne (Kim Sang-moon 김상문) at 2015 LoL Worlds.jpg",
+      "status": "imported",
+      "bytes": 9060
+    },
+    {
+      "name": "Oner",
+      "file": "Oner at Worlds 2025.jpg",
+      "status": "skipped",
+      "reason": "Commons copyright or review warning"
+    },
+    {
+      "name": "Perkz",
+      "file": "Perkz 2020.jpg",
+      "status": "imported",
+      "bytes": 11222
+    },
+    {
+      "name": "Peyz",
+      "file": "GEN Peyz 2023.jpg",
+      "status": "imported",
+      "bytes": 10154
+    },
+    {
+      "name": "Piglet",
+      "file": "Piglet, NA LCS 2015 Summer Split Week.jpg",
+      "status": "imported",
+      "bytes": 8586
+    },
+    {
+      "name": "Pobelter",
+      "file": "Pobelter at the NA LCS Summer 2016 playoffs.jpg",
+      "status": "imported",
+      "bytes": 11108
+    },
+    {
+      "name": "PowerOfEvil",
+      "file": "PowerOfEvil at IEM 2015 San Jose.jpg",
+      "status": "imported",
+      "bytes": 12006
+    },
+    {
+      "name": "Quas",
+      "file": "Quas, NA LCS 2015 Summer Split Week 6 Day 2.jpg",
+      "status": "imported",
+      "bytes": 6268
+    },
+    {
+      "name": "Reapered",
+      "file": "Reapered at NA LCS Summer 2016.jpg",
+      "status": "imported",
+      "bytes": 9020
+    },
+    {
+      "name": "Reginald",
+      "file": "Andy \"Reginald\" Dinh.jpg",
+      "status": "imported",
+      "bytes": 8468
+    },
+    {
+      "name": "Reignover",
+      "file": "Reignover at the NA LCS Spring 2016 playoffs.jpg",
+      "status": "imported",
+      "bytes": 8418
+    },
+    {
+      "name": "Rekkles",
+      "file": "Rekkles in 2021.jpg",
+      "status": "skipped",
+      "reason": "Commons copyright or review warning"
+    },
+    {
+      "name": "Rush",
+      "file": "Rush on Fox Tales.jpg",
+      "status": "imported",
+      "bytes": 5910
+    },
+    {
+      "name": "Santorin",
+      "file": "Santorin at 2015 Worlds.jpeg",
+      "status": "imported",
+      "bytes": 7554
+    },
+    {
+      "name": "Scarra",
+      "file": "Scarra 2020.jpg",
+      "status": "skipped",
+      "reason": "Commons copyright or review warning"
+    },
+    {
+      "name": "Score",
+      "file": "Score (Go Dong-bin 고동빈) at 2015 LoL Worlds.jpg",
+      "status": "imported",
+      "bytes": 7086
+    },
+    {
+      "name": "Smeb",
+      "file": "Smeb 2018 interview.jpg",
+      "status": "imported",
+      "bytes": 12966
+    },
+    {
+      "name": "Sneaky",
+      "file": "Sneaky at NA LCS Summer 2016 Finals.jpg",
+      "status": "imported",
+      "bytes": 11174
+    },
+    {
+      "name": "sOAZ",
+      "file": "Soaz at IEM 2015 San Jose.jpg",
+      "status": "imported",
+      "bytes": 11386
+    },
+    {
+      "name": "SofM",
+      "file": "SofM.jpg",
+      "status": "skipped",
+      "reason": "Additional restrictions need review: personality"
+    },
+    {
+      "name": "Spirit",
+      "file": "Spirit in 2015 LPL season.jpeg",
+      "status": "imported",
+      "bytes": 9476
+    },
+    {
+      "name": "Ssumday",
+      "file": "Ssumday at 2015 Worlds.jpeg",
+      "status": "imported",
+      "bytes": 6794
+    },
+    {
+      "name": "Stixxay",
+      "file": "Stixxay at the NA LCS Spring 2016 Finals.jpg",
+      "status": "imported",
+      "bytes": 13650
+    },
+    {
+      "name": "Svenskeren",
+      "file": "Svenskeren at the NA LCS Summer 2016 Finals.jpg",
+      "status": "imported",
+      "bytes": 9040
+    },
+    {
+      "name": "Targamas",
+      "file": "Targamas G2.png",
+      "status": "imported",
+      "bytes": 12110
+    },
+    {
+      "name": "Toyz",
+      "file": "Kurtis \"Toyz\" Lau Wai-kin (April 2020).jpg",
+      "status": "imported",
+      "bytes": 5530
+    },
+    {
+      "name": "Trick",
+      "file": "Trick in 2017.jpg",
+      "status": "skipped",
+      "reason": "Commons copyright or review warning"
+    },
+    {
+      "name": "Ucal",
+      "file": "180908 LCK SUMMER FINAL 인천 삼산체육관 vsGRF -KTRolster -Ucal (3).jpg",
+      "status": "imported",
+      "bytes": 8832
+    },
+    {
+      "name": "Vulcan",
+      "file": "Vulcan at 2021 Worlds.jpg",
+      "status": "imported",
+      "bytes": 10962
+    },
+    {
+      "name": "WildTurtle",
+      "file": "Wildturtle 2019.jpg",
+      "status": "imported",
+      "bytes": 8328
+    },
+    {
+      "name": "Wunder",
+      "file": "Wunder in 2021.jpg",
+      "status": "imported",
+      "bytes": 8084
+    },
+    {
+      "name": "XiaoWeiXiao",
+      "file": "XiaoWeiXiao, NA LCS 2015 Summer Split.jpg",
+      "status": "imported",
+      "bytes": 9826
+    },
+    {
+      "name": "Xmithie",
+      "file": "Xmithie at the NA LCS Spring 2016 Finals.jpg",
+      "status": "imported",
+      "bytes": 8236
+    },
+    {
+      "name": "Xpecial",
+      "file": "Xpecial, NA LCS 2015 Summer Split (2).jpg",
+      "status": "imported",
+      "bytes": 9060
+    },
+    {
+      "name": "xPeke",
+      "file": "XPeke at 2015 League of Legends Worlds crop.jpeg",
+      "status": "imported",
+      "bytes": 10226
+    },
+    {
+      "name": "YellOwStaR",
+      "file": "YellOwStaR at the NA LCS Spring 2016 Finals.jpg",
+      "status": "imported",
+      "bytes": 11190
+    },
+    {
+      "name": "Yike",
+      "file": "Px-KC Yike LEC Versus 2026.jped.jpg",
+      "status": "skipped",
+      "reason": "Commons copyright or review warning"
+    },
+    {
+      "name": "Zeus",
+      "file": "Zeus 2024 post-match interview.jpg",
+      "status": "skipped",
+      "reason": "Commons copyright or review warning"
+    },
+    {
+      "name": "Zven",
+      "file": "Zven at 2015 League of Legends Worlds crop.jpeg",
+      "status": "imported",
+      "bytes": 10866
+    }
+  ]
+}

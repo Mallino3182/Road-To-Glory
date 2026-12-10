@@ -14,3 +14,10 @@
 
 ## Bulk player portrait collection
 The importer can discover all current roster identities through exact Wikidata human + Liquipedia ID + P18 records. Ambiguous IDs, team/coach photographs and unrelated filenames are skipped. Actual local copies are made only after the same Commons license, restrictions, author and file validation. Discovery photos have an unknown capture year and cannot displace exact-season references. The review branch contains the actual imported files and reports. Public creator avatars remain linked instead of copied unless reuse permission is confirmed.
+
+
+## Automatic cache revision and migration inventory (Preview 3.9)
+- The game fetches index.json with HTTP revalidation on startup and periodically while visible. Photo URL-cache keys depend on the current per-person manifest and source resolver, not a manual release number. Local image URLs carry the WebP SHA-256 prefix; unchanged image bytes stay cached while changed bytes get a new URL. Active sessions are never automatically reloaded.
+- The service worker uses network-first navigation for preview and production, revalidated manifest fallback, and separate bounded local/remote image caches. Readable remote responses may be converted to a small private WebP cache after successful display, without fetching an extra copy. Opaque cross-origin responses are cached as received and cannot be converted in the browser without CORS.
+- external-catalog.json lists every previously mapped source used by the current roster for permission/identity review. It is NOT downloaded at game startup. Only licensed/reviewed sources are rehosted as WebP. The report includes held photos whose player/coach role needs review.
+- Run node dev/portrait-sources.test.js to execute the real source resolution for all player and coach cards. The preview and production retain separate save keys.

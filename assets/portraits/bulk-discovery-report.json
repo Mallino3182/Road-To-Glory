@@ -1,0 +1,95 @@
+{
+  "status": "ok",
+  "roster_names": 490,
+  "structured_matches": 98,
+  "skipped": [
+    {
+      "name": "Ambition",
+      "reason": "no identity-specific eligible title"
+    },
+    {
+      "name": "Bang",
+      "reason": "no identity-specific eligible title"
+    },
+    {
+      "name": "Blank",
+      "reason": "no identity-specific eligible title"
+    },
+    {
+      "name": "Cool",
+      "reason": "no identity-specific eligible title"
+    },
+    {
+      "name": "Cuzz",
+      "reason": "no identity-specific eligible title"
+    },
+    {
+      "name": "Dade",
+      "reason": "no identity-specific eligible title"
+    },
+    {
+      "name": "Flandre",
+      "reason": "no identity-specific eligible title"
+    },
+    {
+      "name": "Heart",
+      "reason": "no identity-specific eligible title"
+    },
+    {
+      "name": "InSec",
+      "reason": "no identity-specific eligible title"
+    },
+    {
+      "name": "KaKAO",
+      "reason": "no identity-specific eligible title"
+    },
+    {
+      "name": "Khan",
+      "reason": "no identity-specific eligible title"
+    },
+    {
+      "name": "Kingen",
+      "reason": "no identity-specific eligible title"
+    },
+    {
+      "name": "Lehends",
+      "reason": "no identity-specific eligible title"
+    },
+    {
+      "name": "Lustboy",
+      "reason": "no identity-specific eligible title"
+    },
+    {
+      "name": "MaRin",
+      "reason": "no identity-specific eligible title"
+    },
+    {
+      "name": "Mlxg",
+      "reason": "no identity-specific eligible title"
+    },
+    {
+      "name": "Mystic",
+      "reason": "no identity-specific eligible title"
+    },
+    {
+      "name": "Piccaboo",
+      "reason": "no identity-specific eligible title"
+    },
+    {
+      "name": "Pilot",
+      "reason": "no identity-specific eligible title"
+    },
+    {
+      "name": "Space",
+      "reason": "no identity-specific eligible title"
+    },
+    {
+      "name": "Westdoor",
+      "reason": "no identity-specific eligible title"
+    },
+    {
+      "name": "Zz1tai",
+      "reason": "no identity-specific eligible title"
+    }
+  ]
+}

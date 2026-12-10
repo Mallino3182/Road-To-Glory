@@ -1,0 +1,22 @@
+{
+  "importedLocal": 114,
+  "linkedProfiles": 22,
+  "totalLocalBytes": 1110758,
+  "heldForRoleReview": [
+    {
+      "name": "Mafa",
+      "source": "https://commons.wikimedia.org/wiki/File:Mafa_(Won_Sang-yeon_%EC%9B%90%EC%83%81%EC%97%B0)_at_2015_LoL_Worlds.jpg",
+      "reason": "player/coach era not sufficiently confirmed"
+    },
+    {
+      "name": "Reapered",
+      "source": "https://commons.wikimedia.org/wiki/File:Reapered_at_NA_LCS_Summer_2016.jpg",
+      "reason": "player/coach era not sufficiently confirmed"
+    }
+  ],
+  "playerCards": 894,
+  "playerStaticCandidates": 779,
+  "coachCards": 188,
+  "coachStaticCandidates": 34,
+  "externalInventory": 1178
+}

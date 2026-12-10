@@ -1,50 +1,33 @@
-/* RTG app shell. Never cache or alter browser save data. Network-first navigation prevents stale releases. */
-const CACHE='rtg-pwa-0618-v1';
-const PHOTO_CACHE="rtg-portraits-v2", LOCAL_CACHE="rtg-local-portraits-v1", LOCAL_LIMIT=800;
-const REMOTE_HOSTS=new Set(["upload.wikimedia.org","yt3.ggpht.com","yt3.googleusercontent.com","static.wikia.nocookie.net","static.lolesports.com","images.loldle.net","lol.fandom.com"]);
+/* RTG image and app-shell caches. No game save data is ever accessed. */
+const ROOT=new URL("./",self.location.href);
+const INDEX=new URL("index.html",ROOT).href;
+const MANIFEST=new URL("assets/portraits/index.json",ROOT).href;
+const CACHE="rtg-pwa-0618-v2",LOCAL_CACHE="rtg-local-portraits-v2",META_CACHE="rtg-portrait-manifest-v1";
+const REMOTE_PREFIX="rtg-portraits-v3-",WEEK=7*86400000,LOCAL_LIMIT=1500;
+const REMOTE_HOSTS=new Set(["upload.wikimedia.org","yt3.ggpht.com","yt3.googleusercontent.com","static.wikia.nocookie.net","static.lolesports.com","images.loldle.net","lol.fandom.com","image.ajunews.com","static.invenglobal.com","static.inven.co.kr","images.squarespace-cdn.com","cdn.oneesports.vn","liquipedia.net","image.xportsnews.com","moegirl.uk","news.nateimg.co.kr","kprofiles.com"]);
+const ASSETS=["manifest.webmanifest","rtg-icon.svg","rtg-icon-180.png","rtg-icon-192.png","rtg-icon-512.png"].map(p=>new URL(p,ROOT).href);
+const NAVS=new Set(["index.html","synergy-preview.html","coach-preview.html"].map(p=>new URL(p,ROOT).pathname));
 const pendingPortraits=new Map();
-function localPortrait(url){try{const u=new URL(url),base=new URL("./assets/portraits/",self.location.href);return u.origin===base.origin&&u.pathname.startsWith(base.pathname)&&/\.webp$/i.test(u.pathname)}catch{return false}}
+let lastRemoteCache="";
+const remoteName=()=>REMOTE_PREFIX+Math.floor(Date.now()/WEEK);
+function localPortrait(url){try{const u=new URL(url),base=new URL("assets/portraits/",ROOT);return u.origin===base.origin&&u.pathname.startsWith(base.pathname)&&/\.webp$/i.test(u.pathname)}catch{return false}}
 function portraitURL(url){try{const u=new URL(url);return u.protocol==="https:"&&(localPortrait(url)||REMOTE_HOSTS.has(u.hostname))}catch{return false}}
-async function remoteLimit(){try{const e=await navigator.storage?.estimate?.();if(e?.quota)return Math.max(0,Math.min(48,Math.floor(e.quota*.12/(7*1024*1024))))}catch{}return 24}
-async function trimPortraitCache(cache,limit,reserve=0){const keys=await cache.keys();await Promise.all(keys.slice(0,Math.max(0,keys.length-limit+reserve)).map(k=>cache.delete(k)))}
-self.addEventListener("message",event=>{const d=event.data;if(!d||!portraitURL(d.url)||!["RTG_PHOTO_OK","RTG_PHOTO_BAD"].includes(d.type))return;event.waitUntil((async()=>{try{const cache=await caches.open(localPortrait(d.url)?LOCAL_CACHE:PHOTO_CACHE);if(d.type==="RTG_PHOTO_BAD"){pendingPortraits.delete(d.url);await cache.delete(d.url);return}if(localPortrait(d.url))return;const p=pendingPortraits.get(d.url);pendingPortraits.delete(d.url);if(p&&Date.now()-p.at<20000){const limit=await remoteLimit();if(limit>0){await trimPortraitCache(cache,limit,1);await cache.put(d.url,p.response);await trimPortraitCache(cache,limit)}}}catch{}})())});
-const ROOT=new URL('./',self.location.href);
-const INDEX=new URL('index.html',ROOT).href;
-const ASSETS=['manifest.webmanifest','rtg-icon.svg','rtg-icon-180.png','rtg-icon-192.png','rtg-icon-512.png'].map(p=>new URL(p,ROOT).href);
-self.addEventListener('install',event=>event.waitUntil((async()=>{
-const cache=await caches.open(CACHE);
-await cache.addAll([INDEX,...ASSETS].map(url=>new Request(url,{cache:'reload'})));
-await self.skipWaiting();
-})()));
-self.addEventListener('activate',event=>event.waitUntil((async()=>{
-const keys=await caches.keys();
-await Promise.all(keys.filter(k=>(k.startsWith('rtg-pwa-')&&k!==CACHE)||(k.startsWith("rtg-portraits-")&&k!==PHOTO_CACHE)||(k.startsWith("rtg-local-portraits-")&&k!==LOCAL_CACHE)).map(k=>caches.delete(k)));
-await self.clients.claim();
-})()));
-self.addEventListener('fetch',event=>{
-const req=event.request;
-if(req.method!=='GET')return;
-if(req.destination==="image"&&portraitURL(req.url)){
- event.respondWith((async()=>{
- const local=localPortrait(req.url);let cache;
- try{cache=await caches.open(local?LOCAL_CACHE:PHOTO_CACHE);const hit=await cache.match(req.url);if(hit)return hit}catch{}
- const res=await fetch(req);
- if(local){if(cache&&res.ok&&res.headers.get("content-type")?.startsWith("image/")){try{await trimPortraitCache(cache,LOCAL_LIMIT,1);await cache.put(req.url,res.clone())}catch{}}}
+async function remoteLimit(){try{const e=await navigator.storage?.estimate?.();if(e?.quota)return Math.max(0,Math.min(64,Math.floor(e.quota*.12/(7*1024*1024))))}catch{}return 24}
+async function trim(cache,limit,reserve=0){const keys=await cache.keys();await Promise.all(keys.slice(0,Math.max(0,keys.length-limit+reserve)).map(k=>cache.delete(k)))}
+async function remoteCache(){const name=remoteName();if(lastRemoteCache!==name){lastRemoteCache=name;const keys=await caches.keys();await Promise.all(keys.filter(k=>k.startsWith("rtg-portraits-")&&k!==name).map(k=>caches.delete(k)))}return caches.open(name)}
+async function storeLocal(cache,req,res){try{const path=new URL(req.url).pathname,keys=await cache.keys();await Promise.all(keys.filter(k=>new URL(k.url).pathname===path&&k.url!==req.url).map(k=>cache.delete(k)));await trim(cache,LOCAL_LIMIT,1);await cache.put(req.url,res)}catch{}}
+async function smallWebP(res){if(!res||res.type==="opaque"||!res.ok||typeof OffscreenCanvas==="undefined"||typeof createImageBitmap!=="function")return res;try{const blob=await res.clone().blob();if(blob.size>12*1024*1024||!blob.type.startsWith("image/"))return res;const bm=await createImageBitmap(blob);try{if(bm.width*bm.height>25e6)return res;const scale=Math.min(1,320/Math.max(bm.width,bm.height)),c=new OffscreenCanvas(Math.max(1,Math.round(bm.width*scale)),Math.max(1,Math.round(bm.height*scale)));c.getContext("2d").drawImage(bm,0,0,c.width,c.height);const webp=await c.convertToBlob({type:"image/webp",quality:.82});return webp.type==="image/webp"&&webp.size<blob.size?new Response(webp,{headers:{"Content-Type":"image/webp"}}):res}finally{bm.close()}}catch{return res}}
+self.addEventListener("message",event=>{const d=event.data;if(!d||!portraitURL(d.url)||!["RTG_PHOTO_OK","RTG_PHOTO_BAD"].includes(d.type))return;event.waitUntil((async()=>{try{const local=localPortrait(d.url),cache=local?await caches.open(LOCAL_CACHE):await remoteCache();if(d.type==="RTG_PHOTO_BAD"){pendingPortraits.delete(d.url);await cache.delete(d.url);return}if(local)return;const p=pendingPortraits.get(d.url);pendingPortraits.delete(d.url);if(!p||Date.now()-p.at>20000)return;const limit=await remoteLimit();if(limit<=0)return;const response=await smallWebP(p.response);await trim(cache,limit,1);await cache.put(d.url,response)}catch{}})())});
+self.addEventListener("install",event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE);await Promise.allSettled([INDEX,...ASSETS].map(url=>cache.add(new Request(url,{cache:"reload"}))));await self.skipWaiting()})()));
+self.addEventListener("activate",event=>event.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(k=>(k.startsWith("rtg-pwa-")&&k!==CACHE)||(k.startsWith("rtg-local-portraits-")&&k!==LOCAL_CACHE)||(k.startsWith("rtg-portraits-")&&k!==remoteName())).map(k=>caches.delete(k)));await self.clients.claim()})()));
+self.addEventListener("fetch",event=>{
+ const req=event.request;if(req.method!=="GET")return;const url=new URL(req.url);
+ if(req.destination==="image"&&portraitURL(req.url)){const local=localPortrait(req.url);const task=(async()=>{let cache;try{cache=local?await caches.open(LOCAL_CACHE):await remoteCache();const hit=await cache.match(req.url);if(hit)return {res:hit}}catch{}const res=await fetch(req);let write;
+ if(local){if(cache&&res.ok&&res.headers.get("content-type")?.startsWith("image/"))write=storeLocal(cache,req,res.clone())}
  else if(res.ok||res.type==="opaque"){try{for(const [k,v] of pendingPortraits)if(Date.now()-v.at>=20000)pendingPortraits.delete(k);if(pendingPortraits.size>=8)pendingPortraits.delete(pendingPortraits.keys().next().value);pendingPortraits.set(req.url,{at:Date.now(),response:res.clone()})}catch{}}
- return res;
- })());return;
-}
-
-
-const url=new URL(req.url);
-if(url.origin!==ROOT.origin||!url.pathname.startsWith(ROOT.pathname))return;
-if(req.mode==='navigate'&&(url.pathname===ROOT.pathname||url.pathname===new URL(INDEX).pathname)){
-event.respondWith((async()=>{
-const cache=await caches.open(CACHE);
-try{const res=await fetch(req,{cache:url.searchParams.has('rtg_update')?'no-store':'no-cache'});if(res.ok&&res.headers.get('content-type')?.includes('text/html')){try{await cache.put(INDEX,res.clone())}catch(e){}return res}
-if(res.status<500)return res;return await cache.match(INDEX)||res;
-}catch(e){return await cache.match(INDEX)||new Response('RTG: 인터넷에 연결한 뒤 다시 실행해 주세요.',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}})}
-})());return;
-}
-if(ASSETS.includes(url.href))event.respondWith((async()=>{const cache=await caches.open(CACHE);return await cache.match(req)||fetch(req)})());
+ return {res,write}})();event.respondWith(task.then(x=>x.res));event.waitUntil(task.then(x=>x.write).catch(()=>{}));return}
+ if(url.origin!==ROOT.origin||!url.pathname.startsWith(ROOT.pathname))return;
+ if(url.pathname===new URL(MANIFEST).pathname){const task=(async()=>{const cache=await caches.open(META_CACHE);try{const res=await fetch(req,{cache:"no-cache"});if(res.ok&&res.headers.get("content-type")?.includes("json")){const copy=res.clone();return {res,write:copy.json().then(j=>{if(Array.isArray(j.entries))return cache.put(MANIFEST,new Response(JSON.stringify(j),{headers:{"Content-Type":"application/json"}}))}).catch(()=>{})}}if(res.status<500)return {res};return {res:await cache.match(MANIFEST)||res}}catch(e){const cached=await cache.match(MANIFEST);if(cached)return {res:cached};throw e}})();event.respondWith(task.then(x=>x.res));event.waitUntil(task.then(x=>x.write).catch(()=>{}));return}
+ if(req.mode==="navigate"&&(url.pathname===ROOT.pathname||NAVS.has(url.pathname))){const key=url.pathname===ROOT.pathname?INDEX:new URL(url.pathname,ROOT.origin).href;const task=(async()=>{const cache=await caches.open(CACHE);try{const res=await fetch(req,{cache:url.searchParams.has("rtg_update")?"no-store":"no-cache"});if(res.ok&&res.headers.get("content-type")?.includes("text/html"))return {res,write:cache.put(key,res.clone()).catch(()=>{})};if(res.status<500)return {res};return {res:await cache.match(key)||res}}catch{return {res:await cache.match(key)||new Response("RTG: 인터넷에 연결한 뒤 다시 실행해 주세요.",{status:503,headers:{"Content-Type":"text/plain; charset=utf-8"}})}}})();event.respondWith(task.then(x=>x.res));event.waitUntil(task.then(x=>x.write).catch(()=>{}));return}
+ if(ASSETS.includes(url.href))event.respondWith((async()=>{const cache=await caches.open(CACHE);return await cache.match(req)||fetch(req)})())
 });
