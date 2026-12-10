@@ -1,49 +1,1265 @@
 {
-  "importedLocal": 1142,
-  "newLocal": 5,
-  "newRemote": 1,
-  "localBytes": 12170174,
+  "importedLocal": 1208,
+  "newLocal": 66,
+  "newRemote": 0,
+  "localBytes": 12827220,
   "playerCards": 894,
-  "playerCardsWithLocal": 791,
+  "playerCardsWithLocal": 854,
   "coachCards": 188,
-  "coachCardsWithLocal": 80,
+  "coachCardsWithLocal": 93,
   "linkedProfiles": 23,
+  "invalidLocal": 0,
+  "invalidFiles": [],
+  "remainingPlayerCards": [
+    {
+      "name": "JoJo",
+      "year": 2026,
+      "team": "FUR",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Ackerman",
+      "year": 2026,
+      "team": "LOS",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Loki",
+      "year": 2026,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Saint",
+      "year": 2026,
+      "team": "LYON",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Danny",
+      "year": 2022,
+      "team": "EG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "UNFORGIVEN",
+      "year": 2022,
+      "team": "MAD",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Neon",
+      "year": 2020,
+      "team": "S04",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Dreams",
+      "year": 2020,
+      "team": "S04",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Shadow",
+      "year": 2020,
+      "team": "R7",
+      "region": "LLA",
+      "alias": null
+    },
+    {
+      "name": "Sword",
+      "year": 2019,
+      "team": "GRF",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Crownshot",
+      "year": 2019,
+      "team": "SK",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Dreams",
+      "year": 2019,
+      "team": "SK",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Moon",
+      "year": 2017,
+      "team": "FLY",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "zig",
+      "year": 2017,
+      "team": "P1",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Optimus",
+      "year": 2017,
+      "team": "GAM",
+      "region": "VCS",
+      "alias": null
+    },
+    {
+      "name": "KonKwon",
+      "year": 2016,
+      "team": "NRG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Emperor",
+      "year": 2016,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Hybrid",
+      "year": 2016,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Exileh",
+      "year": 2016,
+      "team": "UOL",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Pilot",
+      "year": 2016,
+      "team": "UOL",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Move",
+      "year": 2015,
+      "team": "GV",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Apollo",
+      "year": 2015,
+      "team": "TIP",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Xaxus",
+      "year": 2014,
+      "team": "ROC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Cloud",
+      "year": 2014,
+      "team": "OMG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Zero",
+      "year": 2014,
+      "team": "RYL",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "WeiXiao",
+      "year": 2012,
+      "team": "WE",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "TheRainMan",
+      "year": 2011,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "LaMiaFinlandese",
+      "year": 2011,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Mellisan",
+      "year": 2011,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Linak",
+      "year": 2011,
+      "team": "AAA",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "MoMa",
+      "year": 2011,
+      "team": "AAA",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "kujaa",
+      "year": 2011,
+      "team": "AAA",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Elementz",
+      "year": 2011,
+      "team": "CLG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Dan Dinh",
+      "year": 2011,
+      "team": "EPIK",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Salce",
+      "year": 2011,
+      "team": "EPIK",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "illuSioN",
+      "year": 2012,
+      "team": "IG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "XiaoXiao",
+      "year": 2012,
+      "team": "IG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Violet",
+      "year": 2012,
+      "team": "SAJ",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Space",
+      "year": 2013,
+      "team": "CJF",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "ackerman",
+      "year": 2014,
+      "team": "LMQ",
+      "region": "LCS",
+      "alias": null
+    }
+  ],
+  "remainingCoachCards": [
+    {
+      "name": "Daeny",
+      "kind": "coach",
+      "year": 2020,
+      "team": "DWG"
+    },
+    {
+      "name": "Maokai",
+      "kind": "coach",
+      "year": 2021,
+      "team": "EDG"
+    },
+    {
+      "name": "RapidStar",
+      "kind": "coach",
+      "year": 2017,
+      "team": "SKT"
+    },
+    {
+      "name": "PoohManDu",
+      "kind": "coach",
+      "year": 2021,
+      "team": "DK"
+    },
+    {
+      "name": "Roach",
+      "kind": "coach",
+      "year": 2024,
+      "team": "T1"
+    },
+    {
+      "name": "LS",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "강퀴",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "빛돌",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "포니",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "Huni",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "김민교",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "이상호",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "저라뎃",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "Helper",
+      "kind": "coach",
+      "year": 2020,
+      "team": "SN"
+    },
+    {
+      "name": "Shine",
+      "kind": "coach",
+      "year": 2022,
+      "team": "DRX"
+    },
+    {
+      "name": "Fury",
+      "kind": "coach",
+      "year": 2020,
+      "team": "SN"
+    },
+    {
+      "name": "Dian",
+      "kind": "coach",
+      "year": 2020,
+      "team": "SN"
+    },
+    {
+      "name": "Vanguard",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Meridian",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Zenith",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Cipher",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Rook",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Aster",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Lumen",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Vesper",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Atlas",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Cinder",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Rune",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Nox",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Score",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Tabe",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Bengi",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Dylan Falco",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Mata",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Cain",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "DanDy",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "YoungBuck",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "cvMax",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Ryu",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Heart",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Acorn",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "OnAir",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "cCarter",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Easyhoon",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Museong",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Minit",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Reignover",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Mithy",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "YamatoCannon",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Peter Dun",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Mac",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Moment",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Sky",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Sonstar",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Zaboutine",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Locodoco",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Kkramer",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Khan",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "CuVee",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "Shy",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "GBM",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "PraY",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "과로사",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "감스트",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "전용준",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "성승헌",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "김도",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "진영준",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "IWDominate",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "Jatt",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "Deficio",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "CaptainFlowers",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "Dobby 도비",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "땅우양",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "롤교매누이",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "롤읽남",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "검을뽑아라",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "롤모델",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "롤 사관학교",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "롤한입",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "롤데리아",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "아이리 칸나",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "오화요",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "아야",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "망내",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "텔론",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "악어",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "김진우",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "타요",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "킴성태",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "마왕루야",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "코렛트",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "연두부",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "쫀득",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "홍방장",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    }
+  ],
   "accepted": [
     {
       "role": "coach",
-      "name": "김성회",
-      "source": "https://www.youtube.com/channel/UCZ0bi2aVJngKLwFTU5g_fLQ",
-      "local": "./assets/portraits/coach/ref-profile-profile-cc53b4651658.webp"
+      "name": "Chashao",
+      "source": "https://lol.fandom.com/wiki/Chashao",
+      "local": "./assets/portraits/coach/ref-chashao-2020-999a2d6f95c4.webp"
     },
     {
       "role": "coach",
-      "name": "롤박사 해도리",
-      "source": "https://www.youtube.com/channel/UCCMQyaKDjQJY79VimTdaYYQ",
-      "local": "./assets/portraits/coach/ref-profile-profile-2c536cf79611.webp"
+      "name": "CorGi",
+      "source": "https://lol.fandom.com/wiki/CorGi",
+      "local": "./assets/portraits/coach/ref-corgi-2021-7bda219320f3.webp"
     },
     {
       "role": "coach",
-      "name": "마왕루야",
-      "source": "https://www.youtube.com/channel/UCx0Mz28EHUJiADwJeofdibQ",
-      "local": null
+      "name": "Despa1r",
+      "source": "https://lol.fandom.com/wiki/Despa1r",
+      "local": "./assets/portraits/coach/ref-despa1r-2022-d0a5b312c9ff.webp"
     },
     {
       "role": "coach",
-      "name": "서새봄",
-      "source": "https://www.youtube.com/channel/UCYtNOIg99pgGcrE4Uo44OdQ",
-      "local": "./assets/portraits/coach/ref-profile-profile-4a6208332208.webp"
+      "name": "Duffman",
+      "source": "https://lol.fandom.com/wiki/Duffman",
+      "local": "./assets/portraits/coach/ref-duffman-2021-896067573c70.webp"
     },
     {
       "role": "coach",
-      "name": "우왁굳",
-      "source": "https://www.youtube.com/@woowakgood",
-      "local": "./assets/portraits/coach/ref-profile-profile-1890bdb718e1.webp"
+      "name": "GrabbZ",
+      "source": "https://lol.fandom.com/wiki/GrabbZ",
+      "local": "./assets/portraits/coach/ref-grabbz-2019-e409484e4114.webp"
     },
     {
       "role": "coach",
-      "name": "침착맨",
-      "source": "https://www.youtube.com/channel/UCUj6rrhMTR9pipbAWBAMvUQ",
-      "local": "./assets/portraits/coach/ref-profile-profile-d66362e16260.webp"
+      "name": "Hirai",
+      "source": "https://lol.fandom.com/wiki/Hirai",
+      "local": "./assets/portraits/coach/ref-hirai-profile-735555923a2f.webp"
+    },
+    {
+      "role": "coach",
+      "name": "Homme",
+      "source": "https://lol.fandom.com/wiki/Homme",
+      "local": "./assets/portraits/coach/ref-homme-2022-f7d361b68a61.webp"
+    },
+    {
+      "role": "coach",
+      "name": "KenZhu",
+      "source": "https://lol.fandom.com/wiki/KenZhu",
+      "local": "./assets/portraits/coach/ref-kenzhu-2021-7a47452a2bad.webp"
+    },
+    {
+      "role": "coach",
+      "name": "Mafa",
+      "source": "https://commons.wikimedia.org/wiki/File:Mafa_(Won_Sang-yeon_%EC%9B%90%EC%83%81%EC%97%B0)_at_2015_LoL_Worlds.jpg",
+      "local": "./assets/portraits/coach/commons-cddecada08879b3f.webp"
+    },
+    {
+      "role": "coach",
+      "name": "Mowgli",
+      "source": "https://lol.fandom.com/wiki/Mowgli",
+      "local": "./assets/portraits/coach/ref-mowgli-2022-f04e8fcb3766.webp"
+    },
+    {
+      "role": "coach",
+      "name": "Reapered",
+      "source": "https://commons.wikimedia.org/wiki/File:Reapered_in_2015.jpeg",
+      "local": "./assets/portraits/coach/commons-76509591b9ea43a6.webp"
+    },
+    {
+      "role": "coach",
+      "name": "WarHorse",
+      "source": "https://lol.fandom.com/wiki/WarHorse",
+      "local": "./assets/portraits/coach/ref-warhorse-2019-eac51a984b88.webp"
+    },
+    {
+      "role": "player",
+      "name": "Acce",
+      "source": "https://lol.fandom.com/wiki/Acce",
+      "local": "./assets/portraits/player/ref-acce-2020-dd2e16fba3d9.webp"
+    },
+    {
+      "role": "player",
+      "name": "Adrian",
+      "source": "https://commons.wikimedia.org/wiki/File:Adrian,_NA_LCS_2015_Summer_Split.jpg",
+      "local": "./assets/portraits/player/commons-d25a27034e3a9e6f.webp"
+    },
+    {
+      "role": "player",
+      "name": "Akaadian",
+      "source": "https://lol.fandom.com/wiki/Akaadian",
+      "local": "./assets/portraits/player/ref-akaadian-2018-f279bfda74aa.webp"
+    },
+    {
+      "role": "player",
+      "name": "Altec",
+      "source": "https://lol.fandom.com/wiki/Altec",
+      "local": "./assets/portraits/player/ref-altec-2016-3de568956450.webp"
+    },
+    {
+      "role": "player",
+      "name": "Big",
+      "source": "https://lol.fandom.com/wiki/Big",
+      "local": "./assets/portraits/player/ref-big-2018-45ecc1f19746.webp"
+    },
+    {
+      "role": "player",
+      "name": "Bolulu",
+      "source": "https://lol.fandom.com/wiki/Bolulu",
+      "local": "./assets/portraits/player/ref-bolulu-2019-3c8d70f3d457.webp"
+    },
+    {
+      "role": "player",
+      "name": "Brance",
+      "source": "https://lol.fandom.com/wiki/Brance",
+      "local": "./assets/portraits/player/ref-brance-2022-548ec4080fb1.webp"
+    },
+    {
+      "role": "player",
+      "name": "Caliste",
+      "source": "https://lol.fandom.com/wiki/Caliste",
+      "local": "./assets/portraits/player/ref-caliste-2026-441b9ab297c9.webp"
+    },
+    {
+      "role": "player",
+      "name": "Ceos",
+      "source": "https://lol.fandom.com/wiki/Ceos",
+      "local": "./assets/portraits/player/ref-ceos-2022-8bb63417611f.webp"
+    },
+    {
+      "role": "player",
+      "name": "Cop",
+      "source": "https://lol.fandom.com/wiki/Cop",
+      "local": "./assets/portraits/player/ref-cop-2015-cf5c4cd3aaf2.webp"
+    },
+    {
+      "role": "player",
+      "name": "CptJack",
+      "source": "https://lol.fandom.com/wiki/Cpt_Jack",
+      "local": "./assets/portraits/player/ref-cptjack-2015-b5922c0bf014.webp"
+    },
+    {
+      "role": "player",
+      "name": "Croc",
+      "source": "https://lol.fandom.com/wiki/Croc",
+      "local": "./assets/portraits/player/ref-croc-2024-f34ec7a01d28.webp"
+    },
+    {
+      "role": "player",
+      "name": "Crumbz",
+      "source": "https://lol.fandom.com/wiki/Crumbz",
+      "local": "./assets/portraits/player/ref-crumbz-2013-a3b60c87a01e.webp"
+    },
+    {
+      "role": "player",
+      "name": "Cruzer",
+      "source": "https://lol.fandom.com/wiki/Cruzer",
+      "local": "./assets/portraits/player/ref-cruzer-profile-1913c1973272.webp"
+    },
+    {
+      "role": "player",
+      "name": "GBM",
+      "source": "https://lol.fandom.com/wiki/GBM",
+      "local": "./assets/portraits/player/ref-gbm-2018-4de4740dcfb8.webp"
+    },
+    {
+      "role": "player",
+      "name": "Hachani",
+      "source": "https://lol.fandom.com/wiki/Hachani",
+      "local": "./assets/portraits/player/ref-hachani-2015-9d03107cc202.webp"
+    },
+    {
+      "role": "player",
+      "name": "Imaqtpie",
+      "source": "https://commons.wikimedia.org/wiki/File:Imaqtpie_at_IEM_Kiev.jpg",
+      "local": "./assets/portraits/player/commons-e09f754a2b12977b.webp"
+    },
+    {
+      "role": "player",
+      "name": "IWillDominate",
+      "source": "https://lol.fandom.com/wiki/IWDominate",
+      "local": "./assets/portraits/player/ref-iwilldominate-2016-0c84b335d519.webp"
+    },
+    {
+      "role": "player",
+      "name": "Junie",
+      "source": "https://lol.fandom.com/wiki/Junie",
+      "local": "./assets/portraits/player/ref-junie-2018-d661585b4129.webp"
+    },
+    {
+      "role": "player",
+      "name": "Keane",
+      "source": "https://lol.fandom.com/wiki/Keane",
+      "local": "./assets/portraits/player/ref-keane-2015-42de2ea572e2.webp"
+    },
+    {
+      "role": "player",
+      "name": "Krepo",
+      "source": "https://lol.fandom.com/wiki/Krepo",
+      "local": "./assets/portraits/player/ref-krepo-2013-3c79cc9e4a16.webp"
+    },
+    {
+      "role": "player",
+      "name": "Kyeahoo",
+      "source": "https://lol.fandom.com/wiki/Kyeahoo",
+      "local": "./assets/portraits/player/ref-kyeahoo-2026-62ad9e6e52aa.webp"
+    },
+    {
+      "role": "player",
+      "name": "Lilballz",
+      "source": "https://lol.fandom.com/wiki/Lilballz",
+      "local": "./assets/portraits/player/ref-lilballz-2012-e0b7b42f02c2.webp"
+    },
+    {
+      "role": "player",
+      "name": "MikeYeung",
+      "source": "https://lol.fandom.com/wiki/MikeYeung",
+      "local": "./assets/portraits/player/ref-mikeyeung-2017-107738d09c6f.webp"
+    },
+    {
+      "role": "player",
+      "name": "Misaya",
+      "source": "https://lol.fandom.com/wiki/Misaya",
+      "local": "./assets/portraits/player/ref-misaya-profile-e03cfdae4bf5.webp"
+    },
+    {
+      "role": "player",
+      "name": "MiSTakE",
+      "source": "https://commons.wikimedia.org/wiki/File:Chen_Hui-chung_(MiSTakE)_in_FF40.jpg",
+      "local": "./assets/portraits/player/commons-eb870ad5fba549bd.webp"
+    },
+    {
+      "role": "player",
+      "name": "Move",
+      "source": "https://lol.fandom.com/wiki/Move",
+      "local": "./assets/portraits/player/ref-move-2016-01967e6535ec.webp"
+    },
+    {
+      "role": "player",
+      "name": "NIXWATER",
+      "source": "https://lol.fandom.com/wiki/Nixwater",
+      "local": "./assets/portraits/player/ref-nixwater-profile-25f3317c34ef.webp"
+    },
+    {
+      "role": "player",
+      "name": "Norskeren",
+      "source": "https://lol.fandom.com/wiki/Tore",
+      "local": "./assets/portraits/player/ref-norskeren-2019-b145cafa3211.webp"
+    },
+    {
+      "role": "player",
+      "name": "Overpow",
+      "source": "https://lol.fandom.com/wiki/Overpow",
+      "local": "./assets/portraits/player/ref-overpow-2015-158e1533f4a7.webp"
+    },
+    {
+      "role": "player",
+      "name": "Patrik",
+      "source": "https://lol.fandom.com/wiki/Patrik",
+      "local": "./assets/portraits/player/ref-patrik-2019-3451bd8fff24.webp"
+    },
+    {
+      "role": "player",
+      "name": "PDD",
+      "source": "https://lol.fandom.com/wiki/PDD",
+      "local": "./assets/portraits/player/ref-pdd-2021-447ba2ceb679.webp"
+    },
+    {
+      "role": "player",
+      "name": "Pirean",
+      "source": "https://lol.fandom.com/wiki/Pirean",
+      "local": "./assets/portraits/player/ref-pirean-2019-d745ca47be3d.webp"
+    },
+    {
+      "role": "player",
+      "name": "QTV",
+      "source": "https://lol.fandom.com/wiki/QTV",
+      "local": "./assets/portraits/player/ref-qtv-2016-b8ebfb4238a1.webp"
+    },
+    {
+      "role": "player",
+      "name": "Reapered",
+      "source": "https://lol.fandom.com/wiki/Reapered",
+      "local": "./assets/portraits/player/ref-reapered-2019-80c02f0ddfbc.webp"
+    },
+    {
+      "role": "player",
+      "name": "Scarra",
+      "source": "https://lol.fandom.com/wiki/Scarra",
+      "local": "./assets/portraits/player/ref-scarra-2014-c1aab2877625.webp"
+    },
+    {
+      "role": "player",
+      "name": "Shushei",
+      "source": "https://lol.fandom.com/wiki/Shushei",
+      "local": "./assets/portraits/player/ref-shushei-2013-9e51fe1b2e05.webp"
+    },
+    {
+      "role": "player",
+      "name": "Shy",
+      "source": "https://commons.wikimedia.org/wiki/File:2014_%EC%A4%91%EC%95%99%EB%8C%80%ED%95%99%EA%B5%90_KeSPA_e-%EC%8A%A4%ED%8F%AC%EC%B8%A0_%EC%A0%84%ED%98%95_%ED%99%8D%EB%B3%B4%EC%98%81%EC%83%81_(CJ_Entus_Frost_Shy).jpg",
+      "local": "./assets/portraits/player/commons-a51cb81c8f1118b4.webp"
+    },
+    {
+      "role": "player",
+      "name": "Snoopeh",
+      "source": "https://lol.fandom.com/wiki/Snoopeh",
+      "local": "./assets/portraits/player/ref-snoopeh-2013-6e4b06a9d48d.webp"
+    },
+    {
+      "role": "player",
+      "name": "SnowFlower",
+      "source": "https://lol.fandom.com/wiki/SnowFlower",
+      "local": "./assets/portraits/player/ref-snowflower-2018-6771864346c3.webp"
+    },
+    {
+      "role": "player",
+      "name": "Ssong",
+      "source": "https://lol.fandom.com/wiki/Ssong",
+      "local": "./assets/portraits/player/ref-ssong-2013-115f24859de1.webp"
+    },
+    {
+      "role": "player",
+      "name": "Stanley",
+      "source": "https://lol.fandom.com/wiki/Stanley",
+      "local": "./assets/portraits/player/ref-stanley-2012-b56a613e3278.webp"
+    },
+    {
+      "role": "player",
+      "name": "Stomaged",
+      "source": "https://lol.fandom.com/wiki/Stomaged",
+      "local": "./assets/portraits/player/ref-stomaged-2018-930f00c5d2f2.webp"
+    },
+    {
+      "role": "player",
+      "name": "Tenacity",
+      "source": "https://lol.fandom.com/wiki/Tenacity",
+      "local": "./assets/portraits/player/ref-tenacity-2023-f71640ca59b0.webp"
+    },
+    {
+      "role": "player",
+      "name": "Trashy",
+      "source": "https://lol.fandom.com/wiki/Kold",
+      "local": "./assets/portraits/player/ref-trashy-2016-eb1488fb43b5.webp"
+    },
+    {
+      "role": "player",
+      "name": "Vardags",
+      "source": "https://lol.fandom.com/wiki/Vardags",
+      "local": "./assets/portraits/player/ref-vardags-2015-13d75b537809.webp"
+    },
+    {
+      "role": "player",
+      "name": "Voyboy",
+      "source": "https://lol.fandom.com/wiki/Voyboy",
+      "local": "./assets/portraits/player/ref-voyboy-2013-b45bec2d2485.webp"
+    },
+    {
+      "role": "player",
+      "name": "Werlyb",
+      "source": "https://lol.fandom.com/wiki/Werlyb",
+      "local": "./assets/portraits/player/ref-werlyb-2019-bc3c646b3e68.webp"
+    },
+    {
+      "role": "player",
+      "name": "Westrice",
+      "source": "https://lol.fandom.com/wiki/Westrice",
+      "local": "./assets/portraits/player/ref-westrice-2017-a67e7df1060a.webp"
+    },
+    {
+      "role": "player",
+      "name": "WhiteLotus",
+      "source": "https://lol.fandom.com/wiki/WhiteLotus",
+      "local": "./assets/portraits/player/ref-whitelotus-2018-01fbdc221ab4.webp"
+    },
+    {
+      "role": "player",
+      "name": "Woolite",
+      "source": "https://lol.fandom.com/wiki/Woolite",
+      "local": "./assets/portraits/player/ref-woolite-2015-4e7a78f6461d.webp"
+    },
+    {
+      "role": "player",
+      "name": "yellowpete",
+      "source": "https://lol.fandom.com/wiki/yellowpete",
+      "local": "./assets/portraits/player/ref-yellowpete-2013-a029e42d4f3b.webp"
+    },
+    {
+      "role": "player",
+      "name": "Zeitnot",
+      "source": "https://lol.fandom.com/wiki/Zeitnot",
+      "local": "./assets/portraits/player/ref-zeitnot-2018-0ddd77e51751.webp"
+    },
+    {
+      "role": "player",
+      "name": "Zhuo",
+      "source": "https://lol.fandom.com/wiki/Zhuo",
+      "local": "./assets/portraits/player/ref-zhuo-2026-9206282611b4.webp"
     }
   ],
   "results": [
@@ -116,26 +1332,16 @@
     {
       "role": "coach",
       "name": "Chashao",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Chashao"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Chashao",
+      "year": 2020
     },
     {
       "role": "coach",
       "name": "CorGi",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/CorGi"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/CorGi",
+      "year": 2021
     },
     {
       "role": "coach",
@@ -206,14 +1412,9 @@
     {
       "role": "coach",
       "name": "Despa1r",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Despa1r"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Despa1r",
+      "year": 2022
     },
     {
       "role": "coach",
@@ -236,14 +1437,9 @@
     {
       "role": "coach",
       "name": "Duffman",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Duffman"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Duffman",
+      "year": 2021
     },
     {
       "role": "coach",
@@ -296,14 +1492,9 @@
     {
       "role": "coach",
       "name": "GrabbZ",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/GrabbZ"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/GrabbZ",
+      "year": 2019
     },
     {
       "role": "coach",
@@ -332,26 +1523,16 @@
     {
       "role": "coach",
       "name": "Hirai",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Hirai"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Hirai",
+      "year": null
     },
     {
       "role": "coach",
       "name": "Homme",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Homme"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Homme",
+      "year": 2022
     },
     {
       "role": "coach",
@@ -404,14 +1585,9 @@
     {
       "role": "coach",
       "name": "KenZhu",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/KenZhu"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/KenZhu",
+      "year": 2021
     },
     {
       "role": "coach",
@@ -482,14 +1658,9 @@
     {
       "role": "coach",
       "name": "Mafa",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Mafa"
-        }
-      ]
+      "status": "imported",
+      "source": "https://commons.wikimedia.org/wiki/File:Mafa_(Won_Sang-yeon_%EC%9B%90%EC%83%81%EC%97%B0)_at_2015_LoL_Worlds.jpg",
+      "year": 2015
     },
     {
       "role": "coach",
@@ -554,14 +1725,9 @@
     {
       "role": "coach",
       "name": "Mowgli",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Mowgli"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Mowgli",
+      "year": 2022
     },
     {
       "role": "coach",
@@ -638,14 +1804,9 @@
     {
       "role": "coach",
       "name": "Reapered",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Reapered"
-        }
-      ]
+      "status": "imported",
+      "source": "https://commons.wikimedia.org/wiki/File:Reapered_in_2015.jpeg",
+      "year": 2015
     },
     {
       "role": "coach",
@@ -758,14 +1919,9 @@
     {
       "role": "coach",
       "name": "WarHorse",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/WarHorse"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/WarHorse",
+      "year": 2019
     },
     {
       "role": "coach",
@@ -829,12 +1985,6 @@
     },
     {
       "role": "coach",
-      "name": "김성회",
-      "status": "imported",
-      "source": "https://www.youtube.com/channel/UCZ0bi2aVJngKLwFTU5g_fLQ"
-    },
-    {
-      "role": "coach",
       "name": "김진우",
       "status": "unavailable",
       "reason": "title mismatch: jinu"
@@ -844,12 +1994,6 @@
       "name": "땅우양",
       "status": "unavailable",
       "reason": "404 Client Error: Not Found for url: https://www.youtube.com/@ddangwooyang"
-    },
-    {
-      "role": "coach",
-      "name": "롤박사 해도리",
-      "status": "imported",
-      "source": "https://www.youtube.com/channel/UCCMQyaKDjQJY79VimTdaYYQ"
     },
     {
       "role": "coach",
@@ -871,12 +2015,6 @@
     },
     {
       "role": "coach",
-      "name": "서새봄",
-      "status": "imported",
-      "source": "https://www.youtube.com/channel/UCYtNOIg99pgGcrE4Uo44OdQ"
-    },
-    {
-      "role": "coach",
       "name": "아이리 칸나",
       "status": "unavailable",
       "reason": "title mismatch: Airi Kanna"
@@ -895,12 +2033,6 @@
     },
     {
       "role": "coach",
-      "name": "우왁굳",
-      "status": "imported",
-      "source": "https://www.youtube.com/@woowakgood"
-    },
-    {
-      "role": "coach",
       "name": "이상호",
       "status": "unavailable",
       "reason": "404 Client Error: Not Found for url: https://www.youtube.com/@sangholee721"
@@ -916,12 +2048,6 @@
       "name": "쫀득",
       "status": "unavailable",
       "reason": "title mismatch: 쫀득84"
-    },
-    {
-      "role": "coach",
-      "name": "침착맨",
-      "status": "imported",
-      "source": "https://www.youtube.com/channel/UCUj6rrhMTR9pipbAWBAMvUQ"
     },
     {
       "role": "coach",
@@ -956,14 +2082,9 @@
     {
       "role": "player",
       "name": "Acce",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Acce"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Acce",
+      "year": 2020
     },
     {
       "role": "player",
@@ -992,38 +2113,23 @@
     {
       "role": "player",
       "name": "Adrian",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Adrian"
-        }
-      ]
+      "status": "imported",
+      "source": "https://commons.wikimedia.org/wiki/File:Adrian,_NA_LCS_2015_Summer_Split.jpg",
+      "year": 2015
     },
     {
       "role": "player",
       "name": "Akaadian",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Akaadian"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Akaadian",
+      "year": 2018
     },
     {
       "role": "player",
       "name": "Altec",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Altec"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Altec",
+      "year": 2016
     },
     {
       "role": "player",
@@ -1040,62 +2146,37 @@
     {
       "role": "player",
       "name": "Big",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Big"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Big",
+      "year": 2018
     },
     {
       "role": "player",
       "name": "Bolulu",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Bolulu"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Bolulu",
+      "year": 2019
     },
     {
       "role": "player",
       "name": "Brance",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Brance"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Brance",
+      "year": 2022
     },
     {
       "role": "player",
       "name": "Caliste",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Caliste"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Caliste",
+      "year": 2026
     },
     {
       "role": "player",
       "name": "Ceos",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Ceos"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Ceos",
+      "year": 2022
     },
     {
       "role": "player",
@@ -1112,38 +2193,23 @@
     {
       "role": "player",
       "name": "Cop",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Cop"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Cop",
+      "year": 2015
     },
     {
       "role": "player",
       "name": "CptJack",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/CptJack"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Cpt_Jack",
+      "year": 2015
     },
     {
       "role": "player",
       "name": "Croc",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Croc"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Croc",
+      "year": 2024
     },
     {
       "role": "player",
@@ -1160,26 +2226,16 @@
     {
       "role": "player",
       "name": "Crumbz",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Crumbz"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Crumbz",
+      "year": 2013
     },
     {
       "role": "player",
       "name": "Cruzer",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Cruzer"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Cruzer",
+      "year": null
     },
     {
       "role": "player",
@@ -1256,26 +2312,16 @@
     {
       "role": "player",
       "name": "GBM",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/GBM"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/GBM",
+      "year": 2018
     },
     {
       "role": "player",
       "name": "Hachani",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Hachani"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Hachani",
+      "year": 2015
     },
     {
       "role": "player",
@@ -1304,26 +2350,16 @@
     {
       "role": "player",
       "name": "Imaqtpie",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Imaqtpie"
-        }
-      ]
+      "status": "imported",
+      "source": "https://commons.wikimedia.org/wiki/File:Imaqtpie_at_IEM_Kiev.jpg",
+      "year": null
     },
     {
       "role": "player",
       "name": "IWillDominate",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/IWillDominate"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/IWDominate",
+      "year": 2016
     },
     {
       "role": "player",
@@ -1340,26 +2376,16 @@
     {
       "role": "player",
       "name": "Junie",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Junie"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Junie",
+      "year": 2018
     },
     {
       "role": "player",
       "name": "Keane",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Keane"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Keane",
+      "year": 2015
     },
     {
       "role": "player",
@@ -1376,14 +2402,9 @@
     {
       "role": "player",
       "name": "Krepo",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Krepo"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Krepo",
+      "year": 2013
     },
     {
       "role": "player",
@@ -1400,14 +2421,9 @@
     {
       "role": "player",
       "name": "Kyeahoo",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Kyeahoo"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Kyeahoo",
+      "year": 2026
     },
     {
       "role": "player",
@@ -1424,14 +2440,9 @@
     {
       "role": "player",
       "name": "Lilballz",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Lilballz"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Lilballz",
+      "year": 2012
     },
     {
       "role": "player",
@@ -1472,38 +2483,23 @@
     {
       "role": "player",
       "name": "MikeYeung",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/MikeYeung"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/MikeYeung",
+      "year": 2017
     },
     {
       "role": "player",
       "name": "Misaya",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Misaya"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Misaya",
+      "year": null
     },
     {
       "role": "player",
       "name": "MiSTakE",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/MiSTakE"
-        }
-      ]
+      "status": "imported",
+      "source": "https://commons.wikimedia.org/wiki/File:Chen_Hui-chung_(MiSTakE)_in_FF40.jpg",
+      "year": null
     },
     {
       "role": "player",
@@ -1532,14 +2528,9 @@
     {
       "role": "player",
       "name": "Move",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Move_(Korean_Player)"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Move",
+      "year": 2016
     },
     {
       "role": "player",
@@ -1556,26 +2547,16 @@
     {
       "role": "player",
       "name": "NIXWATER",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Nixwater"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Nixwater",
+      "year": null
     },
     {
       "role": "player",
       "name": "Norskeren",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Norskeren"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Tore",
+      "year": 2019
     },
     {
       "role": "player",
@@ -1592,38 +2573,23 @@
     {
       "role": "player",
       "name": "Overpow",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Overpow"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Overpow",
+      "year": 2015
     },
     {
       "role": "player",
       "name": "Patrik",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Patrik"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Patrik",
+      "year": 2019
     },
     {
       "role": "player",
       "name": "PDD",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/PDD"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/PDD",
+      "year": 2021
     },
     {
       "role": "player",
@@ -1640,38 +2606,23 @@
     {
       "role": "player",
       "name": "Pirean",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Pirean"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Pirean",
+      "year": 2019
     },
     {
       "role": "player",
       "name": "QTV",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/QTV"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/QTV",
+      "year": 2016
     },
     {
       "role": "player",
       "name": "Reapered",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Reapered"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Reapered",
+      "year": 2019
     },
     {
       "role": "player",
@@ -1700,14 +2651,9 @@
     {
       "role": "player",
       "name": "Scarra",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Scarra"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Scarra",
+      "year": 2014
     },
     {
       "role": "player",
@@ -1724,50 +2670,30 @@
     {
       "role": "player",
       "name": "Shushei",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Shushei"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Shushei",
+      "year": 2013
     },
     {
       "role": "player",
       "name": "Shy",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Shy"
-        }
-      ]
+      "status": "imported",
+      "source": "https://commons.wikimedia.org/wiki/File:2014_%EC%A4%91%EC%95%99%EB%8C%80%ED%95%99%EA%B5%90_KeSPA_e-%EC%8A%A4%ED%8F%AC%EC%B8%A0_%EC%A0%84%ED%98%95_%ED%99%8D%EB%B3%B4%EC%98%81%EC%83%81_(CJ_Entus_Frost_Shy).jpg",
+      "year": 2014
     },
     {
       "role": "player",
       "name": "Snoopeh",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Snoopeh"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Snoopeh",
+      "year": 2013
     },
     {
       "role": "player",
       "name": "SnowFlower",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/SnowFlower"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/SnowFlower",
+      "year": 2018
     },
     {
       "role": "player",
@@ -1784,38 +2710,23 @@
     {
       "role": "player",
       "name": "Ssong",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Ssong"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Ssong",
+      "year": 2013
     },
     {
       "role": "player",
       "name": "Stanley",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Stanley"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Stanley",
+      "year": 2012
     },
     {
       "role": "player",
       "name": "Stomaged",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Stomaged"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Stomaged",
+      "year": 2018
     },
     {
       "role": "player",
@@ -1832,14 +2743,9 @@
     {
       "role": "player",
       "name": "Tenacity",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Tenacity"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Tenacity",
+      "year": 2023
     },
     {
       "role": "player",
@@ -1856,14 +2762,9 @@
     {
       "role": "player",
       "name": "Trashy",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Trashy"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Kold",
+      "year": 2016
     },
     {
       "role": "player",
@@ -1880,14 +2781,9 @@
     {
       "role": "player",
       "name": "Vardags",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Vardags"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Vardags",
+      "year": 2015
     },
     {
       "role": "player",
@@ -1904,14 +2800,9 @@
     {
       "role": "player",
       "name": "Voyboy",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Voyboy"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Voyboy",
+      "year": 2013
     },
     {
       "role": "player",
@@ -1928,50 +2819,30 @@
     {
       "role": "player",
       "name": "Werlyb",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Werlyb"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Werlyb",
+      "year": 2019
     },
     {
       "role": "player",
       "name": "Westrice",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Westrice"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Westrice",
+      "year": 2017
     },
     {
       "role": "player",
       "name": "WhiteLotus",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/WhiteLotus"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/WhiteLotus",
+      "year": 2018
     },
     {
       "role": "player",
       "name": "Woolite",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Woolite"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Woolite",
+      "year": 2015
     },
     {
       "role": "player",
@@ -2000,26 +2871,16 @@
     {
       "role": "player",
       "name": "yellowpete",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/yellowpete"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/yellowpete",
+      "year": 2013
     },
     {
       "role": "player",
       "name": "Zeitnot",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Zeitnot"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Zeitnot",
+      "year": 2018
     },
     {
       "role": "player",
@@ -2036,14 +2897,9 @@
     {
       "role": "player",
       "name": "Zhuo",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Zhuo"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Zhuo",
+      "year": 2026
     },
     {
       "role": "player",
