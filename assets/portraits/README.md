@@ -32,3 +32,6 @@ Published the completed public reference pack. The user-selected Messi coach por
 
 ## Additional coach profile coverage
 The coach profile workflow checks missing real-person cards against unique exact-name or explicit-alias verified public CHZZK/YouTube channels, and imports validated 320px profile WebPs. It publishes successful files with source links and rights-status metadata on main using a non-forced fast-forward push; a concurrent change rejects the push rather than overwriting it. Fictional cards, unverified or ambiguous matches, and inaccessible sources are not automatically assigned a photograph.
+
+## Preview 3.12: remaining photo gaps
+Only missing identities are targeted in the public esports wiki and exact individual channel import. Ambiguous player headshots need matching roster team evidence, are scoped to the matching card years/teams, and cannot be attached to an unrelated player. Coach and player photos are role-separated and identical cross-role bytes rejected. Existing local portraits and the selected Messi image are preserved. A denied response is skipped; provenance and reuse status stay recorded.

@@ -1,0 +1,10377 @@
+{
+  "note": "Missing player/coach cards only. Explicit roster teams and season metadata identify ambiguous names. Staff and player portraits remain separate.",
+  "wiki": [
+    {
+      "role": "player",
+      "name": "JoJo",
+      "pages": [
+        "JoJo (Brazilian Player)",
+        "Jojo (Brazilian Player)",
+        "JoJo"
+      ],
+      "ambiguous": true,
+      "cards": [
+        {
+          "year": 2026,
+          "team": "FUR",
+          "region": "CBLOL",
+          "teamAliases": [
+            "FUR",
+            "FURIA"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Ackerman",
+      "pages": [
+        "Ackerman (Argentinian Player)",
+        "Ackerman"
+      ],
+      "ambiguous": true,
+      "cards": [
+        {
+          "year": 2026,
+          "team": "LOS",
+          "region": "CBLOL",
+          "teamAliases": [
+            "LOS",
+            "Los Grandes"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Loki",
+      "pages": [
+        "Loki (Korean Player)",
+        "Loki"
+      ],
+      "ambiguous": true,
+      "cards": [
+        {
+          "year": 2026,
+          "team": "C9",
+          "region": "LCS",
+          "teamAliases": [
+            "C9",
+            "Cloud9"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Saint",
+      "pages": [
+        "Saint (Korean Player)",
+        "Saint"
+      ],
+      "ambiguous": true,
+      "cards": [
+        {
+          "year": 2026,
+          "team": "LYON",
+          "region": "LCS",
+          "teamAliases": [
+            "LYON"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Kyeahoo",
+      "pages": [
+        "Kyeahoo"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2026,
+          "team": "KC",
+          "region": "LEC",
+          "teamAliases": [
+            "KC",
+            "Karmine Corp"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Caliste",
+      "pages": [
+        "Caliste",
+        "Caliste"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2026,
+          "team": "KC",
+          "region": "LEC",
+          "teamAliases": [
+            "KC",
+            "Karmine Corp"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Zhuo",
+      "pages": [
+        "Zhuo",
+        "Zhuo"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2026,
+          "team": "TES",
+          "region": "LPL",
+          "teamAliases": [
+            "TES",
+            "Top Esports"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Tenacity",
+      "pages": [
+        "Tenacity",
+        "Tenacity"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2023,
+          "team": "100T",
+          "region": "LCS",
+          "teamAliases": [
+            "100T",
+            "100 Thieves"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Croc",
+      "pages": [
+        "Croc",
+        "Croc"
+      ],
+      "ambiguous": true,
+      "cards": [
+        {
+          "year": 2022,
+          "team": "LOUD",
+          "region": "CBLOL",
+          "teamAliases": [
+            "LOUD"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Brance",
+      "pages": [
+        "Brance",
+        "Brance"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2022,
+          "team": "LOUD",
+          "region": "CBLOL",
+          "teamAliases": [
+            "LOUD"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Ceos",
+      "pages": [
+        "Ceos",
+        "Ceos"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2022,
+          "team": "LOUD",
+          "region": "CBLOL",
+          "teamAliases": [
+            "LOUD"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Danny",
+      "pages": [
+        "Danny",
+        "Danny"
+      ],
+      "ambiguous": true,
+      "cards": [
+        {
+          "year": 2022,
+          "team": "EG",
+          "region": "LCS",
+          "teamAliases": [
+            "EG",
+            "Evil Geniuses"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "UNFORGIVEN",
+      "pages": [
+        "UNFORGIVEN",
+        "UNFORGIVEN"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2022,
+          "team": "MAD",
+          "region": "LEC",
+          "teamAliases": [
+            "MAD",
+            "MAD Lions"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Neon",
+      "pages": [
+        "Neon",
+        "Neon"
+      ],
+      "ambiguous": true,
+      "cards": [
+        {
+          "year": 2020,
+          "team": "S04",
+          "region": "LEC",
+          "teamAliases": [
+            "S04",
+            "Schalke"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Dreams",
+      "pages": [
+        "Dreams",
+        "Dreams"
+      ],
+      "ambiguous": true,
+      "cards": [
+        {
+          "year": 2020,
+          "team": "S04",
+          "region": "LEC",
+          "teamAliases": [
+            "S04",
+            "Schalke"
+          ]
+        },
+        {
+          "year": 2019,
+          "team": "SK",
+          "region": "LEC",
+          "teamAliases": [
+            "SK",
+            "SK Gaming"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Acce",
+      "pages": [
+        "Acce",
+        "Acce"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2020,
+          "team": "R7",
+          "region": "LLA",
+          "teamAliases": [
+            "R7",
+            "Rainbow7",
+            "Rainbow 7"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "WhiteLotus",
+      "pages": [
+        "WhiteLotus",
+        "WhiteLotus"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2020,
+          "team": "R7",
+          "region": "LLA",
+          "teamAliases": [
+            "R7",
+            "Rainbow7",
+            "Rainbow 7"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Shadow",
+      "pages": [
+        "Shadow (Argentinian Player)",
+        "Shadow"
+      ],
+      "ambiguous": true,
+      "cards": [
+        {
+          "year": 2020,
+          "team": "R7",
+          "region": "LLA",
+          "teamAliases": [
+            "R7",
+            "Rainbow7",
+            "Rainbow 7"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Sword",
+      "pages": [
+        "Sword",
+        "Sword"
+      ],
+      "ambiguous": true,
+      "cards": [
+        {
+          "year": 2019,
+          "team": "GRF",
+          "region": "LCK",
+          "teamAliases": [
+            "GRF",
+            "Griffin"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Patrik",
+      "pages": [
+        "Patrik",
+        "Patrik"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2019,
+          "team": "OG",
+          "region": "LEC",
+          "teamAliases": [
+            "OG",
+            "Origen"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Werlyb",
+      "pages": [
+        "Werlyb",
+        "Werlyb"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2019,
+          "team": "SK",
+          "region": "LEC",
+          "teamAliases": [
+            "SK",
+            "SK Gaming"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Pirean",
+      "pages": [
+        "Pirean",
+        "Pirean"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2019,
+          "team": "SK",
+          "region": "LEC",
+          "teamAliases": [
+            "SK",
+            "SK Gaming"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Crownshot",
+      "pages": [
+        "Crownshot",
+        "Crownshot"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2019,
+          "team": "SK",
+          "region": "LEC",
+          "teamAliases": [
+            "SK",
+            "SK Gaming"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Norskeren",
+      "pages": [
+        "Norskeren",
+        "Tore"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2019,
+          "team": "SPY",
+          "region": "LEC",
+          "teamAliases": [
+            "SPY",
+            "Splyce"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Altec",
+      "pages": [
+        "Altec",
+        "Altec"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2018,
+          "team": "FOX",
+          "region": "LCS",
+          "teamAliases": [
+            "FOX",
+            "Echo Fox"
+          ]
+        },
+        {
+          "year": 2017,
+          "team": "FLY",
+          "region": "LCS",
+          "teamAliases": [
+            "FLY",
+            "FlyQuest"
+          ]
+        },
+        {
+          "year": 2016,
+          "team": "NRG",
+          "region": "LCS",
+          "teamAliases": [
+            "NRG"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Adrian",
+      "pages": [
+        "Adrian",
+        "Adrian"
+      ],
+      "ambiguous": true,
+      "cards": [
+        {
+          "year": 2018,
+          "team": "FOX",
+          "region": "LCS",
+          "teamAliases": [
+            "FOX",
+            "Echo Fox"
+          ]
+        },
+        {
+          "year": 2016,
+          "team": "IMT",
+          "region": "LCS",
+          "teamAliases": [
+            "IMT",
+            "Immortals"
+          ]
+        },
+        {
+          "year": 2015,
+          "team": "TIP",
+          "region": "LCS",
+          "teamAliases": [
+            "TIP",
+            "Team Impulse"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Akaadian",
+      "pages": [
+        "Akaadian",
+        "Akaadian"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2018,
+          "team": "OPT",
+          "region": "LCS",
+          "teamAliases": [
+            "OPT",
+            "OpTic"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Big",
+      "pages": [
+        "Big",
+        "Big"
+      ],
+      "ambiguous": true,
+      "cards": [
+        {
+          "year": 2018,
+          "team": "OPT",
+          "region": "LCS",
+          "teamAliases": [
+            "OPT",
+            "OpTic"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Bolulu",
+      "pages": [
+        "Bolulu",
+        "Bolulu"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2018,
+          "team": "FB",
+          "region": "TCL",
+          "teamAliases": [
+            "FB",
+            "Fenerbahce",
+            "Fenerbahçe"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Stomaged",
+      "pages": [
+        "Stomaged",
+        "Stomaged"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2018,
+          "team": "SUP",
+          "region": "TCL",
+          "teamAliases": [
+            "SUP",
+            "SuperMassive"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "GBM",
+      "pages": [
+        "GBM",
+        "GBM"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2018,
+          "team": "SUP",
+          "region": "TCL",
+          "teamAliases": [
+            "SUP",
+            "SuperMassive"
+          ]
+        },
+        {
+          "year": 2016,
+          "team": "NRG",
+          "region": "LCS",
+          "teamAliases": [
+            "NRG"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Zeitnot",
+      "pages": [
+        "Zeitnot",
+        "Zeitnot"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2018,
+          "team": "SUP",
+          "region": "TCL",
+          "teamAliases": [
+            "SUP",
+            "SuperMassive"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "SnowFlower",
+      "pages": [
+        "SnowFlower",
+        "SnowFlower"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2018,
+          "team": "SUP",
+          "region": "TCL",
+          "teamAliases": [
+            "SUP",
+            "SuperMassive"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Moon",
+      "pages": [
+        "Moon",
+        "Moon"
+      ],
+      "ambiguous": true,
+      "cards": [
+        {
+          "year": 2017,
+          "team": "FLY",
+          "region": "LCS",
+          "teamAliases": [
+            "FLY",
+            "FlyQuest"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "zig",
+      "pages": [
+        "zig",
+        "zig"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2017,
+          "team": "P1",
+          "region": "LCS",
+          "teamAliases": [
+            "P1",
+            "Phoenix1"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "MikeYeung",
+      "pages": [
+        "MikeYeung",
+        "MikeYeung"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2017,
+          "team": "P1",
+          "region": "LCS",
+          "teamAliases": [
+            "P1",
+            "Phoenix1"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Optimus",
+      "pages": [
+        "Optimus",
+        "Optimus"
+      ],
+      "ambiguous": true,
+      "cards": [
+        {
+          "year": 2017,
+          "team": "GAM",
+          "region": "VCS",
+          "teamAliases": [
+            "GAM",
+            "GIGABYTE Marines"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "KonKwon",
+      "pages": [
+        "KonKwon",
+        "KonKwon"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2016,
+          "team": "NRG",
+          "region": "LCS",
+          "teamAliases": [
+            "NRG"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Emperor",
+      "pages": [
+        "Emperor",
+        "Emperor"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2016,
+          "team": "G2",
+          "region": "LEC",
+          "teamAliases": [
+            "G2"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Hybrid",
+      "pages": [
+        "Hybrid",
+        "Hybrid"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2016,
+          "team": "G2",
+          "region": "LEC",
+          "teamAliases": [
+            "G2"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Trashy",
+      "pages": [
+        "Trashy",
+        "Kold"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2016,
+          "team": "SPY",
+          "region": "LEC",
+          "teamAliases": [
+            "SPY",
+            "Splyce"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Move",
+      "pages": [
+        "Move (Korean Player)",
+        "Move"
+      ],
+      "ambiguous": true,
+      "cards": [
+        {
+          "year": 2016,
+          "team": "UOL",
+          "region": "LEC",
+          "teamAliases": [
+            "UOL",
+            "Unicorns of Love"
+          ]
+        },
+        {
+          "year": 2015,
+          "team": "GV",
+          "region": "LCS",
+          "teamAliases": [
+            "GV",
+            "Gravity"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Exileh",
+      "pages": [
+        "Exileh",
+        "Exileh"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2016,
+          "team": "UOL",
+          "region": "LEC",
+          "teamAliases": [
+            "UOL",
+            "Unicorns of Love"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Pilot",
+      "pages": [
+        "Pilot",
+        "Pilot"
+      ],
+      "ambiguous": true,
+      "cards": [
+        {
+          "year": 2016,
+          "team": "UOL",
+          "region": "LEC",
+          "teamAliases": [
+            "UOL",
+            "Unicorns of Love"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Keane",
+      "pages": [
+        "Keane",
+        "Keane"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2015,
+          "team": "GV",
+          "region": "LCS",
+          "teamAliases": [
+            "GV",
+            "Gravity"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Cop",
+      "pages": [
+        "Cop",
+        "Cop"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2015,
+          "team": "GV",
+          "region": "LCS",
+          "teamAliases": [
+            "GV",
+            "Gravity"
+          ]
+        },
+        {
+          "year": 2014,
+          "team": "CRS",
+          "region": "LCS",
+          "teamAliases": [
+            "CRS",
+            "Curse"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Apollo",
+      "pages": [
+        "Apollo",
+        "Apollo"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2015,
+          "team": "TIP",
+          "region": "LCS",
+          "teamAliases": [
+            "TIP",
+            "Team Impulse"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Vardags",
+      "pages": [
+        "Vardags",
+        "Vardags"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2015,
+          "team": "UOL",
+          "region": "LEC",
+          "teamAliases": [
+            "UOL",
+            "Unicorns of Love"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Hachani",
+      "pages": [
+        "Hachani",
+        "Hachani"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2014,
+          "team": "KT",
+          "region": "LCK",
+          "teamAliases": [
+            "KT",
+            "KT Rolster"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "IWillDominate",
+      "pages": [
+        "IWillDominate",
+        "IWDominate"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2014,
+          "team": "CRS",
+          "region": "LCS",
+          "teamAliases": [
+            "CRS",
+            "Curse"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Voyboy",
+      "pages": [
+        "Voyboy",
+        "Voyboy"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2014,
+          "team": "CRS",
+          "region": "LCS",
+          "teamAliases": [
+            "CRS",
+            "Curse"
+          ]
+        },
+        {
+          "year": 2012,
+          "team": "CLG",
+          "region": "LCS",
+          "teamAliases": [
+            "CLG",
+            "Counter Logic Gaming"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Xaxus",
+      "pages": [
+        "Xaxus",
+        "Xaxus"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2014,
+          "team": "ROC",
+          "region": "LEC",
+          "teamAliases": [
+            "ROC",
+            "ROCCAT"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Overpow",
+      "pages": [
+        "Overpow",
+        "Overpow"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2014,
+          "team": "ROC",
+          "region": "LEC",
+          "teamAliases": [
+            "ROC",
+            "ROCCAT"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Woolite",
+      "pages": [
+        "Woolite",
+        "Woolite"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2014,
+          "team": "ROC",
+          "region": "LEC",
+          "teamAliases": [
+            "ROC",
+            "ROCCAT"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Cloud",
+      "pages": [
+        "Cloud (Chinese Player)",
+        "Cloud"
+      ],
+      "ambiguous": true,
+      "cards": [
+        {
+          "year": 2014,
+          "team": "OMG",
+          "region": "LPL",
+          "teamAliases": [
+            "OMG"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Zero",
+      "pages": [
+        "Zero (Korean Player)",
+        "Zero"
+      ],
+      "ambiguous": true,
+      "cards": [
+        {
+          "year": 2014,
+          "team": "RYL",
+          "region": "LPL",
+          "teamAliases": [
+            "RYL",
+            "Royal Club"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Cruzer",
+      "pages": [
+        "Cruzer",
+        "Cruzer"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2013,
+          "team": "DIG",
+          "region": "LCS",
+          "teamAliases": [
+            "DIG",
+            "Dignitas"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Crumbz",
+      "pages": [
+        "Crumbz",
+        "Crumbzz"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2013,
+          "team": "DIG",
+          "region": "LCS",
+          "teamAliases": [
+            "DIG",
+            "Dignitas"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Scarra",
+      "pages": [
+        "Scarra",
+        "Scarra"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2013,
+          "team": "DIG",
+          "region": "LCS",
+          "teamAliases": [
+            "DIG",
+            "Dignitas"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Imaqtpie",
+      "pages": [
+        "Imaqtpie",
+        "Imaqtpie"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2013,
+          "team": "DIG",
+          "region": "LCS",
+          "teamAliases": [
+            "DIG",
+            "Dignitas"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Stanley",
+      "pages": [
+        "Stanley",
+        "Stanley"
+      ],
+      "ambiguous": true,
+      "cards": [
+        {
+          "year": 2012,
+          "team": "TPA",
+          "region": "LCP",
+          "teamAliases": [
+            "TPA",
+            "Taipei Assassins"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Lilballz",
+      "pages": [
+        "Lilballz",
+        "Lilballz"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2012,
+          "team": "TPA",
+          "region": "LCP",
+          "teamAliases": [
+            "TPA",
+            "Taipei Assassins"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "MiSTakE",
+      "pages": [
+        "MiSTakE",
+        "Mistake"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2012,
+          "team": "TPA",
+          "region": "LCP",
+          "teamAliases": [
+            "TPA",
+            "Taipei Assassins"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Misaya",
+      "pages": [
+        "Misaya",
+        "Misaya"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2012,
+          "team": "WE",
+          "region": "LPL",
+          "teamAliases": [
+            "WE",
+            "Team WE"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "WeiXiao",
+      "pages": [
+        "WeiXiao",
+        "Weixiao"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2012,
+          "team": "WE",
+          "region": "LPL",
+          "teamAliases": [
+            "WE",
+            "Team WE"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "TheRainMan",
+      "pages": [
+        "TheRainMan",
+        "TheRainMan"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2011,
+          "team": "TSM",
+          "region": "LCS",
+          "teamAliases": [
+            "TSM"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Shushei",
+      "pages": [
+        "Shushei",
+        "Shushei"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2011,
+          "team": "FNC",
+          "region": "LEC",
+          "teamAliases": [
+            "FNC",
+            "Fnatic"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "LaMiaFinlandese",
+      "pages": [
+        "LaMiaFinlandese",
+        "LaMiaFinlandese"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2011,
+          "team": "FNC",
+          "region": "LEC",
+          "teamAliases": [
+            "FNC",
+            "Fnatic"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Mellisan",
+      "pages": [
+        "Mellisan",
+        "Mellisan"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2011,
+          "team": "FNC",
+          "region": "LEC",
+          "teamAliases": [
+            "FNC",
+            "Fnatic"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Linak",
+      "pages": [
+        "Linak",
+        "Linak"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2011,
+          "team": "AAA",
+          "region": "LEC",
+          "teamAliases": [
+            "AAA",
+            "against All authority"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "MoMa",
+      "pages": [
+        "MoMa",
+        "MoMa"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2011,
+          "team": "AAA",
+          "region": "LEC",
+          "teamAliases": [
+            "AAA",
+            "against All authority"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "kujaa",
+      "pages": [
+        "kujaa",
+        "kujaa"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2011,
+          "team": "AAA",
+          "region": "LEC",
+          "teamAliases": [
+            "AAA",
+            "against All authority"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Elementz",
+      "pages": [
+        "Elementz",
+        "Elementz"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2011,
+          "team": "CLG",
+          "region": "LCS",
+          "teamAliases": [
+            "CLG",
+            "Counter Logic Gaming"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Dan Dinh",
+      "pages": [
+        "Dan Dinh",
+        "Dan Dinh"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2011,
+          "team": "EPIK",
+          "region": "LCS",
+          "teamAliases": [
+            "EPIK",
+            "Epik Gamer"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Salce",
+      "pages": [
+        "Salce",
+        "Salce"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2011,
+          "team": "EPIK",
+          "region": "LCS",
+          "teamAliases": [
+            "EPIK",
+            "Epik Gamer"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Westrice",
+      "pages": [
+        "Westrice",
+        "Westrice"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2011,
+          "team": "EPIK",
+          "region": "LCS",
+          "teamAliases": [
+            "EPIK",
+            "Epik Gamer"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Shy",
+      "pages": [
+        "Shy",
+        "Shy"
+      ],
+      "ambiguous": true,
+      "cards": [
+        {
+          "year": 2012,
+          "team": "AZF",
+          "region": "LCK",
+          "teamAliases": [
+            "AZF",
+            "Azubu Frost"
+          ]
+        },
+        {
+          "year": 2013,
+          "team": "CJF",
+          "region": "LCK",
+          "teamAliases": [
+            "CJF",
+            "CJ Entus Frost"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Reapered",
+      "pages": [
+        "Reapered",
+        "Reapered"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2012,
+          "team": "AZB",
+          "region": "LCK",
+          "teamAliases": [
+            "AZB",
+            "Azubu Blaze"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "CptJack",
+      "pages": [
+        "CptJack",
+        "Cpt Jack"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2012,
+          "team": "AZB",
+          "region": "LCK",
+          "teamAliases": [
+            "AZB",
+            "Azubu Blaze"
+          ]
+        },
+        {
+          "year": 2013,
+          "team": "CJB",
+          "region": "LCK",
+          "teamAliases": [
+            "CJB",
+            "CJ Entus Blaze"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Ssong",
+      "pages": [
+        "Ssong",
+        "Ssong"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2012,
+          "team": "NJS",
+          "region": "LCK",
+          "teamAliases": [
+            "NJS",
+            "NaJin Sword"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Snoopeh",
+      "pages": [
+        "Snoopeh",
+        "Snoopeh"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2012,
+          "team": "CLGEU",
+          "region": "LEC",
+          "teamAliases": [
+            "CLGEU",
+            "CLG EU"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "yellowpete",
+      "pages": [
+        "yellowpete",
+        "yellowpete"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2012,
+          "team": "CLGEU",
+          "region": "LEC",
+          "teamAliases": [
+            "CLGEU",
+            "CLG EU"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Krepo",
+      "pages": [
+        "Krepo",
+        "Krepo"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2012,
+          "team": "CLGEU",
+          "region": "LEC",
+          "teamAliases": [
+            "CLGEU",
+            "CLG EU"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "PDD",
+      "pages": [
+        "PDD",
+        "PDD"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2012,
+          "team": "IG",
+          "region": "LPL",
+          "teamAliases": [
+            "IG",
+            "Invictus Gaming"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "illuSioN",
+      "pages": [
+        "illuSioN",
+        "illuSioN"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2012,
+          "team": "IG",
+          "region": "LPL",
+          "teamAliases": [
+            "IG",
+            "Invictus Gaming"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "XiaoXiao",
+      "pages": [
+        "XiaoXiao",
+        "XiaoXiao"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2012,
+          "team": "IG",
+          "region": "LPL",
+          "teamAliases": [
+            "IG",
+            "Invictus Gaming"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "QTV",
+      "pages": [
+        "QTV",
+        "QTV"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2012,
+          "team": "SAJ",
+          "region": "LCP",
+          "teamAliases": [
+            "SAJ",
+            "Saigon Jokers"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Violet",
+      "pages": [
+        "Violet",
+        "Violet"
+      ],
+      "ambiguous": true,
+      "cards": [
+        {
+          "year": 2012,
+          "team": "SAJ",
+          "region": "LCP",
+          "teamAliases": [
+            "SAJ",
+            "Saigon Jokers"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "NIXWATER",
+      "pages": [
+        "Nixwater",
+        "NIXWATER"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2012,
+          "team": "SAJ",
+          "region": "LCP",
+          "teamAliases": [
+            "SAJ",
+            "Saigon Jokers"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Junie",
+      "pages": [
+        "Junie",
+        "Junie"
+      ],
+      "ambiguous": false,
+      "cards": [
+        {
+          "year": 2012,
+          "team": "SAJ",
+          "region": "LCP",
+          "teamAliases": [
+            "SAJ",
+            "Saigon Jokers"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Space",
+      "pages": [
+        "Space",
+        "Space"
+      ],
+      "ambiguous": true,
+      "cards": [
+        {
+          "year": 2013,
+          "team": "CJF",
+          "region": "LCK",
+          "teamAliases": [
+            "CJF",
+            "CJ Entus Frost"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "ackerman",
+      "pages": [
+        "Ackerman (Chinese Player)",
+        "GoDlike"
+      ],
+      "ambiguous": true,
+      "cards": [
+        {
+          "year": 2014,
+          "team": "LMQ",
+          "region": "LCS",
+          "teamAliases": [
+            "LMQ"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Homme",
+      "pages": [
+        "Homme"
+      ],
+      "ambiguous": false,
+      "minYear": 2015,
+      "cards": [
+        {
+          "year": 2023,
+          "team": "JDG",
+          "teamAliases": [
+            "JDG",
+            "JD Gaming"
+          ]
+        },
+        {
+          "year": 2014,
+          "team": "SSW",
+          "teamAliases": [
+            "SSW",
+            "Samsung White"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Daeny",
+      "pages": [
+        "Daeny"
+      ],
+      "ambiguous": false,
+      "minYear": 2020,
+      "cards": [
+        {
+          "year": 2020,
+          "team": "DWG",
+          "teamAliases": [
+            "DWG",
+            "DAMWON"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Maokai",
+      "pages": [
+        "Maokai"
+      ],
+      "ambiguous": true,
+      "minYear": 2019,
+      "cards": [
+        {
+          "year": 2021,
+          "team": "EDG",
+          "teamAliases": [
+            "EDG",
+            "Edward Gaming"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "GrabbZ",
+      "pages": [
+        "GrabbZ"
+      ],
+      "ambiguous": false,
+      "minYear": 2016,
+      "cards": [
+        {
+          "year": 2019,
+          "team": "G2",
+          "teamAliases": [
+            "G2"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "WarHorse",
+      "pages": [
+        "WarHorse"
+      ],
+      "ambiguous": false,
+      "minYear": 2017,
+      "cards": [
+        {
+          "year": 2019,
+          "team": "FPX",
+          "teamAliases": [
+            "FPX",
+            "FunPlus Phoenix"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "KenZhu",
+      "pages": [
+        "KenZhu"
+      ],
+      "ambiguous": false,
+      "minYear": 2016,
+      "cards": [
+        {
+          "year": 2021,
+          "team": "EDG",
+          "teamAliases": [
+            "EDG",
+            "Edward Gaming"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Chashao",
+      "pages": [
+        "Chashao"
+      ],
+      "ambiguous": false,
+      "minYear": 2019,
+      "cards": [
+        {
+          "year": 2020,
+          "team": "SN",
+          "teamAliases": [
+            "SN",
+            "Suning"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Mafa",
+      "pages": [
+        "Mafa"
+      ],
+      "ambiguous": false,
+      "minYear": 2015,
+      "cards": [
+        {
+          "year": 2018,
+          "team": "IG",
+          "teamAliases": [
+            "IG",
+            "Invictus Gaming"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Mowgli",
+      "pages": [
+        "Mowgli"
+      ],
+      "ambiguous": false,
+      "minYear": 2021,
+      "cards": [
+        {
+          "year": 2022,
+          "team": "DRX",
+          "teamAliases": [
+            "DRX"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "RapidStar",
+      "pages": [
+        "RapidStar"
+      ],
+      "ambiguous": false,
+      "minYear": 2016,
+      "cards": [
+        {
+          "year": 2017,
+          "team": "SKT",
+          "teamAliases": [
+            "SKT",
+            "SK Telecom T1"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Duffman",
+      "pages": [
+        "Duffman"
+      ],
+      "ambiguous": false,
+      "minYear": 2015,
+      "cards": [
+        {
+          "year": 2019,
+          "team": "G2",
+          "teamAliases": [
+            "G2"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "PoohManDu",
+      "pages": [
+        "PoohManDu"
+      ],
+      "ambiguous": true,
+      "minYear": 2016,
+      "cards": [
+        {
+          "year": 2021,
+          "team": "DK",
+          "teamAliases": [
+            "DK",
+            "DWG KIA"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Roach",
+      "pages": [
+        "Roach"
+      ],
+      "ambiguous": true,
+      "minYear": 2022,
+      "cards": [
+        {
+          "year": 2024,
+          "team": "T1",
+          "teamAliases": [
+            "T1"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "CorGi",
+      "pages": [
+        "CorGi"
+      ],
+      "ambiguous": false,
+      "minYear": 2019,
+      "cards": [
+        {
+          "year": 2021,
+          "team": "EDG",
+          "teamAliases": [
+            "EDG",
+            "Edward Gaming"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "LS",
+      "pages": [
+        "LS (Caster)",
+        "LS"
+      ],
+      "ambiguous": true,
+      "minYear": null,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Huni",
+      "pages": [
+        "Huni"
+      ],
+      "ambiguous": false,
+      "minYear": null,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Helper",
+      "pages": [
+        "Helper"
+      ],
+      "ambiguous": true,
+      "minYear": 2019,
+      "cards": [
+        {
+          "year": 2020,
+          "team": "SN",
+          "teamAliases": [
+            "SN",
+            "Suning"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Despa1r",
+      "pages": [
+        "Despa1r"
+      ],
+      "ambiguous": false,
+      "minYear": 2018,
+      "cards": [
+        {
+          "year": 2019,
+          "team": "FPX",
+          "teamAliases": [
+            "FPX",
+            "FunPlus Phoenix"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Shine",
+      "pages": [
+        "Shine"
+      ],
+      "ambiguous": true,
+      "minYear": 2020,
+      "cards": [
+        {
+          "year": 2022,
+          "team": "DRX",
+          "teamAliases": [
+            "DRX"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Fury",
+      "pages": [
+        "Fury"
+      ],
+      "ambiguous": true,
+      "minYear": 2019,
+      "cards": [
+        {
+          "year": 2020,
+          "team": "SN",
+          "teamAliases": [
+            "SN",
+            "Suning"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Dian",
+      "pages": [
+        "Dian"
+      ],
+      "ambiguous": true,
+      "minYear": 2019,
+      "cards": [
+        {
+          "year": 2020,
+          "team": "SN",
+          "teamAliases": [
+            "SN",
+            "Suning"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Score",
+      "pages": [
+        "Score"
+      ],
+      "ambiguous": true,
+      "minYear": 2022,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Tabe",
+      "pages": [
+        "Tabe"
+      ],
+      "ambiguous": true,
+      "minYear": 2016,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Bengi",
+      "pages": [
+        "Bengi"
+      ],
+      "ambiguous": false,
+      "minYear": 2018,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Reapered",
+      "pages": [
+        "Reapered"
+      ],
+      "ambiguous": false,
+      "minYear": 2015,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Dylan Falco",
+      "pages": [
+        "Dylan Falco"
+      ],
+      "ambiguous": false,
+      "minYear": 2015,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Mata",
+      "pages": [
+        "Mata"
+      ],
+      "ambiguous": false,
+      "minYear": 2020,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Cain",
+      "pages": [
+        "Cain"
+      ],
+      "ambiguous": true,
+      "minYear": 2016,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Hirai",
+      "pages": [
+        "Hirai"
+      ],
+      "ambiguous": false,
+      "minYear": 2012,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "DanDy",
+      "pages": [
+        "DanDy"
+      ],
+      "ambiguous": false,
+      "minYear": 2019,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "YoungBuck",
+      "pages": [
+        "YoungBuck"
+      ],
+      "ambiguous": false,
+      "minYear": 2016,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "cvMax",
+      "pages": [
+        "cvMax",
+        "CvMax"
+      ],
+      "ambiguous": false,
+      "minYear": 2017,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Ryu",
+      "pages": [
+        "Ryu"
+      ],
+      "ambiguous": true,
+      "minYear": 2019,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Heart",
+      "pages": [
+        "Heart"
+      ],
+      "ambiguous": true,
+      "minYear": 2016,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Acorn",
+      "pages": [
+        "Acorn"
+      ],
+      "ambiguous": false,
+      "minYear": 2016,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "OnAir",
+      "pages": [
+        "OnAir"
+      ],
+      "ambiguous": false,
+      "minYear": 2012,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "cCarter",
+      "pages": [
+        "cCarter"
+      ],
+      "ambiguous": false,
+      "minYear": 2012,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Easyhoon",
+      "pages": [
+        "Easyhoon"
+      ],
+      "ambiguous": false,
+      "minYear": 2019,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Museong",
+      "pages": [
+        "Museong"
+      ],
+      "ambiguous": false,
+      "minYear": 2020,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Minit",
+      "pages": [
+        "Minit"
+      ],
+      "ambiguous": false,
+      "minYear": 2018,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Reignover",
+      "pages": [
+        "Reignover"
+      ],
+      "ambiguous": false,
+      "minYear": 2019,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Mithy",
+      "pages": [
+        "Mithy"
+      ],
+      "ambiguous": false,
+      "minYear": 2020,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "YamatoCannon",
+      "pages": [
+        "YamatoCannon"
+      ],
+      "ambiguous": false,
+      "minYear": 2015,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Peter Dun",
+      "pages": [
+        "Peter Dun"
+      ],
+      "ambiguous": false,
+      "minYear": 2017,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Mac",
+      "pages": [
+        "Mac"
+      ],
+      "ambiguous": true,
+      "minYear": 2018,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Moment",
+      "pages": [
+        "Moment"
+      ],
+      "ambiguous": true,
+      "minYear": 2020,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Sky",
+      "pages": [
+        "Sky"
+      ],
+      "ambiguous": true,
+      "minYear": 2023,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Sonstar",
+      "pages": [
+        "Sonstar"
+      ],
+      "ambiguous": false,
+      "minYear": 2018,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Zaboutine",
+      "pages": [
+        "Zaboutine"
+      ],
+      "ambiguous": false,
+      "minYear": 2018,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Locodoco",
+      "pages": [
+        "Locodoco"
+      ],
+      "ambiguous": false,
+      "minYear": 2014,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Kkramer",
+      "pages": [
+        "Kkramer"
+      ],
+      "ambiguous": false,
+      "minYear": 2024,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Khan",
+      "pages": [
+        "Khan"
+      ],
+      "ambiguous": false,
+      "minYear": 2022,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "CuVee",
+      "pages": [
+        "CuVee"
+      ],
+      "ambiguous": false,
+      "minYear": null,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Shy",
+      "pages": [
+        "Shy"
+      ],
+      "ambiguous": true,
+      "minYear": null,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "GBM",
+      "pages": [
+        "GBM"
+      ],
+      "ambiguous": false,
+      "minYear": null,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "PraY",
+      "pages": [
+        "PraY"
+      ],
+      "ambiguous": false,
+      "minYear": null,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "IWDominate",
+      "pages": [
+        "IWillDominate",
+        "IWDominate"
+      ],
+      "ambiguous": false,
+      "minYear": null,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Jatt",
+      "pages": [
+        "Jatt"
+      ],
+      "ambiguous": false,
+      "minYear": null,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "Deficio",
+      "pages": [
+        "Deficio"
+      ],
+      "ambiguous": false,
+      "minYear": null,
+      "cards": []
+    },
+    {
+      "role": "coach",
+      "name": "CaptainFlowers",
+      "pages": [
+        "CaptainFlowers"
+      ],
+      "ambiguous": false,
+      "minYear": null,
+      "cards": []
+    }
+  ],
+  "channels": [
+    {
+      "name": "침착맨",
+      "channelId": "UCUj6rrhMTR9pipbAWBAMvUQ",
+      "expected": [
+        "침착맨"
+      ]
+    },
+    {
+      "name": "우왁굳",
+      "handle": "woowakgood",
+      "expected": [
+        "Woowakgood",
+        "우왁굳"
+      ]
+    },
+    {
+      "name": "서새봄",
+      "channelId": "UCYtNOIg99pgGcrE4Uo44OdQ",
+      "expected": [
+        "서새봄",
+        "서새봄냥"
+      ]
+    },
+    {
+      "name": "김성회",
+      "channelId": "UCZ0bi2aVJngKLwFTU5g_fLQ",
+      "expected": [
+        "김성회의 G식백과",
+        "김성회"
+      ]
+    },
+    {
+      "name": "롤박사 해도리",
+      "channelId": "UCCMQyaKDjQJY79VimTdaYYQ",
+      "expected": [
+        "롤박사 해도리"
+      ]
+    },
+    {
+      "name": "마왕루야",
+      "channelId": "UCx0Mz28EHUJiADwJeofdibQ",
+      "expected": [
+        "마왕루야(MAORUYA)",
+        "마왕루야"
+      ],
+      "referenceOnly": true
+    },
+    {
+      "name": "감스트",
+      "handle": "gamst",
+      "expected": [
+        "감스트",
+        "감스트GAMST"
+      ],
+      "candidate": true
+    },
+    {
+      "name": "김민교",
+      "handle": "minkyo",
+      "expected": [
+        "김민교",
+        "김민교"
+      ],
+      "candidate": true
+    },
+    {
+      "name": "이상호",
+      "handle": "sangholee721",
+      "expected": [
+        "이상호",
+        "이상호"
+      ],
+      "candidate": true
+    },
+    {
+      "name": "저라뎃",
+      "handle": "jrd",
+      "expected": [
+        "저라뎃",
+        "저라뎃"
+      ],
+      "candidate": true
+    },
+    {
+      "name": "과로사",
+      "handle": "gworosa",
+      "expected": [
+        "과로사",
+        "과로사"
+      ],
+      "candidate": true
+    },
+    {
+      "name": "아이리 칸나",
+      "handle": "airikanna",
+      "expected": [
+        "아이리 칸나",
+        "아이리 칸나"
+      ],
+      "candidate": true
+    },
+    {
+      "name": "연두부",
+      "handle": "yeondubu",
+      "expected": [
+        "연두부",
+        "연두부"
+      ],
+      "candidate": true
+    },
+    {
+      "name": "텔론",
+      "handle": "telon",
+      "expected": [
+        "텔론",
+        "텔론"
+      ],
+      "candidate": true
+    },
+    {
+      "name": "악어",
+      "handle": "acau",
+      "expected": [
+        "악어",
+        "악어"
+      ],
+      "candidate": true
+    },
+    {
+      "name": "김진우",
+      "handle": "jinu",
+      "expected": [
+        "김진우",
+        "김진우"
+      ],
+      "candidate": true
+    },
+    {
+      "name": "김도",
+      "handle": "kimdo",
+      "expected": [
+        "김도",
+        "김도"
+      ],
+      "candidate": true
+    },
+    {
+      "name": "코렛트",
+      "handle": "collet",
+      "expected": [
+        "코렛트",
+        "코렛트"
+      ],
+      "candidate": true
+    },
+    {
+      "name": "쫀득",
+      "handle": "jjondeuk",
+      "expected": [
+        "쫀득",
+        "쫀득"
+      ],
+      "candidate": true
+    },
+    {
+      "name": "홍방장",
+      "handle": "hongbangjang",
+      "expected": [
+        "홍방장",
+        "홍방장"
+      ],
+      "candidate": true
+    },
+    {
+      "name": "킴성태",
+      "handle": "kimseongtae",
+      "expected": [
+        "킴성태",
+        "킴성태"
+      ],
+      "candidate": true
+    },
+    {
+      "name": "타요",
+      "handle": "tayo",
+      "expected": [
+        "타요",
+        "타요"
+      ],
+      "candidate": true
+    },
+    {
+      "name": "땅우양",
+      "handle": "ddangwooyang",
+      "expected": [
+        "땅우양",
+        "땅우양"
+      ],
+      "candidate": true
+    },
+    {
+      "name": "Dobby 도비",
+      "handle": "Dobby",
+      "expected": [
+        "Dobby 도비",
+        "도비"
+      ],
+      "candidate": true
+    },
+    {
+      "name": "롤읽남",
+      "handle": "lolreadman",
+      "expected": [
+        "롤읽남",
+        "롤읽남"
+      ],
+      "candidate": true
+    },
+    {
+      "name": "롤한입",
+      "handle": "lolonebite",
+      "expected": [
+        "롤한입",
+        "롤한입"
+      ],
+      "candidate": true
+    },
+    {
+      "name": "IWDominate",
+      "handle": "IWillDominate",
+      "expected": [
+        "IWDominate",
+        "IWDominate"
+      ],
+      "candidate": true
+    },
+    {
+      "name": "CaptainFlowers",
+      "handle": "CaptainFlowers",
+      "expected": [
+        "CaptainFlowers",
+        "CaptainFlowers"
+      ],
+      "candidate": true
+    },
+    {
+      "name": "Jatt",
+      "handle": "Jatt",
+      "expected": [
+        "Jatt",
+        "Jatt"
+      ],
+      "candidate": true
+    },
+    {
+      "name": "Deficio",
+      "handle": "Deficio",
+      "expected": [
+        "Deficio",
+        "Deficio"
+      ],
+      "candidate": true
+    },
+    {
+      "name": "LS",
+      "handle": "LSXYZ",
+      "expected": [
+        "LS",
+        "LS"
+      ],
+      "candidate": true
+    }
+  ],
+  "playerCards": [
+    {
+      "name": "Guigo",
+      "year": 2026,
+      "team": "FUR",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Tatu",
+      "year": 2026,
+      "team": "FUR",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Tutsz",
+      "year": 2026,
+      "team": "FUR",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Ayu",
+      "year": 2026,
+      "team": "FUR",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "JoJo",
+      "year": 2026,
+      "team": "FUR",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Zest",
+      "year": 2026,
+      "team": "LOS",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Curse",
+      "year": 2026,
+      "team": "LOS",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Feisty",
+      "year": 2026,
+      "team": "LOS",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Duduhh",
+      "year": 2026,
+      "team": "LOS",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Ackerman",
+      "year": 2026,
+      "team": "LOS",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Siwoo",
+      "year": 2026,
+      "team": "DK",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Lucid",
+      "year": 2026,
+      "team": "DK",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "ShowMaker",
+      "year": 2026,
+      "team": "DK",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Smash",
+      "year": 2026,
+      "team": "DK",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Career",
+      "year": 2026,
+      "team": "DK",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Kiin",
+      "year": 2026,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Canyon",
+      "year": 2026,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Chovy",
+      "year": 2026,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Ruler",
+      "year": 2026,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Duro",
+      "year": 2026,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Zeus",
+      "year": 2026,
+      "team": "HLE",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Kanavi",
+      "year": 2026,
+      "team": "HLE",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Zeka",
+      "year": 2026,
+      "team": "HLE",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Gumayusi",
+      "year": 2026,
+      "team": "HLE",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Delight",
+      "year": 2026,
+      "team": "HLE",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Doran",
+      "year": 2026,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Oner",
+      "year": 2026,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Faker",
+      "year": 2026,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Peyz",
+      "year": 2026,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Keria",
+      "year": 2026,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Rest",
+      "year": 2026,
+      "team": "CFO",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Shad0w",
+      "year": 2026,
+      "team": "CFO",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "POUT",
+      "year": 2026,
+      "team": "CFO",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Doggo",
+      "year": 2026,
+      "team": "CFO",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Kino",
+      "year": 2026,
+      "team": "CFO",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Kratos",
+      "year": 2026,
+      "team": "MVK",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Gury",
+      "year": 2026,
+      "team": "MVK",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Chika",
+      "year": 2026,
+      "team": "MVK",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Harky",
+      "year": 2026,
+      "team": "MVK",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "SiuLoong",
+      "year": 2026,
+      "team": "MVK",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Pun",
+      "year": 2026,
+      "team": "TSW",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Hizto",
+      "year": 2026,
+      "team": "TSW",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Dire",
+      "year": 2026,
+      "team": "TSW",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Eddie",
+      "year": 2026,
+      "team": "TSW",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Bie",
+      "year": 2026,
+      "team": "TSW",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Thanatos",
+      "year": 2026,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Blaber",
+      "year": 2026,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Loki",
+      "year": 2026,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Tactical",
+      "year": 2026,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Vulcan",
+      "year": 2026,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Dhokla",
+      "year": 2026,
+      "team": "LYON",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Inspired",
+      "year": 2026,
+      "team": "LYON",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Saint",
+      "year": 2026,
+      "team": "LYON",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Berserker",
+      "year": 2026,
+      "team": "LYON",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Isles",
+      "year": 2026,
+      "team": "LYON",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Morgan",
+      "year": 2026,
+      "team": "TL",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Josedeodo",
+      "year": 2026,
+      "team": "TL",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Quid",
+      "year": 2026,
+      "team": "TL",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Yeon",
+      "year": 2026,
+      "team": "TL",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "CoreJJ",
+      "year": 2026,
+      "team": "TL",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "BrokenBlade",
+      "year": 2026,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "SkewMond",
+      "year": 2026,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Caps",
+      "year": 2026,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Hans Sama",
+      "year": 2026,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Labrov",
+      "year": 2026,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Canna",
+      "year": 2026,
+      "team": "KC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Yike",
+      "year": 2026,
+      "team": "KC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Kyeahoo",
+      "year": 2026,
+      "team": "KC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Caliste",
+      "year": 2026,
+      "team": "KC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Busio",
+      "year": 2026,
+      "team": "KC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Myrwn",
+      "year": 2026,
+      "team": "MKOI",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Elyoya",
+      "year": 2026,
+      "team": "MKOI",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Jojopyun",
+      "year": 2026,
+      "team": "MKOI",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Supa",
+      "year": 2026,
+      "team": "MKOI",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Alvaro",
+      "year": 2026,
+      "team": "MKOI",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Breathe",
+      "year": 2026,
+      "team": "AL",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Tarzan",
+      "year": 2026,
+      "team": "AL",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Shanks",
+      "year": 2026,
+      "team": "AL",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Hope",
+      "year": 2026,
+      "team": "AL",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Kael",
+      "year": 2026,
+      "team": "AL",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Bin",
+      "year": 2026,
+      "team": "BLG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Xun",
+      "year": 2026,
+      "team": "BLG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Knight",
+      "year": 2026,
+      "team": "BLG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Viper",
+      "year": 2026,
+      "team": "BLG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "ON",
+      "year": 2026,
+      "team": "BLG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "TheShy",
+      "year": 2026,
+      "team": "IG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Wei",
+      "year": 2026,
+      "team": "IG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Rookie",
+      "year": 2026,
+      "team": "IG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "JiaQi",
+      "year": 2026,
+      "team": "IG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Meiko",
+      "year": 2026,
+      "team": "IG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "369",
+      "year": 2026,
+      "team": "TES",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Tian",
+      "year": 2026,
+      "team": "TES",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Creme",
+      "year": 2026,
+      "team": "TES",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "JackeyLove",
+      "year": 2026,
+      "team": "TES",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Zhuo",
+      "year": 2026,
+      "team": "TES",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Kiin",
+      "year": 2025,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Canyon",
+      "year": 2025,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Chovy",
+      "year": 2025,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Ruler",
+      "year": 2025,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Duro",
+      "year": 2025,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Zeus",
+      "year": 2025,
+      "team": "HLE",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Peanut",
+      "year": 2025,
+      "team": "HLE",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Zeka",
+      "year": 2025,
+      "team": "HLE",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Viper",
+      "year": 2025,
+      "team": "HLE",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Delight",
+      "year": 2025,
+      "team": "HLE",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Doran",
+      "year": 2025,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Oner",
+      "year": 2025,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Faker",
+      "year": 2025,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Gumayusi",
+      "year": 2025,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Keria",
+      "year": 2025,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Flandre",
+      "year": 2025,
+      "team": "AL",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Tarzan",
+      "year": 2025,
+      "team": "AL",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Shanks",
+      "year": 2025,
+      "team": "AL",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Hope",
+      "year": 2025,
+      "team": "AL",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Kael",
+      "year": 2025,
+      "team": "AL",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Bin",
+      "year": 2025,
+      "team": "BLG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Beichuan",
+      "year": 2025,
+      "team": "BLG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Knight",
+      "year": 2025,
+      "team": "BLG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Elk",
+      "year": 2025,
+      "team": "BLG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "ON",
+      "year": 2025,
+      "team": "BLG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Kiin",
+      "year": 2024,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Canyon",
+      "year": 2024,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Chovy",
+      "year": 2024,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Peyz",
+      "year": 2024,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Lehends",
+      "year": 2024,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Doran",
+      "year": 2024,
+      "team": "HLE",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Peanut",
+      "year": 2024,
+      "team": "HLE",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Zeka",
+      "year": 2024,
+      "team": "HLE",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Viper",
+      "year": 2024,
+      "team": "HLE",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Delight",
+      "year": 2024,
+      "team": "HLE",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Zeus",
+      "year": 2024,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Oner",
+      "year": 2024,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Faker",
+      "year": 2024,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Gumayusi",
+      "year": 2024,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Keria",
+      "year": 2024,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Bwipo",
+      "year": 2024,
+      "team": "FLY",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Inspired",
+      "year": 2024,
+      "team": "FLY",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Quad",
+      "year": 2024,
+      "team": "FLY",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Massu",
+      "year": 2024,
+      "team": "FLY",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Busio",
+      "year": 2024,
+      "team": "FLY",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "BrokenBlade",
+      "year": 2024,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Yike",
+      "year": 2024,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Caps",
+      "year": 2024,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Hans Sama",
+      "year": 2024,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Mikyx",
+      "year": 2024,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Bin",
+      "year": 2024,
+      "team": "BLG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Xun",
+      "year": 2024,
+      "team": "BLG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "knight",
+      "year": 2024,
+      "team": "BLG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Elk",
+      "year": 2024,
+      "team": "BLG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "ON",
+      "year": 2024,
+      "team": "BLG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Doran",
+      "year": 2023,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Peanut",
+      "year": 2023,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Chovy",
+      "year": 2023,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Peyz",
+      "year": 2023,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Delight",
+      "year": 2023,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Zeus",
+      "year": 2023,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Oner",
+      "year": 2023,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Faker",
+      "year": 2023,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Gumayusi",
+      "year": 2023,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Keria",
+      "year": 2023,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Tenacity",
+      "year": 2023,
+      "team": "100T",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Closer",
+      "year": 2023,
+      "team": "100T",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Quid",
+      "year": 2023,
+      "team": "100T",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Doublelift",
+      "year": 2023,
+      "team": "100T",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Busio",
+      "year": 2023,
+      "team": "100T",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Licorice",
+      "year": 2023,
+      "team": "GG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "River",
+      "year": 2023,
+      "team": "GG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Gori",
+      "year": 2023,
+      "team": "GG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Stixxay",
+      "year": 2023,
+      "team": "GG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Huhi",
+      "year": 2023,
+      "team": "GG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Dhokla",
+      "year": 2023,
+      "team": "NRG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Contractz",
+      "year": 2023,
+      "team": "NRG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Palafox",
+      "year": 2023,
+      "team": "NRG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "FBI",
+      "year": 2023,
+      "team": "NRG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "IgNar",
+      "year": 2023,
+      "team": "NRG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Bin",
+      "year": 2023,
+      "team": "BLG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Xun",
+      "year": 2023,
+      "team": "BLG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Yagao",
+      "year": 2023,
+      "team": "BLG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Elk",
+      "year": 2023,
+      "team": "BLG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "ON",
+      "year": 2023,
+      "team": "BLG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "369",
+      "year": 2023,
+      "team": "JDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Kanavi",
+      "year": 2023,
+      "team": "JDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "knight",
+      "year": 2023,
+      "team": "JDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Ruler",
+      "year": 2023,
+      "team": "JDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Missing",
+      "year": 2023,
+      "team": "JDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "TheShy",
+      "year": 2023,
+      "team": "WBG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Weiwei",
+      "year": 2023,
+      "team": "WBG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Xiaohu",
+      "year": 2023,
+      "team": "WBG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Light",
+      "year": 2023,
+      "team": "WBG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Crisp",
+      "year": 2023,
+      "team": "WBG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Robo",
+      "year": 2022,
+      "team": "LOUD",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Croc",
+      "year": 2022,
+      "team": "LOUD",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "tinowns",
+      "year": 2022,
+      "team": "LOUD",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Brance",
+      "year": 2022,
+      "team": "LOUD",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Ceos",
+      "year": 2022,
+      "team": "LOUD",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Nuguri",
+      "year": 2022,
+      "team": "DK",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Canyon",
+      "year": 2022,
+      "team": "DK",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "ShowMaker",
+      "year": 2022,
+      "team": "DK",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "deokdam",
+      "year": 2022,
+      "team": "DK",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Kellin",
+      "year": 2022,
+      "team": "DK",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Kingen",
+      "year": 2022,
+      "team": "DRX",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Pyosik",
+      "year": 2022,
+      "team": "DRX",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Zeka",
+      "year": 2022,
+      "team": "DRX",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Deft",
+      "year": 2022,
+      "team": "DRX",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "BeryL",
+      "year": 2022,
+      "team": "DRX",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Doran",
+      "year": 2022,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Peanut",
+      "year": 2022,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Chovy",
+      "year": 2022,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Ruler",
+      "year": 2022,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Lehends",
+      "year": 2022,
+      "team": "GEN",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Zeus",
+      "year": 2022,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Oner",
+      "year": 2022,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Faker",
+      "year": 2022,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Gumayusi",
+      "year": 2022,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Keria",
+      "year": 2022,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Fudge",
+      "year": 2022,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Blaber",
+      "year": 2022,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Jensen",
+      "year": 2022,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Berserker",
+      "year": 2022,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Zven",
+      "year": 2022,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Impact",
+      "year": 2022,
+      "team": "EG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Inspired",
+      "year": 2022,
+      "team": "EG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "jojopyun",
+      "year": 2022,
+      "team": "EG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Danny",
+      "year": 2022,
+      "team": "EG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Vulcan",
+      "year": 2022,
+      "team": "EG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Wunder",
+      "year": 2022,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Razork",
+      "year": 2022,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Humanoid",
+      "year": 2022,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Upset",
+      "year": 2022,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Hylissang",
+      "year": 2022,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "BrokenBlade",
+      "year": 2022,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Jankos",
+      "year": 2022,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Caps",
+      "year": 2022,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Flakked",
+      "year": 2022,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Targamas",
+      "year": 2022,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Armut",
+      "year": 2022,
+      "team": "MAD",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Elyoya",
+      "year": 2022,
+      "team": "MAD",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Nisqy",
+      "year": 2022,
+      "team": "MAD",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "UNFORGIVEN",
+      "year": 2022,
+      "team": "MAD",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Kaiser",
+      "year": 2022,
+      "team": "MAD",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Odoamne",
+      "year": 2022,
+      "team": "RGE",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Malrang",
+      "year": 2022,
+      "team": "RGE",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Larssen",
+      "year": 2022,
+      "team": "RGE",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Comp",
+      "year": 2022,
+      "team": "RGE",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Trymbi",
+      "year": 2022,
+      "team": "RGE",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Alphari",
+      "year": 2022,
+      "team": "VIT",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Selfmade",
+      "year": 2022,
+      "team": "VIT",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Perkz",
+      "year": 2022,
+      "team": "VIT",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Carzzy",
+      "year": 2022,
+      "team": "VIT",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Labrov",
+      "year": 2022,
+      "team": "VIT",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "369",
+      "year": 2022,
+      "team": "JDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Kanavi",
+      "year": 2022,
+      "team": "JDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Yagao",
+      "year": 2022,
+      "team": "JDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Hope",
+      "year": 2022,
+      "team": "JDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Missing",
+      "year": 2022,
+      "team": "JDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Bin",
+      "year": 2022,
+      "team": "RNG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Wei",
+      "year": 2022,
+      "team": "RNG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Xiaohu",
+      "year": 2022,
+      "team": "RNG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "GALA",
+      "year": 2022,
+      "team": "RNG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Ming",
+      "year": 2022,
+      "team": "RNG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Khan",
+      "year": 2021,
+      "team": "DK",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Canyon",
+      "year": 2021,
+      "team": "DK",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "ShowMaker",
+      "year": 2021,
+      "team": "DK",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Ghost",
+      "year": 2021,
+      "team": "DK",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "BeryL",
+      "year": 2021,
+      "team": "DK",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "BOSS",
+      "year": 2021,
+      "team": "UOL-SE",
+      "region": "LCL",
+      "alias": null
+    },
+    {
+      "name": "AHaHaCiK",
+      "year": 2021,
+      "team": "UOL-SE",
+      "region": "LCL",
+      "alias": null
+    },
+    {
+      "name": "Nomanz",
+      "year": 2021,
+      "team": "UOL-SE",
+      "region": "LCL",
+      "alias": null
+    },
+    {
+      "name": "Gadget",
+      "year": 2021,
+      "team": "UOL-SE",
+      "region": "LCL",
+      "alias": null
+    },
+    {
+      "name": "SaNTaS",
+      "year": 2021,
+      "team": "UOL-SE",
+      "region": "LCL",
+      "alias": null
+    },
+    {
+      "name": "Hanabi",
+      "year": 2021,
+      "team": "PSG",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "River",
+      "year": 2021,
+      "team": "PSG",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Maple",
+      "year": 2021,
+      "team": "PSG",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Unified",
+      "year": 2021,
+      "team": "PSG",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Kaiwing",
+      "year": 2021,
+      "team": "PSG",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Ssumday",
+      "year": 2021,
+      "team": "100T",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Closer",
+      "year": 2021,
+      "team": "100T",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Abbedagge",
+      "year": 2021,
+      "team": "100T",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "FBI",
+      "year": 2021,
+      "team": "100T",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Huhi",
+      "year": 2021,
+      "team": "100T",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Armut",
+      "year": 2021,
+      "team": "MAD",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Elyoya",
+      "year": 2021,
+      "team": "MAD",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Humanoid",
+      "year": 2021,
+      "team": "MAD",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Carzzy",
+      "year": 2021,
+      "team": "MAD",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Kaiser",
+      "year": 2021,
+      "team": "MAD",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Evi",
+      "year": 2021,
+      "team": "DFM",
+      "region": "LJL",
+      "alias": null
+    },
+    {
+      "name": "Steal",
+      "year": 2021,
+      "team": "DFM",
+      "region": "LJL",
+      "alias": null
+    },
+    {
+      "name": "Aria",
+      "year": 2021,
+      "team": "DFM",
+      "region": "LJL",
+      "alias": null
+    },
+    {
+      "name": "Yutapon",
+      "year": 2021,
+      "team": "DFM",
+      "region": "LJL",
+      "alias": null
+    },
+    {
+      "name": "Gaeng",
+      "year": 2021,
+      "team": "DFM",
+      "region": "LJL",
+      "alias": null
+    },
+    {
+      "name": "Flandre",
+      "year": 2021,
+      "team": "EDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Jiejie",
+      "year": 2021,
+      "team": "EDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Scout",
+      "year": 2021,
+      "team": "EDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Viper",
+      "year": 2021,
+      "team": "EDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Meiko",
+      "year": 2021,
+      "team": "EDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Xiaohu",
+      "year": 2021,
+      "team": "RNG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Wei",
+      "year": 2021,
+      "team": "RNG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Cryin",
+      "year": 2021,
+      "team": "RNG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "GALA",
+      "year": 2021,
+      "team": "RNG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Ming",
+      "year": 2021,
+      "team": "RNG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Nuguri",
+      "year": 2020,
+      "team": "DK",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Canyon",
+      "year": 2020,
+      "team": "DK",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "ShowMaker",
+      "year": 2020,
+      "team": "DK",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Ghost",
+      "year": 2020,
+      "team": "DK",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "BeryL",
+      "year": 2020,
+      "team": "DK",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Licorice",
+      "year": 2020,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Blaber",
+      "year": 2020,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Nisqy",
+      "year": 2020,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Zven",
+      "year": 2020,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Vulcan",
+      "year": 2020,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Solo",
+      "year": 2020,
+      "team": "FLY",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Santorin",
+      "year": 2020,
+      "team": "FLY",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "PowerOfEvil",
+      "year": 2020,
+      "team": "FLY",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "WildTurtle",
+      "year": 2020,
+      "team": "FLY",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "IgNar",
+      "year": 2020,
+      "team": "FLY",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "BrokenBlade",
+      "year": 2020,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Spica",
+      "year": 2020,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Bjergsen",
+      "year": 2020,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Doublelift",
+      "year": 2020,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Biofrost",
+      "year": 2020,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Wunder",
+      "year": 2020,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Jankos",
+      "year": 2020,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Caps",
+      "year": 2020,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Perkz",
+      "year": 2020,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Mikyx",
+      "year": 2020,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Finn",
+      "year": 2020,
+      "team": "RGE",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Inspired",
+      "year": 2020,
+      "team": "RGE",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Larssen",
+      "year": 2020,
+      "team": "RGE",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Hans Sama",
+      "year": 2020,
+      "team": "RGE",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Vander",
+      "year": 2020,
+      "team": "RGE",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Odoamne",
+      "year": 2020,
+      "team": "S04",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Gilius",
+      "year": 2020,
+      "team": "S04",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Abbedagge",
+      "year": 2020,
+      "team": "S04",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Neon",
+      "year": 2020,
+      "team": "S04",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Dreams",
+      "year": 2020,
+      "team": "S04",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Acce",
+      "year": 2020,
+      "team": "R7",
+      "region": "LLA",
+      "alias": null
+    },
+    {
+      "name": "Josedeodo",
+      "year": 2020,
+      "team": "R7",
+      "region": "LLA",
+      "alias": null
+    },
+    {
+      "name": "Mireu",
+      "year": 2020,
+      "team": "R7",
+      "region": "LLA",
+      "alias": null
+    },
+    {
+      "name": "WhiteLotus",
+      "year": 2020,
+      "team": "R7",
+      "region": "LLA",
+      "alias": null
+    },
+    {
+      "name": "Shadow",
+      "year": 2020,
+      "team": "R7",
+      "region": "LLA",
+      "alias": null
+    },
+    {
+      "name": "Zoom",
+      "year": 2020,
+      "team": "JDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Kanavi",
+      "year": 2020,
+      "team": "JDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Yagao",
+      "year": 2020,
+      "team": "JDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "LokeN",
+      "year": 2020,
+      "team": "JDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "LvMao",
+      "year": 2020,
+      "team": "JDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Bin",
+      "year": 2020,
+      "team": "SN",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "SofM",
+      "year": 2020,
+      "team": "SN",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Angel",
+      "year": 2020,
+      "team": "SN",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "huanfeng",
+      "year": 2020,
+      "team": "SN",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "SwordArT",
+      "year": 2020,
+      "team": "SN",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "369",
+      "year": 2020,
+      "team": "TES",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Karsa",
+      "year": 2020,
+      "team": "TES",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "knight",
+      "year": 2020,
+      "team": "TES",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "JackeyLove",
+      "year": 2020,
+      "team": "TES",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "yuyanjia",
+      "year": 2020,
+      "team": "TES",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Sword",
+      "year": 2019,
+      "team": "GRF",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Tarzan",
+      "year": 2019,
+      "team": "GRF",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Chovy",
+      "year": 2019,
+      "team": "GRF",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Viper",
+      "year": 2019,
+      "team": "GRF",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Lehends",
+      "year": 2019,
+      "team": "GRF",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Khan",
+      "year": 2019,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Clid",
+      "year": 2019,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Faker",
+      "year": 2019,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Teddy",
+      "year": 2019,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Effort",
+      "year": 2019,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Huni",
+      "year": 2019,
+      "team": "CG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Lira",
+      "year": 2019,
+      "team": "CG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Damonte",
+      "year": 2019,
+      "team": "CG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Cody Sun",
+      "year": 2019,
+      "team": "CG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Vulcan",
+      "year": 2019,
+      "team": "CG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Impact",
+      "year": 2019,
+      "team": "TL",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Xmithie",
+      "year": 2019,
+      "team": "TL",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Jensen",
+      "year": 2019,
+      "team": "TL",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Doublelift",
+      "year": 2019,
+      "team": "TL",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "CoreJJ",
+      "year": 2019,
+      "team": "TL",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Wunder",
+      "year": 2019,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Jankos",
+      "year": 2019,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Caps",
+      "year": 2019,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Perkz",
+      "year": 2019,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Mikyx",
+      "year": 2019,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Alphari",
+      "year": 2019,
+      "team": "OG",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Kold",
+      "year": 2019,
+      "team": "OG",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Nukeduck",
+      "year": 2019,
+      "team": "OG",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Patrik",
+      "year": 2019,
+      "team": "OG",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Mithy",
+      "year": 2019,
+      "team": "OG",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Werlyb",
+      "year": 2019,
+      "team": "SK",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Selfmade",
+      "year": 2019,
+      "team": "SK",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Pirean",
+      "year": 2019,
+      "team": "SK",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Crownshot",
+      "year": 2019,
+      "team": "SK",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Dreams",
+      "year": 2019,
+      "team": "SK",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Vizicsacsi",
+      "year": 2019,
+      "team": "SPY",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Xerxe",
+      "year": 2019,
+      "team": "SPY",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Humanoid",
+      "year": 2019,
+      "team": "SPY",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Kobbe",
+      "year": 2019,
+      "team": "SPY",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Norskeren",
+      "year": 2019,
+      "team": "SPY",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "GimGoon",
+      "year": 2019,
+      "team": "FPX",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Tian",
+      "year": 2019,
+      "team": "FPX",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Doinb",
+      "year": 2019,
+      "team": "FPX",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Lwx",
+      "year": 2019,
+      "team": "FPX",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Crisp",
+      "year": 2019,
+      "team": "FPX",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "TheShy",
+      "year": 2019,
+      "team": "IG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Ning",
+      "year": 2019,
+      "team": "IG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Rookie",
+      "year": 2019,
+      "team": "IG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "JackeyLove",
+      "year": 2019,
+      "team": "IG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Baolan",
+      "year": 2019,
+      "team": "IG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Smeb",
+      "year": 2018,
+      "team": "KT",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Score",
+      "year": 2018,
+      "team": "KT",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Ucal",
+      "year": 2018,
+      "team": "KT",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Deft",
+      "year": 2018,
+      "team": "KT",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Mata",
+      "year": 2018,
+      "team": "KT",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Khan",
+      "year": 2018,
+      "team": "KZ",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Peanut",
+      "year": 2018,
+      "team": "KZ",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Bdd",
+      "year": 2018,
+      "team": "KZ",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "PraY",
+      "year": 2018,
+      "team": "KZ",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "GorillA",
+      "year": 2018,
+      "team": "KZ",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Licorice",
+      "year": 2018,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Svenskeren",
+      "year": 2018,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Jensen",
+      "year": 2018,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Sneaky",
+      "year": 2018,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Zeyzal",
+      "year": 2018,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Huni",
+      "year": 2018,
+      "team": "FOX",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Dardoch",
+      "year": 2018,
+      "team": "FOX",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Fenix",
+      "year": 2018,
+      "team": "FOX",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Altec",
+      "year": 2018,
+      "team": "FOX",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Adrian",
+      "year": 2018,
+      "team": "FOX",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Ssumday",
+      "year": 2018,
+      "team": "OPT",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Akaadian",
+      "year": 2018,
+      "team": "OPT",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "PowerOfEvil",
+      "year": 2018,
+      "team": "OPT",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Arrow",
+      "year": 2018,
+      "team": "OPT",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Big",
+      "year": 2018,
+      "team": "OPT",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Impact",
+      "year": 2018,
+      "team": "TL",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Xmithie",
+      "year": 2018,
+      "team": "TL",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Pobelter",
+      "year": 2018,
+      "team": "TL",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Doublelift",
+      "year": 2018,
+      "team": "TL",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Olleh",
+      "year": 2018,
+      "team": "TL",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Bwipo",
+      "year": 2018,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Broxah",
+      "year": 2018,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Caps",
+      "year": 2018,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Rekkles",
+      "year": 2018,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Hylissang",
+      "year": 2018,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Wunder",
+      "year": 2018,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Jankos",
+      "year": 2018,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Perkz",
+      "year": 2018,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Hjarnan",
+      "year": 2018,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Wadid",
+      "year": 2018,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Cabochard",
+      "year": 2018,
+      "team": "VIT",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Kikis",
+      "year": 2018,
+      "team": "VIT",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Jiizuke",
+      "year": 2018,
+      "team": "VIT",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Attila",
+      "year": 2018,
+      "team": "VIT",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Jactroll",
+      "year": 2018,
+      "team": "VIT",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "TheShy",
+      "year": 2018,
+      "team": "IG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Ning",
+      "year": 2018,
+      "team": "IG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Rookie",
+      "year": 2018,
+      "team": "IG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "JackeyLove",
+      "year": 2018,
+      "team": "IG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Baolan",
+      "year": 2018,
+      "team": "IG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Letme",
+      "year": 2018,
+      "team": "RNG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Mlxg",
+      "year": 2018,
+      "team": "RNG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Xiaohu",
+      "year": 2018,
+      "team": "RNG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Uzi",
+      "year": 2018,
+      "team": "RNG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Ming",
+      "year": 2018,
+      "team": "RNG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Thaldrin",
+      "year": 2018,
+      "team": "FB",
+      "region": "TCL",
+      "alias": null
+    },
+    {
+      "name": "Bolulu",
+      "year": 2018,
+      "team": "FB",
+      "region": "TCL",
+      "alias": null
+    },
+    {
+      "name": "Frozen",
+      "year": 2018,
+      "team": "FB",
+      "region": "TCL",
+      "alias": null
+    },
+    {
+      "name": "Padden",
+      "year": 2018,
+      "team": "FB",
+      "region": "TCL",
+      "alias": null
+    },
+    {
+      "name": "Japone",
+      "year": 2018,
+      "team": "FB",
+      "region": "TCL",
+      "alias": null
+    },
+    {
+      "name": "fabFabulous",
+      "year": 2018,
+      "team": "SUP",
+      "region": "TCL",
+      "alias": null
+    },
+    {
+      "name": "Stomaged",
+      "year": 2018,
+      "team": "SUP",
+      "region": "TCL",
+      "alias": null
+    },
+    {
+      "name": "GBM",
+      "year": 2018,
+      "team": "SUP",
+      "region": "TCL",
+      "alias": null
+    },
+    {
+      "name": "Zeitnot",
+      "year": 2018,
+      "team": "SUP",
+      "region": "TCL",
+      "alias": null
+    },
+    {
+      "name": "SnowFlower",
+      "year": 2018,
+      "team": "SUP",
+      "region": "TCL",
+      "alias": null
+    },
+    {
+      "name": "Khan",
+      "year": 2017,
+      "team": "LZ",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Cuzz",
+      "year": 2017,
+      "team": "LZ",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Bdd",
+      "year": 2017,
+      "team": "LZ",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "PraY",
+      "year": 2017,
+      "team": "LZ",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "GorillA",
+      "year": 2017,
+      "team": "LZ",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "CuVee",
+      "year": 2017,
+      "team": "SSG",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Ambition",
+      "year": 2017,
+      "team": "SSG",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Crown",
+      "year": 2017,
+      "team": "SSG",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Ruler",
+      "year": 2017,
+      "team": "SSG",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "CoreJJ",
+      "year": 2017,
+      "team": "SSG",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Huni",
+      "year": 2017,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Peanut",
+      "year": 2017,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Faker",
+      "year": 2017,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Bang",
+      "year": 2017,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Wolf",
+      "year": 2017,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Balls",
+      "year": 2017,
+      "team": "FLY",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Moon",
+      "year": 2017,
+      "team": "FLY",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Hai",
+      "year": 2017,
+      "team": "FLY",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Altec",
+      "year": 2017,
+      "team": "FLY",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "LemonNation",
+      "year": 2017,
+      "team": "FLY",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Flame",
+      "year": 2017,
+      "team": "IMT",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Dardoch",
+      "year": 2017,
+      "team": "IMT",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Pobelter",
+      "year": 2017,
+      "team": "IMT",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Cody Sun",
+      "year": 2017,
+      "team": "IMT",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Olleh",
+      "year": 2017,
+      "team": "IMT",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "zig",
+      "year": 2017,
+      "team": "P1",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "MikeYeung",
+      "year": 2017,
+      "team": "P1",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Ryu",
+      "year": 2017,
+      "team": "P1",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Arrow",
+      "year": 2017,
+      "team": "P1",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Xpecial",
+      "year": 2017,
+      "team": "P1",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Hauntzer",
+      "year": 2017,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Svenskeren",
+      "year": 2017,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Bjergsen",
+      "year": 2017,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Doublelift",
+      "year": 2017,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Biofrost",
+      "year": 2017,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Expect",
+      "year": 2017,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Trick",
+      "year": 2017,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Perkz",
+      "year": 2017,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Zven",
+      "year": 2017,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Mithy",
+      "year": 2017,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Alphari",
+      "year": 2017,
+      "team": "MSF",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Maxlore",
+      "year": 2017,
+      "team": "MSF",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "PowerOfEvil",
+      "year": 2017,
+      "team": "MSF",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Hans Sama",
+      "year": 2017,
+      "team": "MSF",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "IgNar",
+      "year": 2017,
+      "team": "MSF",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Letme",
+      "year": 2017,
+      "team": "RNG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Mlxg",
+      "year": 2017,
+      "team": "RNG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Xiaohu",
+      "year": 2017,
+      "team": "RNG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Uzi",
+      "year": 2017,
+      "team": "RNG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Ming",
+      "year": 2017,
+      "team": "RNG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "957",
+      "year": 2017,
+      "team": "WE",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Condi",
+      "year": 2017,
+      "team": "WE",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "xiye",
+      "year": 2017,
+      "team": "WE",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Mystic",
+      "year": 2017,
+      "team": "WE",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Ben",
+      "year": 2017,
+      "team": "WE",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Archie",
+      "year": 2017,
+      "team": "GAM",
+      "region": "VCS",
+      "alias": null
+    },
+    {
+      "name": "Levi",
+      "year": 2017,
+      "team": "GAM",
+      "region": "VCS",
+      "alias": null
+    },
+    {
+      "name": "Optimus",
+      "year": 2017,
+      "team": "GAM",
+      "region": "VCS",
+      "alias": null
+    },
+    {
+      "name": "Slay",
+      "year": 2017,
+      "team": "GAM",
+      "region": "VCS",
+      "alias": null
+    },
+    {
+      "name": "Palette",
+      "year": 2017,
+      "team": "GAM",
+      "region": "VCS",
+      "alias": null
+    },
+    {
+      "name": "Yang",
+      "year": 2016,
+      "team": "INTZ",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Revolta",
+      "year": 2016,
+      "team": "INTZ",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Tockers",
+      "year": 2016,
+      "team": "INTZ",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "micaO",
+      "year": 2016,
+      "team": "INTZ",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Jockster",
+      "year": 2016,
+      "team": "INTZ",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Smeb",
+      "year": 2016,
+      "team": "ROX",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Peanut",
+      "year": 2016,
+      "team": "ROX",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Kuro",
+      "year": 2016,
+      "team": "ROX",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "PraY",
+      "year": 2016,
+      "team": "ROX",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "GorillA",
+      "year": 2016,
+      "team": "ROX",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "CuVee",
+      "year": 2016,
+      "team": "SSG",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Ambition",
+      "year": 2016,
+      "team": "SSG",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Crown",
+      "year": 2016,
+      "team": "SSG",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Ruler",
+      "year": 2016,
+      "team": "SSG",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "CoreJJ",
+      "year": 2016,
+      "team": "SSG",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Duke",
+      "year": 2016,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Bengi",
+      "year": 2016,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Faker",
+      "year": 2016,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Bang",
+      "year": 2016,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Wolf",
+      "year": 2016,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "MMD",
+      "year": 2016,
+      "team": "FW",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Karsa",
+      "year": 2016,
+      "team": "FW",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Maple",
+      "year": 2016,
+      "team": "FW",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "NL",
+      "year": 2016,
+      "team": "FW",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "SwordArT",
+      "year": 2016,
+      "team": "FW",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Darshan",
+      "year": 2016,
+      "team": "CLG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Xmithie",
+      "year": 2016,
+      "team": "CLG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Huhi",
+      "year": 2016,
+      "team": "CLG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Stixxay",
+      "year": 2016,
+      "team": "CLG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "aphromoo",
+      "year": 2016,
+      "team": "CLG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Huni",
+      "year": 2016,
+      "team": "IMT",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Reignover",
+      "year": 2016,
+      "team": "IMT",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Pobelter",
+      "year": 2016,
+      "team": "IMT",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "WildTurtle",
+      "year": 2016,
+      "team": "IMT",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Adrian",
+      "year": 2016,
+      "team": "IMT",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Impact",
+      "year": 2016,
+      "team": "NRG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Santorin",
+      "year": 2016,
+      "team": "NRG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "GBM",
+      "year": 2016,
+      "team": "NRG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Altec",
+      "year": 2016,
+      "team": "NRG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "KonKwon",
+      "year": 2016,
+      "team": "NRG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Hauntzer",
+      "year": 2016,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Svenskeren",
+      "year": 2016,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Bjergsen",
+      "year": 2016,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Doublelift",
+      "year": 2016,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Biofrost",
+      "year": 2016,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Kikis",
+      "year": 2016,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Trick",
+      "year": 2016,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Perkz",
+      "year": 2016,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Emperor",
+      "year": 2016,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Hybrid",
+      "year": 2016,
+      "team": "G2",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Odoamne",
+      "year": 2016,
+      "team": "H2K",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Jankos",
+      "year": 2016,
+      "team": "H2K",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Ryu",
+      "year": 2016,
+      "team": "H2K",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "FORG1VEN",
+      "year": 2016,
+      "team": "H2K",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Vander",
+      "year": 2016,
+      "team": "H2K",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Wunder",
+      "year": 2016,
+      "team": "SPY",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Trashy",
+      "year": 2016,
+      "team": "SPY",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Sencux",
+      "year": 2016,
+      "team": "SPY",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Kobbe",
+      "year": 2016,
+      "team": "SPY",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Mikyx",
+      "year": 2016,
+      "team": "SPY",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Vizicsacsi",
+      "year": 2016,
+      "team": "UOL",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Move",
+      "year": 2016,
+      "team": "UOL",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Exileh",
+      "year": 2016,
+      "team": "UOL",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Pilot",
+      "year": 2016,
+      "team": "UOL",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Hylissang",
+      "year": 2016,
+      "team": "UOL",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Mouse",
+      "year": 2016,
+      "team": "EDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Clearlove",
+      "year": 2016,
+      "team": "EDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Scout",
+      "year": 2016,
+      "team": "EDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Deft",
+      "year": 2016,
+      "team": "EDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Meiko",
+      "year": 2016,
+      "team": "EDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Mylon",
+      "year": 2015,
+      "team": "PNG",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "SirT",
+      "year": 2015,
+      "team": "PNG",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Kami",
+      "year": 2015,
+      "team": "PNG",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "brTT",
+      "year": 2015,
+      "team": "PNG",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Dioud",
+      "year": 2015,
+      "team": "PNG",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Smeb",
+      "year": 2015,
+      "team": "KOO",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Hojin",
+      "year": 2015,
+      "team": "KOO",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Kuro",
+      "year": 2015,
+      "team": "KOO",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "PraY",
+      "year": 2015,
+      "team": "KOO",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "GorillA",
+      "year": 2015,
+      "team": "KOO",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "MaRin",
+      "year": 2015,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Bengi",
+      "year": 2015,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Faker",
+      "year": 2015,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Bang",
+      "year": 2015,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Wolf",
+      "year": 2015,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Ziv",
+      "year": 2015,
+      "team": "AHQ",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Mountain",
+      "year": 2015,
+      "team": "AHQ",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Westdoor",
+      "year": 2015,
+      "team": "AHQ",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "AN",
+      "year": 2015,
+      "team": "AHQ",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Albis",
+      "year": 2015,
+      "team": "AHQ",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "ZionSpartan",
+      "year": 2015,
+      "team": "CLG",
+      "region": "LCS",
+      "alias": "Darshan"
+    },
+    {
+      "name": "Xmithie",
+      "year": 2015,
+      "team": "CLG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Pobelter",
+      "year": 2015,
+      "team": "CLG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Doublelift",
+      "year": 2015,
+      "team": "CLG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "aphromoo",
+      "year": 2015,
+      "team": "CLG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Hauntzer",
+      "year": 2015,
+      "team": "GV",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Move",
+      "year": 2015,
+      "team": "GV",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Keane",
+      "year": 2015,
+      "team": "GV",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Cop",
+      "year": 2015,
+      "team": "GV",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Bunny FuFuu",
+      "year": 2015,
+      "team": "GV",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Impact",
+      "year": 2015,
+      "team": "TIP",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Rush",
+      "year": 2015,
+      "team": "TIP",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "XiaoWeiXiao",
+      "year": 2015,
+      "team": "TIP",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Apollo",
+      "year": 2015,
+      "team": "TIP",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Adrian",
+      "year": 2015,
+      "team": "TIP",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Huni",
+      "year": 2015,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Reignover",
+      "year": 2015,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Febiven",
+      "year": 2015,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Rekkles",
+      "year": 2015,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "YellOwStaR",
+      "year": 2015,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "sOAZ",
+      "year": 2015,
+      "team": "OG",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Amazing",
+      "year": 2015,
+      "team": "OG",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "xPeke",
+      "year": 2015,
+      "team": "OG",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Niels",
+      "year": 2015,
+      "team": "OG",
+      "region": "LEC",
+      "alias": "Zven"
+    },
+    {
+      "name": "Mithy",
+      "year": 2015,
+      "team": "OG",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Vizicsacsi",
+      "year": 2015,
+      "team": "UOL",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Kikis",
+      "year": 2015,
+      "team": "UOL",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "PowerOfEvil",
+      "year": 2015,
+      "team": "UOL",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Vardags",
+      "year": 2015,
+      "team": "UOL",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Hylissang",
+      "year": 2015,
+      "team": "UOL",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Koro1",
+      "year": 2015,
+      "team": "EDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Clearlove",
+      "year": 2015,
+      "team": "EDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "PawN",
+      "year": 2015,
+      "team": "EDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Deft",
+      "year": 2015,
+      "team": "EDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Meiko",
+      "year": 2015,
+      "team": "EDG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Ssumday",
+      "year": 2014,
+      "team": "KT",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "KaKAO",
+      "year": 2014,
+      "team": "KT",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Rookie",
+      "year": 2014,
+      "team": "KT",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Arrow",
+      "year": 2014,
+      "team": "KT",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Hachani",
+      "year": 2014,
+      "team": "KT",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Acorn",
+      "year": 2014,
+      "team": "SSB",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Spirit",
+      "year": 2014,
+      "team": "SSB",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Dade",
+      "year": 2014,
+      "team": "SSB",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Deft",
+      "year": 2014,
+      "team": "SSB",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Heart",
+      "year": 2014,
+      "team": "SSB",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Looper",
+      "year": 2014,
+      "team": "SSW",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "DanDy",
+      "year": 2014,
+      "team": "SSW",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "PawN",
+      "year": 2014,
+      "team": "SSW",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "imp",
+      "year": 2014,
+      "team": "SSW",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Mata",
+      "year": 2014,
+      "team": "SSW",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Quas",
+      "year": 2014,
+      "team": "CRS",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "IWillDominate",
+      "year": 2014,
+      "team": "CRS",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Voyboy",
+      "year": 2014,
+      "team": "CRS",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Cop",
+      "year": 2014,
+      "team": "CRS",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Bunny FuFuu",
+      "year": 2014,
+      "team": "CRS",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Dyrus",
+      "year": 2014,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Amazing",
+      "year": 2014,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Bjergsen",
+      "year": 2014,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "WildTurtle",
+      "year": 2014,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Lustboy",
+      "year": 2014,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Wickd",
+      "year": 2014,
+      "team": "ALL",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Shook",
+      "year": 2014,
+      "team": "ALL",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Froggen",
+      "year": 2014,
+      "team": "ALL",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Tabzz",
+      "year": 2014,
+      "team": "ALL",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Nyph",
+      "year": 2014,
+      "team": "ALL",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "sOAZ",
+      "year": 2014,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Cyanide",
+      "year": 2014,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "xPeke",
+      "year": 2014,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Rekkles",
+      "year": 2014,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "YellOwStaR",
+      "year": 2014,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Xaxus",
+      "year": 2014,
+      "team": "ROC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Jankos",
+      "year": 2014,
+      "team": "ROC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Overpow",
+      "year": 2014,
+      "team": "ROC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Woolite",
+      "year": 2014,
+      "team": "ROC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Vander",
+      "year": 2014,
+      "team": "ROC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "fredy122",
+      "year": 2014,
+      "team": "SK",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Svenskeren",
+      "year": 2014,
+      "team": "SK",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Jesiz",
+      "year": 2014,
+      "team": "SK",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "CandyPanda",
+      "year": 2014,
+      "team": "SK",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "nRated",
+      "year": 2014,
+      "team": "SK",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Gogoing",
+      "year": 2014,
+      "team": "OMG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "LoveLing",
+      "year": 2014,
+      "team": "OMG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Cool",
+      "year": 2014,
+      "team": "OMG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "San",
+      "year": 2014,
+      "team": "OMG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Cloud",
+      "year": 2014,
+      "team": "OMG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Cola",
+      "year": 2014,
+      "team": "RYL",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "InSec",
+      "year": 2014,
+      "team": "RYL",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "corn",
+      "year": 2014,
+      "team": "RYL",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Uzi",
+      "year": 2014,
+      "team": "RYL",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Zero",
+      "year": 2014,
+      "team": "RYL",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Impact",
+      "year": 2013,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Bengi",
+      "year": 2013,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Faker",
+      "year": 2013,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Piglet",
+      "year": 2013,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "PoohManDu",
+      "year": 2013,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Balls",
+      "year": 2013,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Meteos",
+      "year": 2013,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Hai",
+      "year": 2013,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Sneaky",
+      "year": 2013,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "LemonNation",
+      "year": 2013,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Cruzer",
+      "year": 2013,
+      "team": "DIG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Crumbz",
+      "year": 2013,
+      "team": "DIG",
+      "region": "LCS",
+      "alias": "Crumbzz"
+    },
+    {
+      "name": "Scarra",
+      "year": 2013,
+      "team": "DIG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Imaqtpie",
+      "year": 2013,
+      "team": "DIG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "KiWiKiD",
+      "year": 2013,
+      "team": "DIG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "sOAZ",
+      "year": 2013,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Cyanide",
+      "year": 2013,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "xPeke",
+      "year": 2013,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "puszu",
+      "year": 2013,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "YellOwStaR",
+      "year": 2013,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Darien",
+      "year": 2013,
+      "team": "GMB",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Diamondprox",
+      "year": 2013,
+      "team": "GMB",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Alex Ich",
+      "year": 2013,
+      "team": "GMB",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Genja",
+      "year": 2013,
+      "team": "GMB",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Edward",
+      "year": 2013,
+      "team": "GMB",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Godlike",
+      "year": 2013,
+      "team": "RYL",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Lucky",
+      "year": 2013,
+      "team": "RYL",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Wh1t3zZ",
+      "year": 2013,
+      "team": "RYL",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Uzi",
+      "year": 2013,
+      "team": "RYL",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Tabe",
+      "year": 2013,
+      "team": "RYL",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Stanley",
+      "year": 2012,
+      "team": "TPA",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Lilballz",
+      "year": 2012,
+      "team": "TPA",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Toyz",
+      "year": 2012,
+      "team": "TPA",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "bebe",
+      "year": 2012,
+      "team": "TPA",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "MiSTakE",
+      "year": 2012,
+      "team": "TPA",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Darien",
+      "year": 2012,
+      "team": "M5",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Diamondprox",
+      "year": 2012,
+      "team": "M5",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Alex Ich",
+      "year": 2012,
+      "team": "M5",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Genja",
+      "year": 2012,
+      "team": "M5",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "GoSu Pepper",
+      "year": 2012,
+      "team": "M5",
+      "region": "LEC",
+      "alias": "Edward"
+    },
+    {
+      "name": "CaoMei",
+      "year": 2012,
+      "team": "WE",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Clearlove",
+      "year": 2012,
+      "team": "WE",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Misaya",
+      "year": 2012,
+      "team": "WE",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "WeiXiao",
+      "year": 2012,
+      "team": "WE",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Fzzf",
+      "year": 2012,
+      "team": "WE",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "TheRainMan",
+      "year": 2011,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "TheOddOne",
+      "year": 2011,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Reginald",
+      "year": 2011,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Chaox",
+      "year": 2011,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Xpecial",
+      "year": 2011,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "xPeke",
+      "year": 2011,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "CyanideFI",
+      "year": 2011,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": "Cyanide"
+    },
+    {
+      "name": "Shushei",
+      "year": 2011,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "LaMiaFinlandese",
+      "year": 2011,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Mellisan",
+      "year": 2011,
+      "team": "FNC",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "sOAZ",
+      "year": 2011,
+      "team": "AAA",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Linak",
+      "year": 2011,
+      "team": "AAA",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "MoMa",
+      "year": 2011,
+      "team": "AAA",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "YellOwStaR",
+      "year": 2011,
+      "team": "AAA",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "kujaa",
+      "year": 2011,
+      "team": "AAA",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "HotshotGG",
+      "year": 2011,
+      "team": "CLG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Saintvicious",
+      "year": 2011,
+      "team": "CLG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "bigfatlp",
+      "year": 2011,
+      "team": "CLG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Chauster",
+      "year": 2011,
+      "team": "CLG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Elementz",
+      "year": 2011,
+      "team": "CLG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Dyrus",
+      "year": 2011,
+      "team": "EPIK",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Dan Dinh",
+      "year": 2011,
+      "team": "EPIK",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Salce",
+      "year": 2011,
+      "team": "EPIK",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Westrice",
+      "year": 2011,
+      "team": "EPIK",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Doublelift",
+      "year": 2011,
+      "team": "EPIK",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Shy",
+      "year": 2012,
+      "team": "AZF",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "CloudTemplar",
+      "year": 2012,
+      "team": "AZF",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "RapidStar",
+      "year": 2012,
+      "team": "AZF",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Woong",
+      "year": 2012,
+      "team": "AZF",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "MadLife",
+      "year": 2012,
+      "team": "AZF",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Reapered",
+      "year": 2012,
+      "team": "AZB",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Helios",
+      "year": 2012,
+      "team": "AZB",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Ambition",
+      "year": 2012,
+      "team": "AZB",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "CptJack",
+      "year": 2012,
+      "team": "AZB",
+      "region": "LCK",
+      "alias": "Cpt Jack"
+    },
+    {
+      "name": "Lustboy",
+      "year": 2012,
+      "team": "AZB",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "MakNooN",
+      "year": 2012,
+      "team": "NJS",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Watch",
+      "year": 2012,
+      "team": "NJS",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Ssong",
+      "year": 2012,
+      "team": "NJS",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "PraY",
+      "year": 2012,
+      "team": "NJS",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Cain",
+      "year": 2012,
+      "team": "NJS",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Wickd",
+      "year": 2012,
+      "team": "CLGEU",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Snoopeh",
+      "year": 2012,
+      "team": "CLGEU",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Froggen",
+      "year": 2012,
+      "team": "CLGEU",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "yellowpete",
+      "year": 2012,
+      "team": "CLGEU",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "Krepo",
+      "year": 2012,
+      "team": "CLGEU",
+      "region": "LEC",
+      "alias": null
+    },
+    {
+      "name": "PDD",
+      "year": 2012,
+      "team": "IG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "illuSioN",
+      "year": 2012,
+      "team": "IG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Zz1tai",
+      "year": 2012,
+      "team": "IG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Kid",
+      "year": 2012,
+      "team": "IG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "XiaoXiao",
+      "year": 2012,
+      "team": "IG",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Voyboy",
+      "year": 2012,
+      "team": "CLG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "HotshotGG",
+      "year": 2012,
+      "team": "CLG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "bigfatlp",
+      "year": 2012,
+      "team": "CLG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Doublelift",
+      "year": 2012,
+      "team": "CLG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Chauster",
+      "year": 2012,
+      "team": "CLG",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Dyrus",
+      "year": 2012,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "TheOddOne",
+      "year": 2012,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Reginald",
+      "year": 2012,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Chaox",
+      "year": 2012,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Xpecial",
+      "year": 2012,
+      "team": "TSM",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "QTV",
+      "year": 2012,
+      "team": "SAJ",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Violet",
+      "year": 2012,
+      "team": "SAJ",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "NIXWATER",
+      "year": 2012,
+      "team": "SAJ",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Archie",
+      "year": 2012,
+      "team": "SAJ",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Junie",
+      "year": 2012,
+      "team": "SAJ",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Flame",
+      "year": 2013,
+      "team": "CJB",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Helios",
+      "year": 2013,
+      "team": "CJB",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Ambition",
+      "year": 2013,
+      "team": "CJB",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "CptJack",
+      "year": 2013,
+      "team": "CJB",
+      "region": "LCK",
+      "alias": "Cpt Jack"
+    },
+    {
+      "name": "Lustboy",
+      "year": 2013,
+      "team": "CJB",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Shy",
+      "year": 2013,
+      "team": "CJF",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "CloudTemplar",
+      "year": 2013,
+      "team": "CJF",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "RapidStar",
+      "year": 2013,
+      "team": "CJF",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Space",
+      "year": 2013,
+      "team": "CJF",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "MadLife",
+      "year": 2013,
+      "team": "CJF",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "InSec",
+      "year": 2013,
+      "team": "KTB",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "KaKAO",
+      "year": 2013,
+      "team": "KTB",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Ryu",
+      "year": 2013,
+      "team": "KTB",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Score",
+      "year": 2013,
+      "team": "KTB",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Mafa",
+      "year": 2013,
+      "team": "KTB",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Expession",
+      "year": 2013,
+      "team": "NBS",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Watch",
+      "year": 2013,
+      "team": "NBS",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Nagne",
+      "year": 2013,
+      "team": "NBS",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "PraY",
+      "year": 2013,
+      "team": "NBS",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Cain",
+      "year": 2013,
+      "team": "NBS",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Looper",
+      "year": 2013,
+      "team": "SSO",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "DanDy",
+      "year": 2013,
+      "team": "SSO",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Dade",
+      "year": 2013,
+      "team": "SSO",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "imp",
+      "year": 2013,
+      "team": "SSO",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Mata",
+      "year": 2013,
+      "team": "SSO",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Save",
+      "year": 2014,
+      "team": "NWS",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Watch",
+      "year": 2014,
+      "team": "NWS",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Ggoong",
+      "year": 2014,
+      "team": "NWS",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Zefa",
+      "year": 2014,
+      "team": "NWS",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "GorillA",
+      "year": 2014,
+      "team": "NWS",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Balls",
+      "year": 2014,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Meteos",
+      "year": 2014,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Hai",
+      "year": 2014,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Sneaky",
+      "year": 2014,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "LemonNation",
+      "year": 2014,
+      "team": "C9",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "ackerman",
+      "year": 2014,
+      "team": "LMQ",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "NoName",
+      "year": 2014,
+      "team": "LMQ",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "XiaoWeiXiao",
+      "year": 2014,
+      "team": "LMQ",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Vasilii",
+      "year": 2014,
+      "team": "LMQ",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Mor",
+      "year": 2014,
+      "team": "LMQ",
+      "region": "LCS",
+      "alias": null
+    },
+    {
+      "name": "Achie",
+      "year": 2014,
+      "team": "TPA",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Winds",
+      "year": 2014,
+      "team": "TPA",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Morning",
+      "year": 2014,
+      "team": "TPA",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "bebe",
+      "year": 2014,
+      "team": "TPA",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Jay",
+      "year": 2014,
+      "team": "TPA",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Prydz",
+      "year": 2014,
+      "team": "AHQ",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "NAZ",
+      "year": 2014,
+      "team": "AHQ",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Westdoor",
+      "year": 2014,
+      "team": "AHQ",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "GarnetDevil",
+      "year": 2014,
+      "team": "AHQ",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "GreenTea",
+      "year": 2014,
+      "team": "AHQ",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "LEP",
+      "year": 2014,
+      "team": "KBM",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Danagorn",
+      "year": 2014,
+      "team": "KBM",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "TinOwns",
+      "year": 2014,
+      "team": "KBM",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Minerva",
+      "year": 2014,
+      "team": "KBM",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "dans",
+      "year": 2014,
+      "team": "KBM",
+      "region": "CBLOL",
+      "alias": null
+    },
+    {
+      "name": "Ssumday",
+      "year": 2015,
+      "team": "KT",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Score",
+      "year": 2015,
+      "team": "KT",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Nagne",
+      "year": 2015,
+      "team": "KT",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Arrow",
+      "year": 2015,
+      "team": "KT",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Piccaboo",
+      "year": 2015,
+      "team": "KT",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Steak",
+      "year": 2015,
+      "team": "FW",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Karsa",
+      "year": 2015,
+      "team": "FW",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Maple",
+      "year": 2015,
+      "team": "FW",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "NL",
+      "year": 2015,
+      "team": "FW",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "SwordArt",
+      "year": 2015,
+      "team": "FW",
+      "region": "LCP",
+      "alias": null
+    },
+    {
+      "name": "Acorn",
+      "year": 2015,
+      "team": "LGD",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "TBQ",
+      "year": 2015,
+      "team": "LGD",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "GodV",
+      "year": 2015,
+      "team": "LGD",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "imp",
+      "year": 2015,
+      "team": "LGD",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Pyl",
+      "year": 2015,
+      "team": "LGD",
+      "region": "LPL",
+      "alias": null
+    },
+    {
+      "name": "Blank",
+      "year": 2016,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Blank",
+      "year": 2017,
+      "team": "T1",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Cuzz",
+      "year": 2018,
+      "team": "KZ",
+      "region": "LCK",
+      "alias": null
+    },
+    {
+      "name": "Gilius",
+      "year": 2018,
+      "team": "VIT",
+      "region": "LEC",
+      "alias": null
+    }
+  ],
+  "coachCards": [
+    {
+      "name": "kkOma",
+      "kind": "coach",
+      "year": 2015,
+      "team": "SKT"
+    },
+    {
+      "name": "Homme",
+      "kind": "coach",
+      "year": 2023,
+      "team": "JDG"
+    },
+    {
+      "name": "kkOma",
+      "kind": "coach",
+      "year": 2024,
+      "team": "T1"
+    },
+    {
+      "name": "Edgar",
+      "kind": "coach",
+      "year": 2017,
+      "team": "SSG"
+    },
+    {
+      "name": "Daeny",
+      "kind": "coach",
+      "year": 2020,
+      "team": "DWG"
+    },
+    {
+      "name": "Zefa",
+      "kind": "coach",
+      "year": 2020,
+      "team": "DWG"
+    },
+    {
+      "name": "Kim",
+      "kind": "coach",
+      "year": 2018,
+      "team": "IG"
+    },
+    {
+      "name": "Maokai",
+      "kind": "coach",
+      "year": 2021,
+      "team": "EDG"
+    },
+    {
+      "name": "Ssong",
+      "kind": "coach",
+      "year": 2022,
+      "team": "DRX"
+    },
+    {
+      "name": "Homme",
+      "kind": "coach",
+      "year": 2014,
+      "team": "SSW"
+    },
+    {
+      "name": "Tom",
+      "kind": "coach",
+      "year": 2023,
+      "team": "T1"
+    },
+    {
+      "name": "GrabbZ",
+      "kind": "coach",
+      "year": 2019,
+      "team": "G2"
+    },
+    {
+      "name": "WarHorse",
+      "kind": "coach",
+      "year": 2019,
+      "team": "FPX"
+    },
+    {
+      "name": "kkOma",
+      "kind": "coach",
+      "year": 2021,
+      "team": "DK"
+    },
+    {
+      "name": "Tom",
+      "kind": "coach",
+      "year": 2024,
+      "team": "T1"
+    },
+    {
+      "name": "KenZhu",
+      "kind": "coach",
+      "year": 2021,
+      "team": "EDG"
+    },
+    {
+      "name": "Chashao",
+      "kind": "coach",
+      "year": 2020,
+      "team": "SN"
+    },
+    {
+      "name": "Mafa",
+      "kind": "coach",
+      "year": 2018,
+      "team": "IG"
+    },
+    {
+      "name": "Mowgli",
+      "kind": "coach",
+      "year": 2022,
+      "team": "DRX"
+    },
+    {
+      "name": "RapidStar",
+      "kind": "coach",
+      "year": 2017,
+      "team": "SKT"
+    },
+    {
+      "name": "NoFe",
+      "kind": "coach",
+      "year": 2015,
+      "team": "KOO"
+    },
+    {
+      "name": "Duffman",
+      "kind": "coach",
+      "year": 2019,
+      "team": "G2"
+    },
+    {
+      "name": "Ssong",
+      "kind": "coach",
+      "year": 2015,
+      "team": "KOO"
+    },
+    {
+      "name": "PoohManDu",
+      "kind": "coach",
+      "year": 2021,
+      "team": "DK"
+    },
+    {
+      "name": "Roach",
+      "kind": "coach",
+      "year": 2024,
+      "team": "T1"
+    },
+    {
+      "name": "CorGi",
+      "kind": "coach",
+      "year": 2021,
+      "team": "EDG"
+    },
+    {
+      "name": "Mallino",
+      "kind": "creator",
+      "year": 2026,
+      "team": "RTG"
+    },
+    {
+      "name": "CloudTemplar",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "LS",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "강퀴",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "빛돌",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "포니",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "GorillA",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "Helios",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "Huni",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "CptJack",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "Ambition",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "Wolf",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "MadLife",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "Dopa",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "김민교",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "이상호",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "저라뎃",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "괴물쥐",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "파카",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "Helper",
+      "kind": "coach",
+      "year": 2020,
+      "team": "SN"
+    },
+    {
+      "name": "Despa1r",
+      "kind": "coach",
+      "year": 2019,
+      "team": "FPX"
+    },
+    {
+      "name": "Shine",
+      "kind": "coach",
+      "year": 2022,
+      "team": "DRX"
+    },
+    {
+      "name": "Fury",
+      "kind": "coach",
+      "year": 2020,
+      "team": "SN"
+    },
+    {
+      "name": "Dian",
+      "kind": "coach",
+      "year": 2020,
+      "team": "SN"
+    },
+    {
+      "name": "Vanguard",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Meridian",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Zenith",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Cipher",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Rook",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Aster",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Lumen",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Vesper",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Atlas",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Cinder",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Rune",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Nox",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Score",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Tabe",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Bengi",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Reapered",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Dylan Falco",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Mata",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Cain",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Hirai",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "DanDy",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "YoungBuck",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "cvMax",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Ryu",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Heart",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Acorn",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "OnAir",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "cCarter",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Easyhoon",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Museong",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Minit",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Reignover",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Mithy",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "YamatoCannon",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Peter Dun",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Mac",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Moment",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Sky",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Sonstar",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Zaboutine",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Locodoco",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Kkramer",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Khan",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Flame",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "CuVee",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "Shy",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "GBM",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "Bang",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "PraY",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "InSec",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "랄로",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "피닉스박",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "과로사",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "한동숙",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "감스트",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "서새봄",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "전용준",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "성승헌",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "우왁굳",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "침착맨",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "풍월량",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "녹두로",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "김도",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "소니쇼",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "소풍왔니",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "강지",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "진영준",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "Caedrel",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "IWDominate",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "Kobe",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "Jatt",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "Deficio",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "CaptainFlowers",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "롤박사 해도리",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "프로관전러 P.S.",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "Dobby 도비",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "땅우양",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "롤교매누이",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "롤읽남",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "검을뽑아라",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "롤모델",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "롤 사관학교",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "롤한입",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "롤데리아",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "아이리 칸나",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "아야츠노 유니",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "사키하네 후야",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "시라유키 히나",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "네네코 마시로",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "아카네 리제",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "아라하시 타비",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "텐코 시부키",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "아오쿠모 린",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "하나코 나나",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "유즈하 리코",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "시즈키 토아",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "코가네 랑",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "하나요 히요리",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "토키노 메리",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "허니츄러스",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "담유이",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "디디디용",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "오화요",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "아야",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "망내",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "아리사",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "카린",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "에리스",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "엘리",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "아이네",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "징버거",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "릴파",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "주르르",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "고세구",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "비챤",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "호날두",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "텔론",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "악어",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "따효니",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "얍얍",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "룩삼",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "철면수심",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "김진우",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "김성회",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "타요",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "킴성태",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "남봉",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "탬탬버린",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "꽃핀",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "마왕루야",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "코렛트",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "김뿡",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "릴카",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "연두부",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "다주",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "쫀득",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "홍방장",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "메시",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    }
+  ]
+}
