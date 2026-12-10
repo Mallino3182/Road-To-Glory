@@ -1,0 +1,6016 @@
+{
+  "groups": 997,
+  "imported": 993,
+  "unavailable": 4,
+  "localTotal": 1107,
+  "newBytes": 10625114,
+  "notes": "Public reference copies; reuse rights not assumed; blocked sources skipped. Source and rights status preserved.",
+  "results": [
+    {
+      "role": "coach",
+      "name": "Ambition",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "CloudTemplar",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "CptJack",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "Daeny",
+      "year": 2023,
+      "status": "unavailable",
+      "errors": [
+        {
+          "url": "https://cdn.oneesports.vn/cdn-data/sites/4/2023/11/LMHT-CKTG-2023-WBG-Daeny-2-1.jpg",
+          "reason": "redirect outside source hosts"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Edgar",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "GorillA",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "Helios",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "Homme",
+      "year": 2020,
+      "status": "unavailable",
+      "errors": [
+        {
+          "url": "https://moegirl.uk/images/thumb/4/4e/JDG_Homme_2020_WC.webp/800px-JDG_Homme_2020_WC.webp.png",
+          "reason": "403 Client Error: Forbidden for url: https://moegirl.uk/images/thumb/4/4e/JDG_Homme_2020_WC.webp/800px-JDG_Homme_2020_WC.webp.png"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Huni",
+      "year": null,
+      "status": "unavailable",
+      "errors": [
+        {
+          "url": "https://news.nateimg.co.kr/orgImg/dg/2023/10/21/2023102111184703464b91e133c1f61742314.jpg",
+          "reason": "redirect outside source hosts"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Kim",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "MadLife",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "Ssong",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "Tom",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "Tom",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "Wolf",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "Zefa",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "Zefa",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "강지",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "고세구",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "네네코 마시로",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "릴파",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "비챤",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "사키하네 후야",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "시라유키 히나",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "시즈키 토아",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "아라하시 타비",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "아리사",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "아야츠노 유니",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "아오쿠모 린",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "아이네",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "아카네 리제",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "에리스",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "엘리",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "유즈하 리코",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "주르르",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "징버거",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "카린",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "코가네 랑",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "텐코 시부키",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "coach",
+      "name": "하나코 나나",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "369",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "369",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "369",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "369",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "369",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "369",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "957",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Abbedagge",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Abbedagge",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Achie",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Acorn",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Acorn",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "AHaHaCiK",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Albis",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Albis",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Albis",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Albis",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Alex Ich",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Alphari",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Alphari",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Alvaro",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Alvaro",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Amazing",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Amazing",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ambition",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ambition",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ambition",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "AN",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "AN",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "AN",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Angel",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Angel",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "aphromoo",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "aphromoo",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "aphromoo",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Archie",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Archie",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Aria",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Armut",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Arrow",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Attila",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ayu",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Balls",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Balls",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Balls",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bang",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bang",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bang",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Baolan",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Baolan",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bdd",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bdd",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bdd",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bdd",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "bebe",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Beichuan",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ben",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bengi",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bengi",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Berserker",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Berserker",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Berserker",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "BeryL",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "BeryL",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "BeryL",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "BeryL",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bie",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bie",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "bigfatlp",
+      "year": 2012,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bin",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bin",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bin",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bin",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bin",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Biofrost",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Biofrost",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Biofrost",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bjergsen",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bjergsen",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bjergsen",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bjergsen",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bjergsen",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Blaber",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Blaber",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Blaber",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Blaber",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Blaber",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Blaber",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Blank",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Blank",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "BOSS",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Breathe",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Breathe",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Breathe",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "BrokenBlade",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "BrokenBlade",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "BrokenBlade",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "BrokenBlade",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "BrokenBlade",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "BrokenBlade",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Broxah",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Broxah",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Broxah",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "brTT",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Busio",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Busio",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bwipo",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bwipo",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bwipo",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bwipo",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bwipo",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Bwipo",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Cabochard",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Cain",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "CandyPanda",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Canna",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Canna",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Canyon",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Canyon",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Canyon",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Canyon",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Canyon",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Canyon",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Canyon",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "CaoMei",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Caps",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Caps",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Caps",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Caps",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Caps",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Caps",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Caps",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Caps",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Caps",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Career",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Carzzy",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Carzzy",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Chaox",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Chauster",
+      "year": 2012,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Chika",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Chovy",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Chovy",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Chovy",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Chovy",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Chovy",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Chovy",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Clearlove",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Clearlove",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Clearlove",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Clearlove",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Clid",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Clid",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Clid",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Closer",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Closer",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "CloudTemplar",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "CloudTemplar",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Cody Sun",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Cody Sun",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Cola",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Comp",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Condi",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Contractz",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Contractz",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Contractz",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Cool",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Cool",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "CoreJJ",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "CoreJJ",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "CoreJJ",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "CoreJJ",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "CoreJJ",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "CoreJJ",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "CoreJJ",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "CoreJJ",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "CoreJJ",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "corn",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Creme",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Creme",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Creme",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Crisp",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Crisp",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Crisp",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Crisp",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Crisp",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Crown",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Crown",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Crown",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Cryin",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Curse",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "CuVee",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "CuVee",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "CuVee",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Cuzz",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Cuzz",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Cuzz",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Cuzz",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Cyanide",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Cyanide",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "CyanideFI",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "CyanideFI",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Dade",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Dade",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Damonte",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Danagorn",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "DanDy",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "DanDy",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "dans",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Darien",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Darshan",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Darshan",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Deft",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Deft",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Deft",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Deft",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Deft",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Delight",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Delight",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Delight",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Delight",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "deokdam",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "deokdam",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "deokdam",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Dhokla",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Dhokla",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Dhokla",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Diamondprox",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Dioud",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Dire",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Dire",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Doggo",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Doggo",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Doinb",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Doinb",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Doran",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Doran",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Doran",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Doran",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Doran",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Doublelift",
+      "year": 2012,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Doublelift",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Doublelift",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Doublelift",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Doublelift",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Doublelift",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Doublelift",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Duduhh",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Duke",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Duke",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Duro",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Duro",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Dyrus",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Dyrus",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Dyrus",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Eddie",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Eddie",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Effort",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Elk",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Elk",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Elk",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Elk",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Elyoya",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Elyoya",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Elyoya",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Elyoya",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Evi",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Expect",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Expect",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Expession",
+      "year": 2012,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Expession",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "fabFabulous",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Faker",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Faker",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Faker",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Faker",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Faker",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Faker",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Faker",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Faker",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "FBI",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "FBI",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "FBI",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Febiven",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Feisty",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Finn",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Flakked",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Flame",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Flame",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Flandre",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Flandre",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Flandre",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Flandre",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "FORG1VEN",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "fredy122",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Froggen",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Frozen",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Fudge",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Fudge",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Fudge",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Fudge",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Fzzf",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Gadget",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Gaeng",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "GALA",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "GALA",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "GALA",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "GALA",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "GarnetDevil",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "GarnetDevil",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Genja",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ggoong",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ghost",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ghost",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ghost",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Gilius",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "GimGoon",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Godlike",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Godlike",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "GodV",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Gogoing",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Gogoing",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "GorillA",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "GorillA",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "GorillA",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "GorillA",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "GreenTea",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "GreenTea",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Guigo",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Gumayusi",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Gumayusi",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Gumayusi",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Gury",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hai",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hai",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hai",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hanabi",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hanabi",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hanabi",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hans Sama",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hans Sama",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hans Sama",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hans Sama",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hans Sama",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hans Sama",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hans Sama",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Harky",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hauntzer",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hauntzer",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Heart",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Helios",
+      "year": 2012,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hizto",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hizto",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hjarnan",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hjarnan",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hojin",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hope",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hope",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hope",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "HotshotGG",
+      "year": 2012,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "huanfeng",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Huhi",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Huhi",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Huhi",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Huhi",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Humanoid",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Humanoid",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Humanoid",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Humanoid",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Huni",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Huni",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Huni",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hylissang",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hylissang",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hylissang",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hylissang",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hylissang",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Hylissang",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "IgNar",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "IgNar",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "IgNar",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "imp",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "imp",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "imp",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Impact",
+      "year": 2012,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Impact",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Impact",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Impact",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Impact",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Impact",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Impact",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Impact",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Impact",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Impact",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "InSec",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Inspired",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Inspired",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Inspired",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Inspired",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Inspired",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Inspired",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Isles",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "JackeyLove",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "JackeyLove",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "JackeyLove",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "JackeyLove",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "JackeyLove",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "JackeyLove",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "JackeyLove",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Jactroll",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Jankos",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Jankos",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Jankos",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Jankos",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Jankos",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Japone",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Jay",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Jensen",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Jensen",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Jensen",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Jensen",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Jensen",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Jensen",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Jesiz",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Jesiz",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "JiaQi",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Jiejie",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Jiejie",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Jiizuke",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Jockster",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Jojopyun",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Jojopyun",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Josedeodo",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kael",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kael",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kaiser",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kaiwing",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kaiwing",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kaiwing",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "KaKAO",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kami",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kanavi",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kanavi",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kanavi",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kanavi",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kanavi",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Karsa",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Karsa",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Karsa",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Karsa",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Karsa",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Karsa",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kellin",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kellin",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kellin",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Keria",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Keria",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Keria",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Keria",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Keria",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Khan",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Khan",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Khan",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kid",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kiin",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kiin",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kiin",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kiin",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kikis",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kingen",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kingen",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kingen",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kino",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "knight",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "knight",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Knight",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Knight",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Knight",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Knight",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kobbe",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kobbe",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kold",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Koro1",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Koro1",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Koro1",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kratos",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kuro",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kuro",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Kuro",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Labrov",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Labrov",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Labrov",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Larssen",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Larssen",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Larssen",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Lehends",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Lehends",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Lehends",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Lehends",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Lehends",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "LemonNation",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "LemonNation",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "LemonNation",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "LEP",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Letme",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Letme",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Levi",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Levi",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Levi",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Licorice",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Licorice",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Light",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Light",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Light",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Lira",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "LokeN",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Looper",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Looper",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Looper",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "LoveLing",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "LoveLing",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Lucid",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Lucid",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Lucky",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Lustboy",
+      "year": 2012,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Lustboy",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Lustboy",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "LvMao",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Lwx",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Lwx",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "MadLife",
+      "year": 2012,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mafa",
+      "year": 2012,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "MakNooN",
+      "year": 2012,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Malrang",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Maple",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Maple",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Maple",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Maple",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Maple",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Maple",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "MaRin",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Massu",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Massu",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Massu",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mata",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mata",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mata",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mata",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mata",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Maxlore",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Meiko",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Meiko",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Meiko",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Meiko",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Meiko",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Meiko",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Meiko",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Meiko",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Meteos",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Meteos",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Meteos",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "micaO",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mikyx",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mikyx",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mikyx",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mikyx",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mikyx",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mikyx",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Minerva",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ming",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ming",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ming",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ming",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ming",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mireu",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Missing",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Missing",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Missing",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mithy",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mithy",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mithy",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mithy",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mlxg",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mlxg",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mlxg",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "MMD",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "MMD",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mor",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Morgan",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Morgan",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Morning",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mountain",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mountain",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mountain",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mouse",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mouse",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mylon",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Myrwn",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Myrwn",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Mystic",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Nagne",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Nagne",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "NAZ",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "NAZ",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Niels",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Niels",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Niels",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ning",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ning",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Nisqy",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Nisqy",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Nisqy",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "NL",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "NL",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Nomanz",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "NoName",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "nRated",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Nuguri",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Nuguri",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Nuguri",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Nuguri",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Nukeduck",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Nyph",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Odoamne",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Odoamne",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Odoamne",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Odoamne",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Olleh",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Olleh",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "ON",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "ON",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "ON",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "ON",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Oner",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Oner",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Oner",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Oner",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Oner",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Oner",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Padden",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Palafox",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Palafox",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Palette",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Palette",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "PawN",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "PawN",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "PawN",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Peanut",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Peanut",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Peanut",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Peanut",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Peanut",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Peanut",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Perkz",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Perkz",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Perkz",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Perkz",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Perkz",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Perkz",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Peyz",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Peyz",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Peyz",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Piccaboo",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Piglet",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Pobelter",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Pobelter",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Pobelter",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "PoohManDu",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "POUT",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "PowerOfEvil",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "PowerOfEvil",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "PraY",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "PraY",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "PraY",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "PraY",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Prydz",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Prydz",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Pun",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Pun",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "puszu",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Pyl",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Pyosik",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Pyosik",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Pyosik",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Pyosik",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Quad",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Quad",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Quad",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Quid",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Quid",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "RapidStar",
+      "year": 2012,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Razork",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Razork",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Razork",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Reginald",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Reignover",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Rekkles",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Rekkles",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Rekkles",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Rekkles",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Rekkles",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Rest",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Rest",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Rest",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Rest",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Revolta",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "River",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "River",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "River",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Robo",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Rookie",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Rookie",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Rookie",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Rookie",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ruler",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ruler",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ruler",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ruler",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ruler",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ruler",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ruler",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ryu",
+      "year": 2012,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ryu",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ryu",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ryu",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Saintvicious",
+      "year": 2012,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "San",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "San",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "SaNTaS",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Santorin",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Santorin",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Santorin",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Save",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Score",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Score",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Scout",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Scout",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Scout",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Scout",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Scout",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Scout",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Selfmade",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Sencux",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Shad0w",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Shad0w",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Shanks",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Shanks",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Shook",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "ShowMaker",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "ShowMaker",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "ShowMaker",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "ShowMaker",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "ShowMaker",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "ShowMaker",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "SirT",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "SiuLoong",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Siwoo",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "SkewMond",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "SkewMond",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Slay",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Smash",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Smeb",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Smeb",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Smeb",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Sneaky",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Sneaky",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Sneaky",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Sneaky",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Sneaky",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Sneaky",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "sOAZ",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "sOAZ",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "sOAZ",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "SofM",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Solo",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Spica",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Spirit",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Spirit",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ssumday",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ssumday",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ssumday",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ssumday",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Steak",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Steal",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Stixxay",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Supa",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Supa",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Svenskeren",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Svenskeren",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Svenskeren",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Svenskeren",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Svenskeren",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "SwordArT",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "SwordArT",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "SwordArT",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "SwordArT",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "SwordArT",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Tabe",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Tabzz",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Tabzz",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Tactical",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Tactical",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Targamas",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Tarzan",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Tarzan",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Tarzan",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Tarzan",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Tarzan",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Tarzan",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Tatu",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "TBQ",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Teddy",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Teddy",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Thaldrin",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Thanatos",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "TheOddOne",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "TheShy",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "TheShy",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "TheShy",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Tian",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Tian",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Tian",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Tian",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Tian",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "tinowns",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "tinowns",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Tockers",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Trick",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Trick",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Trymbi",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Trymbi",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Trymbi",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Tutsz",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ucal",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Unified",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Unified",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Unified",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Upset",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Upset",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Uzi",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Uzi",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Uzi",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Uzi",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Uzi",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Uzi",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Vander",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Vander",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Vasilii",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Viper",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Viper",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Viper",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Viper",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Viper",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Viper",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Vizicsacsi",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Vulcan",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Vulcan",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Vulcan",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Vulcan",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Wadid",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Watch",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Watch",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Wei",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Wei",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Wei",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Wei",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Weiwei",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Weiwei",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Weiwei",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Westdoor",
+      "year": null,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Westdoor",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Westdoor",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Westdoor",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Wh1t3zZ",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Wickd",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "WildTurtle",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "WildTurtle",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "WildTurtle",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "WildTurtle",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Winds",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Wolf",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Wolf",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Wolf",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Woong",
+      "year": 2012,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Wunder",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Wunder",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Wunder",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Wunder",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Wunder",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Xerxe",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Xiaohu",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Xiaohu",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Xiaohu",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Xiaohu",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Xiaohu",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Xiaohu",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Xiaohu",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Xiaohu",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Xiaohu",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "XiaoWeiXiao",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "xiye",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "xiye",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Xmithie",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Xmithie",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Xmithie",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Xmithie",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Xmithie",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Xmithie",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Xpecial",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "xPeke",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "xPeke",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "xPeke",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Xun",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Xun",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Xun",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Yagao",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Yagao",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Yagao",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Yang",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "YellOwStaR",
+      "year": 2013,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "YellOwStaR",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "YellOwStaR",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Yeon",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Yeon",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Yeon",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Yike",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Yike",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Yutapon",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "yuyanjia",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Zefa",
+      "year": 2014,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Zeka",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Zeka",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Zeka",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Zeka",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Zest",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Zeus",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Zeus",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Zeus",
+      "year": 2024,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Zeus",
+      "year": 2025,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Zeus",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Zeyzal",
+      "year": 2018,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Zeyzal",
+      "year": 2019,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Zeyzal",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Zhuo",
+      "year": 2026,
+      "status": "unavailable",
+      "errors": [
+        {
+          "url": "https://static.lolesports.com/players/1768349462733_zhuo.png",
+          "reason": "not an image response"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "ZionSpartan",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "ZionSpartan",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ziv",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ziv",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Ziv",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Zoom",
+      "year": 2020,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Zven",
+      "year": 2015,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Zven",
+      "year": 2016,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Zven",
+      "year": 2017,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Zven",
+      "year": 2021,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Zven",
+      "year": 2022,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Zven",
+      "year": 2023,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Zven",
+      "year": 2026,
+      "status": "imported"
+    },
+    {
+      "role": "player",
+      "name": "Zz1tai",
+      "year": 2015,
+      "status": "imported"
+    }
+  ]
+}
