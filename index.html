@@ -4001,9 +4001,19 @@ function migrateManagerTactic09(state){if(!state||Object.prototype.hasOwnPropert
  const marketDraftBefore09=window.renderDraft;window.renderDraft=function(){const r=marketDraftBefore09();syncMarketPin09();return r};
  // Keep desktop market summary visible on scroll; user can unpin it.
  syncMarketPin09();
- function coachTactic09(){if(!S||!Array.isArray(roster)||!roster.every(Boolean))return S?.base||BASE_TACTIC;return recommend(roster,cross?.complete?cross.picks[0]:null,cross?.complete?cross.picks[1]:null)}
+ let coachTacticCache09=null;
+ function coachTactic09(){
+  if(!S||!Array.isArray(roster)||!roster.every(Boolean))return S?.base||BASE_TACTIC;
+  const completed=!!cross?.complete,pickKey=completed?cross.picks.map(p=>p.join(',')).join('|'):'pending';
+  const teamKey=roster.map(p=>[p.name,p.year,p.team,p.rating,p.price].join(':')).join('|');
+  const a=coachTacticCache09;
+  if(a&&a.state===S&&a.coach===S.coach&&a.cross===cross&&a.stage===S.patchStage&&a.teamKey===teamKey&&a.pickKey===pickKey)return a.value;
+  const value=recommend(roster,completed?cross.picks[0]:null,completed?cross.picks[1]:null);
+  coachTacticCache09={state:S,coach:S.coach,cross,stage:S.patchStage,teamKey,pickKey,value};
+  return value;
+ }
  function managerMode09(){return validManagerTactic09(S?.managerTactic09)}
- matchTactic=function(){return effectiveManagerTactic09(S?.managerTactic09,coachTactic09(),S?.base||BASE_TACTIC)};
+ matchTactic=function(){return managerMode09()?{...S.managerTactic09}:effectiveManagerTactic09(null,coachTactic09(),S?.base||BASE_TACTIC)};
  const fullTactics09=tacticsHtml;
  function tacticSummaryHtml09(){const manual=managerMode09();return '<section class="rtg-tactics tacticSummary09"><div><strong class="'+(manual?'managerMode09':'')+'">'+(manual?'매니저 전술 적용 중':'코치 전술 적용 중')+'</strong><small>'+esc(tacticText(matchTactic()))+'</small></div><div class="tacticActions09"><button type="button" onclick="openManagerTactic09()">'+(manual?'전술 수정':'내가 지정하기')+'</button>'+(manual?'<button type="button" onclick="useTactic60(\'coach\')">코치에게 맡기기</button>':'')+'</div></section>'}
  tacticsHtml=tacticSummaryHtml09;
