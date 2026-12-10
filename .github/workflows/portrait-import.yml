@@ -6,6 +6,7 @@ on:
     paths:
       - 'dev/import_portraits.py'
       - 'dev/import_channel_profiles.py'
+      - 'dev/discover_portraits.py'
       - 'assets/portraits/sources.json'
       - 'assets/portraits/commons-approved.json'
       - '.github/workflows/portrait-import.yml'
@@ -17,7 +18,7 @@ concurrency:
 jobs:
   import:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -25,11 +26,15 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install Pillow requests
       - name: Validate import scripts
-        run: python -m py_compile dev/import_portraits.py dev/import_channel_profiles.py
+        run: python -m py_compile dev/import_portraits.py dev/import_channel_profiles.py dev/discover_portraits.py
       - name: Import reviewed sources
         run: python dev/import_portraits.py
       - name: Link verified individual creator profiles (no rehosting)
         run: python dev/import_channel_profiles.py
+      - name: Discover portrait sources for the entire player roster
+        run: python dev/discover_portraits.py
+      - name: Import licensed identity-matched player images
+        run: python dev/import_portraits.py --candidates assets/portraits/bulk-approved.json --report assets/portraits/bulk-report.json --allow-empty
       - name: Save import result on separate review branch
         run: |
           git config user.name 'github-actions[bot]'
@@ -47,3 +52,5 @@ jobs:
           path: |
             assets/portraits/report.json
             assets/portraits/channel-report.json
+            assets/portraits/bulk-discovery-report.json
+            assets/portraits/bulk-report.json

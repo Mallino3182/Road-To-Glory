@@ -9,6 +9,7 @@ from pathlib import Path
 from html import unescape
 from io import BytesIO
 from urllib.parse import urlparse, unquote
+import argparse
 import hashlib
 import json
 import re
@@ -178,7 +179,12 @@ def existing_asset(row, entries):
     return None
 
 def main():
-    candidates = json.loads(CANDIDATES.read_text(encoding="utf-8"))["entries"]
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--candidates", type=Path, default=CANDIDATES)
+    parser.add_argument("--report", type=Path, default=REPORT)
+    parser.add_argument("--allow-empty", action="store_true")
+    args = parser.parse_args()
+    candidates = json.loads(args.candidates.read_text(encoding="utf-8"))["entries"]
     previous = json.loads(INDEX.read_text(encoding="utf-8")) if INDEX.exists() else {"entries": []}
     entries = { (x["role"], x["name"].casefold(), x.get("year"), x.get("source")): x for x in previous["entries"] }
     session = requests.Session()
@@ -212,6 +218,9 @@ def main():
                      "licenseUrl": license_url,
                      "bytes": len(data), "dimensions": size,
                      "sha256": hashlib.sha256(data).hexdigest()}
+            if row.get("wikidata"):
+                entry["identitySource"] = row["wikidata"]
+                entry["liquipedia"] = row["liquipedia"]
             for k in list(entries):
                 if k[:3] == (row["role"], row["name"].casefold(), row["year"]):
                     del entries[k]
@@ -224,9 +233,9 @@ def main():
     INDEX.write_text(json.dumps({"entries": list(entries.values())}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     imported = sum(x["status"] == "imported" for x in report)
     preserved = sum(x["status"] == "preserved" for x in report)
-    REPORT.write_text(json.dumps({"imported": imported, "preserved": preserved, "total": len(report), "results": report}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    args.report.write_text(json.dumps({"imported": imported, "preserved": preserved, "total": len(report), "results": report}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Imported {imported}; preserved {preserved}; reviewed {len(report)} source images.")
-    if imported + preserved == 0:
+    if imported + preserved == 0 and not args.allow_empty:
         raise SystemExit("No valid images. See assets/portraits/report.json.")
 
 if __name__ == "__main__":

@@ -10,3 +10,7 @@
 - Local licensed WebP files are preferred and lazily cached. Existing external sources remain fallbacks; successfully decoded image responses can be cached privately by the player's browser, subject to quota. No mass downloading on game startup.
 - Review the import workflow report and review branch before publishing new files. The importer handles temporary API errors and full category continuation, preserves valid existing files, and rejects restricted or ambiguous sources.
 - Creator channel metadata is resolved by exact individual channel and expected title; these profile images are linked, not copied to the public repository. Missing or permission-restricted images remain placeholders.
+
+
+## Bulk player portrait collection
+The importer can discover all current roster identities through exact Wikidata human + Liquipedia ID + P18 records. Ambiguous IDs, team/coach photographs and unrelated filenames are skipped. Actual local copies are made only after the same Commons license, restrictions, author and file validation. Discovery photos have an unknown capture year and cannot displace exact-season references. The review branch contains the actual imported files and reports. Public creator avatars remain linked instead of copied unless reuse permission is confirmed.
