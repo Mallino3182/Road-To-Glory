@@ -237,7 +237,7 @@ const rows=[
 [null,"다주","CREATOR",5,"macro","단단한 운영","creator",[]],
 [null,"쫀득","CREATOR",5,"combo","결속의 힘","creator",[]],
 [null,"홍방장","CREATOR",5,"manager","팀의 기본","creator",[]],
-[null,"메시","CREATOR",4,"flex","JOAT 챌린지","creator",[]]
+[null,"메시","CREATOR",4,"flex","JOAT","creator",[]]
 ];
 // CREATOR card roles describe public broadcast backgrounds; mechanics are fictional.
 const creatorSpecials={"CloudTemplar":["해설·분석",1,"vision","objective","mid",85,0.7,"정글러 시야 능력 85 이상이면 중반 오브젝트 보정."],"LS":["해설·분석",null,"adapt","draftQuality",null,85,0.65,"선수단 평균 적응력 85 이상이면 밴픽 평가 보정."],"강퀴":["해설·분석",0,"lane","siege","mid",85,0.8,"탑 라인전 85 이상이면 중반 사이드·공성 보정."],"빛돌":["해설·분석",null,"adapt","draftQuality",null,85,0.65,"팀 평균 적응력 85 이상이면 밴픽 분석 보정."],"포니":["해설·분석",null,"fight","draftQuality",null,85,0.7,"팀 평균 한타 85 이상, 조합 평가 72 이상이면 밴픽 보정."],"GorillA":["해설·분석",4,"vision","teamwork",null,85,0.8,"서포터 시야 85 이상이면 팀워크 보정."],"Helios":["해설·분석",1,"play","gank","early",85,0.8,"정글러 메이킹 85 이상이면 초반 갱킹 보정."],"Huni":["해설·분석",0,"lane","gank","early",85,0.8,"탑 라인전 85 이상이면 초반 주도권 보정."],"CptJack":["해설·분석",3,"stable","fight","late",85,0.8,"원딜 안정성 85 이상이면 후반 교전 보정."],"Ambition":["전직 프로",1,"macro","adapt",null,85,0.8,"정글러 운영 85 이상일 때 직전 세트 패배 후 대응 보정."],"Wolf":["전직 프로",4,"play","fight","mid",85,0.8,"서포터 메이킹 85 이상, 조합 평가 72 이상이면 중반 교전 보정."],"MadLife":["전직 프로",4,"play","fight","early",85,0.8,"서포터 메이킹 85 이상이면 초반 교전 보정."],"Dopa":["스트리머",2,"farm","siege","mid",85,0.8,"미드 성장 능력 85 이상이면 중반 사이드·공성 보정."],"김민교":["스트리머",null,"low","teamwork",null,82,0.75,"평균 저자원 능력 82 이상인 선수단에서 팀워크 보정."],"이상호":["스트리머",null,"stable","teamwork",null,83,0.7,"평균 안정성 83 이상인 선수단에서 팀워크 보정."],"저라뎃":["스트리머",1,"play","gank","early",85,0.8,"정글러 메이킹 85 이상이면 초반 갱킹 보정."],"괴물쥐":["스트리머",3,"farm","fight","late",85,0.8,"원딜 성장 능력 85 이상이면 후반 교전 보정."],"파카":["스트리머",null,"adapt","draftQuality",null,85,0.65,"팀 평균 적응력 85 이상이면 변칙 밴픽 보정."]};
@@ -268,7 +268,7 @@ const customTrait12={
  "진영준":"T1/SKT 선수와 함께하면 강화, Doran이 선발이면 다른 조건보다 우선해 역상성. RTG 가상 밸런스.",
  cvMax:"2018~2019 GRF 또는 2020 DRX Chovy와 함께하면 강화. 저코스트 선수 육성.",
  "호날두":"직전 세트 패배 후 다전제 대응 강화. RTG 가상 특별 카드.",
- "메시":"[RTG 가상 패러디 · 실제 인물에 대한 사실 주장 아님] 약물 버프(가상 아이템): 초반 보정, 중반 감소, 후반 소멸. 심판과의 친밀(가상 판정): 불리한 교전·오브젝트 판정 12% 재추첨. 주급 파라오: 시즌 중 이적시장 후보 5명→3명. 협회와의 유대감: 국제대회 한정 추가 보정."
+ "메시":"약물 버프: 초반 강화 · 중반 감소 · 후반 해제; 심판과의 친밀: 불리한 교전·오브젝트 판정 12% 재추첨; 주급 파라오: 시즌 중 이적시장 후보 5명→3명; 협회와의 유대감: 국제대회 추가 보정"
 };
 const getSpecial12=c=>c.name==="메시"?null:creatorSpecials[c.name]||(newNames12.has(c.name)?["",...specialByStyle12[c.style]]:null);
 
@@ -368,7 +368,7 @@ assert(C.statsFor(jin,[{name:"Doran",team:"T1"}]).join(",")==="58,68,64,70,35,51
 assert(C.statsFor(jin,[{name:"Faker",team:"T1"}]).join(",")==="78,94,88,97,54,73","T1 boost");
 assert(C.statsFor(cv,[{name:"Chovy",year:2019,team:"GRF"}]).join(",")==="95,90,99,84,87,91","cvMax history");
 assert(cr.cost===12&&cr.ovr===90&&lm.cost===4&&lm.ovr===51,"special cards");
-assert(lm.trait==="JOAT 챌린지"&&lm.traitText.includes("주급 파라오"),"Messi parody card text");
+assert(lm.trait==="JOAT"&&lm.traitText.includes("주급 파라오"),"Messi parody card text");
 assert(C.effect(lm,full,{phase:"early"}).fight>C.effect(lm,full,{phase:"late"}).fight,"Messi early boost");
 assert(C.effect(lm,full,{phase:"mid",international:true}).fight>C.effect(lm,full,{phase:"mid",international:false}).fight,"Messi international bonus");
 assert(C.effect(lm,full,{phase:"early"}).eventRetry===.12&&C.effect(cr,full,{phase:"early"}).eventRetry===0,"Messi retry modifier");
