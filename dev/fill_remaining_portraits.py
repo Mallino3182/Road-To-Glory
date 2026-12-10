@@ -254,8 +254,83 @@ def audit_local(entries):
             invalid.append({"role":a.get("role"),"name":a.get("name"),"local":a.get("local"),"reason":str(e)[:180]})
     return valid,invalid
 
+
+# Independently checked Riot roster pages. Match both the player's displayed
+# handle and their full-name image alt text within the same individual card.
+# No ambiguous nickname-only search, no guessed CDN paths, no team-logo fallback.
+OFFICIAL_ROSTER={
+    ("Loki","C9"):("cloud9","SANGMIN LEE"),
+    ("Saint","LYON"):("lyon-gaming","SUNGIN KANG"),
+    ("Ackerman","LOS"):("los","GABRIEL APARICIO"),
+    ("Kyeahoo","KC"):("karmine-corp","YEAHOO KANG"),
+    ("Caliste","KC"):("karmine-corp","CALISTE HENRY-HENNEBERT"),
+    ("Zhuo","TES"):("top-esports","XU-ZHUO WANG"),
+    ("Brance","LOUD"):("estral-esports","DIEGO AMARAL"),
+    ("Ceos","LOUD"):("pain-gaming","DENILSON OLIVEIRA"),
+}
+RIOT_IMAGE_HOSTS={"static.lolesports.com","images.lolesports.com","cdn.lolesports.com","images.ctfassets.net"}
+pack.HOSTS.update(RIOT_IMAGE_HOSTS)
+for _host in RIOT_IMAGE_HOSTS:
+    pack.LIMITS.setdefault(_host,Semaphore(2))
+def official_image_candidates(html,source,name,full):
+    soup=BeautifulSoup(html,"html.parser")
+    result=[]
+    for h in soup.find_all(["h2","h3","h4","h5"]):
+        if norm(h.get_text(" ",strip=True))!=norm(name):continue
+        for parent in list(h.parents)[:5]:
+            # Stop before a multi-person card/list can match by accident.
+            headings=[x for x in parent.find_all(["h2","h3","h4","h5"]) if x.get_text(strip=True)]
+            if any(norm(x.get_text(" ",strip=True))!=norm(name) for x in headings):break
+            matches=[im for im in parent.find_all("img") if norm(im.get("alt",""))==norm(full)]
+            if not matches:continue
+            for im in matches:
+                for raw in [im.get("data-src"),im.get("src")]:
+                    if not raw:continue
+                    url=urljoin(source,raw)
+                    p=urlparse(url)
+                    if p.hostname in {"lolesports.com","www.lolesports.com"} and p.path=="/_next/image":
+                        from urllib.parse import parse_qs
+                        url=parse_qs(p.query).get("url",[""])[0];p=urlparse(url)
+                    if p.scheme=="https" and p.hostname in RIOT_IMAGE_HOSTS and url not in result:
+                        result.append(url)
+            break
+    return result
+def official_roster(t,existing_hashes,existing_urls):
+    if t["role"]!="player":return None
+    for card in t["cards"]:
+        target=OFFICIAL_ROSTER.get((t["name"],card["team"]))
+        if not target:continue
+        slug,full=target
+        source="https://lolesports.com/en-US/teams/"+slug
+        r=get(source)
+        if urlparse(r.url).hostname not in {"lolesports.com","www.lolesports.com"} or not urlparse(r.url).path.endswith("/teams/"+slug):continue
+        for url in official_image_candidates(r.text,r.url,t["name"],full):
+            if url in existing_urls.get("coach",set()):continue
+            row={"role":"player","name":t["name"],"url":url,"source":r.url,"credit":"LoL Esports / Riot Games 공식 로스터","referenceLabels":["선수 공식 프로필"]}
+            a=pack.convert(row,None)
+            if a["sha256"] in existing_hashes.get("coach",set()):
+                (ROOT/a["local"].removeprefix("./")).unlink(missing_ok=True);continue
+            # The page may display a newer season's photo. Leave capture year
+            # unknown and explicitly scope the selected historical card.
+            a["identityEvidence"]="Official team page: exact handle + full-name image alt"
+            a["profile"]=True
+            if t.get("ambiguous"):
+                a["cardScope"]=[{"team":card["team"],"region":card["region"],"year":card["year"]}]
+            return a
+    return None
+def test_official_parser():
+    src="https://lolesports.com/en-US/teams/karmine-corp"
+    html='<div><article><img alt="CALISTE HENRY-HENNEBERT" src="https://static.lolesports.com/test.png"><h3>Caliste</h3></article><article><img alt="YEAHOO KANG" src="https://static.lolesports.com/other.png"><h3>kyeahoo</h3></article></div>'
+    assert official_image_candidates(html,src,"Caliste","CALISTE HENRY-HENNEBERT")==["https://static.lolesports.com/test.png"]
+    assert official_image_candidates(html,src,"Caliste","YEAHOO KANG")==[]
+    assert official_image_candidates(html,src,"Cali","CALISTE HENRY-HENNEBERT")==[]
+
 def wiki_collect(t,existing_hashes,existing_urls):
     errors=[]; candidates=[]
+    try:
+        a=official_roster(t,existing_hashes,existing_urls)
+        if a:return a,{"role":t["role"],"name":t["name"],"status":"imported","source":a["source"],"year":None}
+    except (requests.RequestException,ValueError,OSError,KeyError,TypeError) as e:errors.append({"provider":"official_roster","reason":str(e)[:180]})
     try:
         a=commons_collect(t,existing_hashes,existing_urls)
         if a:return a,{"role":t["role"],"name":t["name"],"status":"imported","source":a["source"],"year":a.get("year")}
@@ -350,4 +425,6 @@ def main():
     (ASSETS/"coverage-report.json").write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     (ASSETS/"remaining-portrait-report.json").write_text(json.dumps({**result,"accepted":[{"role":a["role"],"name":a["name"],"source":a.get("source"),"local":a.get("local")} for a in accepted],"results":sorted(report,key=lambda r:(r["role"],r["name"].casefold()))},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps(result,ensure_ascii=False))
-if __name__=="__main__":main()
+if __name__=="__main__":
+    test_official_parser()
+    main()
