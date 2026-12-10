@@ -1,0 +1,96 @@
+{
+  "imported": 9,
+  "total": 15,
+  "results": [
+    {
+      "name": "메시",
+      "file": "Lionel Messi 2018.jpg",
+      "status": "imported",
+      "bytes": 9810
+    },
+    {
+      "name": "호날두",
+      "file": "Cristiano Ronaldo 2018.jpg",
+      "status": "skipped",
+      "reason": "Commons API returned incomplete data"
+    },
+    {
+      "name": "Chovy",
+      "file": "Chovy Season Kickoff 2023.jpg",
+      "status": "skipped",
+      "reason": "Commons API returned incomplete data"
+    },
+    {
+      "name": "Chovy",
+      "file": "Chovy MSI 2025.jpg",
+      "status": "imported",
+      "bytes": 7956
+    },
+    {
+      "name": "Peanut",
+      "file": "GEN Peanut 2019.jpg",
+      "status": "skipped",
+      "reason": "Commons API returned incomplete data"
+    },
+    {
+      "name": "Ruler",
+      "file": "GEN Ruler 2022.jpg",
+      "status": "imported",
+      "bytes": 8440
+    },
+    {
+      "name": "Faker",
+      "file": "Faker at 2023 MSI (cropped).jpg",
+      "status": "imported",
+      "bytes": 17494
+    },
+    {
+      "name": "Faker",
+      "file": "Faker at Worlds 2024.jpg",
+      "status": "imported",
+      "bytes": 7346
+    },
+    {
+      "name": "Faker",
+      "file": "T1 Faker Lee Sang-Hyeok in a 2026 Interview.png",
+      "status": "skipped",
+      "reason": "Commons API returned incomplete data"
+    },
+    {
+      "name": "Gumayusi",
+      "file": "Gumayusi in 2021 interview.jpg",
+      "status": "imported",
+      "bytes": 7070
+    },
+    {
+      "name": "Gumayusi",
+      "file": "Gumayusi, 2023 worlds winning team interview.jpg",
+      "status": "imported",
+      "bytes": 6552
+    },
+    {
+      "name": "Gumayusi",
+      "file": "GumayusiPortrait2026.png",
+      "status": "imported",
+      "bytes": 8104
+    },
+    {
+      "name": "Doran",
+      "file": "Doran 2025.jpg",
+      "status": "skipped",
+      "reason": "Commons API returned incomplete data"
+    },
+    {
+      "name": "Bengi",
+      "file": "2015 롤챔스 코리아 스프링 우승팀 SKT T1 인터뷰 (배성웅).jpg",
+      "status": "imported",
+      "bytes": 4444
+    },
+    {
+      "name": "Bengi",
+      "file": "Bengi 2017 interview.jpg",
+      "status": "skipped",
+      "reason": "Commons API returned incomplete data"
+    }
+  ]
+}

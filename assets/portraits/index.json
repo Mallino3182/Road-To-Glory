@@ -2,15 +2,6 @@
   "entries": [
     {
       "role": "coach",
-      "name": "메시",
-      "year": 2018,
-      "remote": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Lionel_Messi_2018.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Lionel_Messi_2018.jpg",
-      "credit": "Ekaterina Laut / soccer.ru · CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
-    },
-    {
-      "role": "coach",
       "name": "호날두",
       "year": 2018,
       "remote": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg",
@@ -26,6 +17,150 @@
       "source": "https://commons.wikimedia.org/wiki/File:KkOma_at_2015_League_of_Legends_World_Championship.jpg",
       "credit": "Bruce Liu · CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "role": "coach",
+      "name": "메시",
+      "year": 2018,
+      "local": "./assets/portraits/coach/messi-2018.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Lionel_Messi_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Lionel_Messi_2018.jpg",
+      "credit": "Екатерина Лаут · CC BY-SA 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "bytes": 9810,
+      "dimensions": [
+        267,
+        320
+      ],
+      "sha256": "9a388d3a2b2614328f1e6d3095f53a7c1690f41c55f2f3ba525638dd0e9b1ac0"
+    },
+    {
+      "role": "player",
+      "name": "Chovy",
+      "year": 2025,
+      "local": "./assets/portraits/player/chovy-2025.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/5/50/Chovy_MSI_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Chovy_MSI_2025.jpg",
+      "credit": "Fomos Esports · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 7956,
+      "dimensions": [
+        271,
+        320
+      ],
+      "sha256": "1b74033d70c7c5cf5e9ee95a9326e6193b3440bd32a9c4463da54ad1dd01c9a5"
+    },
+    {
+      "role": "player",
+      "name": "Ruler",
+      "year": 2022,
+      "local": "./assets/portraits/player/ruler-2022.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/8/86/GEN_Ruler_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:GEN_Ruler_2022.jpg",
+      "credit": "fomos esports · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 8440,
+      "dimensions": [
+        320,
+        320
+      ],
+      "sha256": "64d1bf422c7b3400f727974bf802714aa61bab6788381fde90553bb4e7f92626"
+    },
+    {
+      "role": "player",
+      "name": "Faker",
+      "year": 2023,
+      "local": "./assets/portraits/player/faker-2023.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Faker_at_2023_MSI_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Faker_at_2023_MSI_(cropped).jpg",
+      "credit": "E레기 (Inven) · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 17494,
+      "dimensions": [
+        260,
+        320
+      ],
+      "sha256": "2abd133368e6c1b9e77b40b39f667b623c7d5f6733a7da478b73c1157eef47ed"
+    },
+    {
+      "role": "player",
+      "name": "Faker",
+      "year": 2024,
+      "local": "./assets/portraits/player/faker-2024.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Faker_at_Worlds_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Faker_at_Worlds_2024.jpg",
+      "credit": "LLA · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 7346,
+      "dimensions": [
+        242,
+        320
+      ],
+      "sha256": "c0120a1b8d51b7ed83dffacf60f76de493dbf305e3ca9a5e67edb3c37be3c737"
+    },
+    {
+      "role": "player",
+      "name": "Gumayusi",
+      "year": 2021,
+      "local": "./assets/portraits/player/gumayusi-2021.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/7/71/Gumayusi_in_2021_interview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Gumayusi_in_2021_interview.jpg",
+      "credit": "Fomos Esports · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 7070,
+      "dimensions": [
+        241,
+        320
+      ],
+      "sha256": "885b6929b0d87f1b7451de1f2086c6a36f31efb4b8d21e3f7206f5f80bd3a743"
+    },
+    {
+      "role": "player",
+      "name": "Gumayusi",
+      "year": 2023,
+      "local": "./assets/portraits/player/gumayusi-2023.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Gumayusi%2C_2023_worlds_winning_team_interview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Gumayusi,_2023_worlds_winning_team_interview.jpg",
+      "credit": "fomos esports · CC BY 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "bytes": 6552,
+      "dimensions": [
+        266,
+        320
+      ],
+      "sha256": "bee9126f7278504194eed443e5b38c863d9f23b4dd019bf55b1332fa3ec47955"
+    },
+    {
+      "role": "player",
+      "name": "Gumayusi",
+      "year": 2026,
+      "local": "./assets/portraits/player/gumayusi-2026.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/7/7b/GumayusiPortrait2026.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:GumayusiPortrait2026.png",
+      "credit": "Ruddy · CC BY 4.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "bytes": 8104,
+      "dimensions": [
+        240,
+        320
+      ],
+      "sha256": "ac43cc8e81f6f0c5ef229b4064946177617cca2acf7184672e4fd5d39ff6e8a5"
+    },
+    {
+      "role": "player",
+      "name": "Bengi",
+      "year": 2015,
+      "local": "./assets/portraits/player/bengi-2015.webp",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/1/16/2015_%EB%A1%A4%EC%B1%94%EC%8A%A4_%EC%BD%94%EB%A6%AC%EC%95%84_%EC%8A%A4%ED%94%84%EB%A7%81_%EC%9A%B0%EC%8A%B9%ED%8C%80_SKT_T1_%EC%9D%B8%ED%84%B0%EB%B7%B0_%28%EB%B0%B0%EC%84%B1%EC%9B%85%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:2015_%EB%A1%A4%EC%B1%94%EC%8A%A4_%EC%BD%94%EB%A6%AC%EC%95%84_%EC%8A%A4%ED%94%84%EB%A7%81_%EC%9A%B0%EC%8A%B9%ED%8C%80_SKT_T1_%EC%9D%B8%ED%84%B0%EB%B7%B0_(%EB%B0%B0%EC%84%B1%EC%9B%85).jpg",
+      "credit": "acrofan.com · CC BY-SA 3.0 · WebP resized",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "bytes": 4444,
+      "dimensions": [
+        320,
+        283
+      ],
+      "sha256": "65ebd5892c85aef30f1dc90a138619125ad05154bf9cb42a2df69f1caea57eed"
     }
   ]
 }
