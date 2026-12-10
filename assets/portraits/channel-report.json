@@ -1,0 +1,105 @@
+{
+  "linked": 21,
+  "total": 24,
+  "results": [
+    {
+      "name": "아야츠노 유니",
+      "status": "linked"
+    },
+    {
+      "name": "사키하네 후야",
+      "status": "linked"
+    },
+    {
+      "name": "시라유키 히나",
+      "status": "linked"
+    },
+    {
+      "name": "네네코 마시로",
+      "status": "linked"
+    },
+    {
+      "name": "아카네 리제",
+      "status": "linked"
+    },
+    {
+      "name": "아라하시 타비",
+      "status": "linked"
+    },
+    {
+      "name": "텐코 시부키",
+      "status": "linked"
+    },
+    {
+      "name": "아오쿠모 린",
+      "status": "linked"
+    },
+    {
+      "name": "하나코 나나",
+      "status": "linked"
+    },
+    {
+      "name": "유즈하 리코",
+      "status": "linked"
+    },
+    {
+      "name": "아이네",
+      "status": "linked"
+    },
+    {
+      "name": "징버거",
+      "status": "linked"
+    },
+    {
+      "name": "릴파",
+      "status": "linked"
+    },
+    {
+      "name": "주르르",
+      "status": "linked"
+    },
+    {
+      "name": "고세구",
+      "status": "linked"
+    },
+    {
+      "name": "비챤",
+      "status": "skipped",
+      "reason": "Channel title identity mismatch: VIichan"
+    },
+    {
+      "name": "아리사",
+      "status": "linked"
+    },
+    {
+      "name": "카린",
+      "status": "linked"
+    },
+    {
+      "name": "에리스",
+      "status": "linked"
+    },
+    {
+      "name": "엘리",
+      "status": "linked"
+    },
+    {
+      "name": "시즈키 토아",
+      "status": "linked"
+    },
+    {
+      "name": "코가네 랑",
+      "status": "linked"
+    },
+    {
+      "name": "하나요 히요리",
+      "status": "skipped",
+      "reason": "404 Client Error: Not Found for url: https://www.youtube.com/@hanayo-hiyori"
+    },
+    {
+      "name": "토키노 메리",
+      "status": "skipped",
+      "reason": "404 Client Error: Not Found for url: https://www.youtube.com/@tokino-mary"
+    }
+  ]
+}
