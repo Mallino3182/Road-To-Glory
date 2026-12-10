@@ -5,9 +5,7 @@
       "role": "player",
       "name": "JoJo",
       "pages": [
-        "JoJo (Brazilian Player)",
-        "Jojo (Brazilian Player)",
-        "JoJo"
+        "JoJo (Gabriel Dzelme)"
       ],
       "ambiguous": true,
       "cards": [
@@ -20,14 +18,16 @@
             "FURIA"
           ]
         }
+      ],
+      "verifiedPages": [
+        "JoJo (Gabriel Dzelme)"
       ]
     },
     {
       "role": "player",
       "name": "Ackerman",
       "pages": [
-        "Ackerman (Argentinian Player)",
-        "Ackerman"
+        "Ackerman (Gabriel Aparicio)"
       ],
       "ambiguous": true,
       "cards": [
@@ -40,14 +40,16 @@
             "Los Grandes"
           ]
         }
+      ],
+      "verifiedPages": [
+        "Ackerman (Gabriel Aparicio)"
       ]
     },
     {
       "role": "player",
       "name": "Loki",
       "pages": [
-        "Loki (Korean Player)",
-        "Loki"
+        "Loki (Lee Sang-min)"
       ],
       "ambiguous": true,
       "cards": [
@@ -60,14 +62,16 @@
             "Cloud9"
           ]
         }
+      ],
+      "verifiedPages": [
+        "Loki (Lee Sang-min)"
       ]
     },
     {
       "role": "player",
       "name": "Saint",
       "pages": [
-        "Saint (Korean Player)",
-        "Saint"
+        "Saint (Kang Sung-in)"
       ],
       "ambiguous": true,
       "cards": [
@@ -79,6 +83,9 @@
             "LYON"
           ]
         }
+      ],
+      "verifiedPages": [
+        "Saint (Kang Sung-in)"
       ]
     },
     {
@@ -221,8 +228,7 @@
       "role": "player",
       "name": "Danny",
       "pages": [
-        "Danny",
-        "Danny"
+        "Danny (Kyle Sakamaki)"
       ],
       "ambiguous": true,
       "cards": [
@@ -235,6 +241,9 @@
             "Evil Geniuses"
           ]
         }
+      ],
+      "verifiedPages": [
+        "Danny (Kyle Sakamaki)"
       ]
     },
     {
@@ -261,8 +270,7 @@
       "role": "player",
       "name": "Neon",
       "pages": [
-        "Neon",
-        "Neon"
+        "Neon (Matúš Jakubčík)"
       ],
       "ambiguous": true,
       "cards": [
@@ -275,6 +283,9 @@
             "Schalke"
           ]
         }
+      ],
+      "verifiedPages": [
+        "Neon (Matúš Jakubčík)"
       ]
     },
     {
@@ -1180,8 +1191,7 @@
       "role": "player",
       "name": "Zero",
       "pages": [
-        "Zero (Korean Player)",
-        "Zero"
+        "Zero (Yoon Kyung-sup)"
       ],
       "ambiguous": true,
       "cards": [
@@ -1191,9 +1201,14 @@
           "region": "LPL",
           "teamAliases": [
             "RYL",
-            "Royal Club"
+            "Royal Club",
+            "SHR",
+            "Star Horn Royal Club"
           ]
         }
+      ],
+      "verifiedPages": [
+        "Zero (Yoon Kyung-sup)"
       ]
     },
     {
@@ -2768,47 +2783,11 @@
       "candidate": true
     },
     {
-      "name": "김민교",
-      "handle": "minkyo",
-      "expected": [
-        "김민교",
-        "김민교"
-      ],
-      "candidate": true
-    },
-    {
-      "name": "이상호",
-      "handle": "sangholee721",
-      "expected": [
-        "이상호",
-        "이상호"
-      ],
-      "candidate": true
-    },
-    {
-      "name": "저라뎃",
-      "handle": "jrd",
-      "expected": [
-        "저라뎃",
-        "저라뎃"
-      ],
-      "candidate": true
-    },
-    {
       "name": "과로사",
       "handle": "gworosa",
       "expected": [
         "과로사",
         "과로사"
-      ],
-      "candidate": true
-    },
-    {
-      "name": "아이리 칸나",
-      "handle": "airikanna",
-      "expected": [
-        "아이리 칸나",
-        "아이리 칸나"
       ],
       "candidate": true
     },
@@ -2831,15 +2810,6 @@
       "candidate": true
     },
     {
-      "name": "악어",
-      "handle": "acau",
-      "expected": [
-        "악어",
-        "악어"
-      ],
-      "candidate": true
-    },
-    {
       "name": "김진우",
       "handle": "jinu",
       "expected": [
@@ -2858,33 +2828,6 @@
       "candidate": true
     },
     {
-      "name": "코렛트",
-      "handle": "collet",
-      "expected": [
-        "코렛트",
-        "코렛트"
-      ],
-      "candidate": true
-    },
-    {
-      "name": "쫀득",
-      "handle": "jjondeuk",
-      "expected": [
-        "쫀득",
-        "쫀득"
-      ],
-      "candidate": true
-    },
-    {
-      "name": "홍방장",
-      "handle": "hongbangjang",
-      "expected": [
-        "홍방장",
-        "홍방장"
-      ],
-      "candidate": true
-    },
-    {
       "name": "킴성태",
       "handle": "kimseongtae",
       "expected": [
@@ -2899,24 +2842,6 @@
       "expected": [
         "타요",
         "타요"
-      ],
-      "candidate": true
-    },
-    {
-      "name": "땅우양",
-      "handle": "ddangwooyang",
-      "expected": [
-        "땅우양",
-        "땅우양"
-      ],
-      "candidate": true
-    },
-    {
-      "name": "Dobby 도비",
-      "handle": "Dobby",
-      "expected": [
-        "Dobby 도비",
-        "도비"
       ],
       "candidate": true
     },
@@ -2975,13 +2900,126 @@
       "candidate": true
     },
     {
-      "name": "LS",
-      "handle": "LSXYZ",
+      "name": "강퀴",
+      "channelId": "UCZ49HaU_D0Tlf1aDA2jU_Vg",
       "expected": [
-        "LS",
+        "강퀴TV",
+        "강퀴 TV"
+      ],
+      "identityEvidence": "Public channel ID and identity/title independently checked"
+    },
+    {
+      "name": "김민교",
+      "channelId": "UCBA9XaL5wCdHnC5EmEzwrqw",
+      "expected": [
+        "튜브김민교",
+        "김민교"
+      ],
+      "identityEvidence": "Public channel ID and identity/title independently checked"
+    },
+    {
+      "name": "이상호",
+      "channelId": "UCfIUuMA7U_jImP7oWfTe4Pw",
+      "expected": [
+        "이상호"
+      ],
+      "identityEvidence": "Public channel ID and identity/title independently checked"
+    },
+    {
+      "name": "저라뎃",
+      "channelId": "UC1dG3vI9FfHnH3YgyeKUz_A",
+      "expected": [
+        "저라뎃 JUSTLIKETHAT",
+        "저라뎃"
+      ],
+      "identityEvidence": "Public channel ID and identity/title independently checked"
+    },
+    {
+      "name": "땅우양",
+      "channelId": "UC9vI-9WYQLXKI6n9XdXXo3g",
+      "expected": [
+        "땅우양"
+      ],
+      "identityEvidence": "Public channel ID and identity/title independently checked"
+    },
+    {
+      "name": "아이리 칸나",
+      "channelId": "UC6YnTqZidFg4WUiXpiCtSSQ",
+      "expected": [
+        "아이리 칸나 Music Official",
+        "Airi Kanna",
+        "아이리 칸나"
+      ],
+      "identityEvidence": "Public channel ID and identity/title independently checked"
+    },
+    {
+      "name": "악어",
+      "channelId": "UCQJuZxeDv2P05YHcC-tIEVQ",
+      "expected": [
+        "악어 유튜브",
+        "ACAU Youtube"
+      ],
+      "identityEvidence": "Public channel ID and identity/title independently checked"
+    },
+    {
+      "name": "코렛트",
+      "channelId": "UCvmHDocKuL6MVx1qRgqLV9g",
+      "expected": [
+        "코렛트YouTube",
+        "코렛트"
+      ],
+      "identityEvidence": "Public channel ID and identity/title independently checked"
+    },
+    {
+      "name": "쫀득",
+      "channelId": "UCmCNgLHdknmCdQelpwxQvvg",
+      "expected": [
+        "쫀득TV",
+        "쫀득"
+      ],
+      "identityEvidence": "Public channel ID and identity/title independently checked"
+    },
+    {
+      "name": "홍방장",
+      "channelId": "UCHxrU6bjWrnBfmReUAeztcw",
+      "expected": [
+        "홍방장"
+      ],
+      "identityEvidence": "Public channel ID and identity/title independently checked"
+    },
+    {
+      "name": "Huni",
+      "channelId": "UCWoSblacZYUc3YlKtZ5Gg1g",
+      "expected": [
+        "후니 HUNI",
+        "HUNI"
+      ],
+      "identityEvidence": "Public channel ID and identity/title independently checked"
+    },
+    {
+      "name": "LS",
+      "channelId": "UCWIfnDrWU_Cvc1a8qZribhA",
+      "expected": [
         "LS"
       ],
-      "candidate": true
+      "identityEvidence": "Public channel ID and identity/title independently checked"
+    },
+    {
+      "name": "GBM",
+      "channelId": "UCOaG8Fw9RMy6Qjz-6Oie0ng",
+      "expected": [
+        "갱맘 GBM",
+        "GBM"
+      ],
+      "identityEvidence": "Public channel ID and identity/title independently checked"
+    },
+    {
+      "name": "Dobby 도비",
+      "channelId": "UCqdMVHk4aR6MWlaJOullI_Q",
+      "expected": [
+        "LoL Dobby"
+      ],
+      "identityEvidence": "Public channel ID and identity/title independently checked"
     }
   ],
   "playerCards": [

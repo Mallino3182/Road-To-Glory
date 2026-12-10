@@ -59,8 +59,9 @@ def scoped(t,candidate):
     yr=candidate.get("year")
     cards=t["cards"]
     is_team=matching_team(f,cards)
+    exact_verified_page=any(norm(context)==norm(p) for p in t.get("verifiedPages",[]))
     if t.get("ambiguous"):
-        if t["role"]=="player" and not is_team and not matching_team(context,cards):return None
+        if t["role"]=="player" and not is_team and not matching_team(context,cards) and not exact_verified_page:return None
         if t["role"]=="coach" and not candidate.get("roleEvidence"):return None
     if t["role"]=="player":
         if ROLE.search(f):return None
@@ -70,7 +71,7 @@ def scoped(t,candidate):
             return None
     c=dict(candidate)
     if t["role"]=="player" and t.get("ambiguous"):
-        matched=[card for card in cards if matching_team(f,[card]) or matching_team(context,[card])]
+        matched=[card for card in cards if exact_verified_page or matching_team(f,[card]) or matching_team(context,[card])]
         if not matched:return None
         c["cardScope"]=[{"team":x["team"],"region":x["region"],"year":x["year"]} for x in matched]
     return c
@@ -386,7 +387,13 @@ def main():
     for a in existing:
         if a.get("sha256"):hashes[a["role"]].add(a["sha256"])
         if a.get("remote"):urls[a["role"]].add(a["remote"])
-    tasks=[t for t in config["wiki"] if (t["role"],t["name"].casefold()) not in present]
+    tasks=[]
+    for t in config["wiki"]:
+        matching=[a for a in valid_before if a["role"]==t["role"] and a["name"].casefold()==t["name"].casefold()]
+        if t["role"]=="player":
+            missing=[c for c in t["cards"] if not any(matches_card(a,c) for a in matching)]
+            if missing:tasks.append({**t,"cards":missing})
+        elif not matching:tasks.append(t)
     channels=[t for t in config["channels"] if ("coach",t["name"].casefold()) not in present]
     added=[];report=[]
     with ThreadPoolExecutor(max_workers=5) as pool:
@@ -399,7 +406,10 @@ def main():
     # Keep the first valid profile per identity and reject identical cross-role photo bytes.
     for a in sorted(added,key=lambda a:(a["role"],a["name"].casefold(),not bool(a.get("local")),not bool(a.get("profile")),a.get("source",""))):
         key=(a["role"],a["name"].casefold());other="player" if a["role"]=="coach" else "coach"
-        if key in seen or (a.get("sha256") and a["sha256"] in used_hash[other]) or (a.get("profile") and a.get("source") in used_source):
+        prior=[b for b in valid_before+accepted if b.get("local") and (b["role"],b["name"].casefold())==key]
+        scope=a.get("cardScope")
+        covered=all(any(matches_card(b,c) for b in prior) for c in scope) if a["role"]=="player" and scope else key in seen
+        if covered or (a.get("sha256") and a["sha256"] in used_hash[other]) or (a.get("profile") and a.get("source") in used_source):
             if a.get("local") and not any(b.get("local")==a["local"] for b in accepted+existing):(ROOT/a["local"].removeprefix("./")).unlink(missing_ok=True)
             continue
         if a.get("local"):
@@ -421,6 +431,10 @@ def main():
     result["invalidFiles"]=invalid
     result["remainingPlayerCards"]=[c for c in config["playerCards"] if not player_ok(c)]
     result["remainingCoachCards"]=[c for c in config["coachCards"] if c["name"]!="Mallino" and not by.get(("coach",c["name"].casefold()))]
+    linked={a["name"].casefold() for a in idx["entries"] if a["role"]=="coach" and not a.get("local") and a.get("remote")}
+    result["fictionalCoachCards"]=[c for c in result["remainingCoachCards"] if c.get("kind")=="fictional"]
+    result["remoteOnlyCoachCards"]=[c for c in result["remainingCoachCards"] if c["name"].casefold() in linked and c.get("kind")!="fictional"]
+    result["unlinkedRealCoachCards"]=[c for c in result["remainingCoachCards"] if c.get("kind")!="fictional" and c["name"].casefold() not in linked]
     p.write_text(json.dumps(idx,ensure_ascii=False,separators=(",",":"))+"\n",encoding="utf-8")
     (ASSETS/"coverage-report.json").write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     (ASSETS/"remaining-portrait-report.json").write_text(json.dumps({**result,"accepted":[{"role":a["role"],"name":a["name"],"source":a.get("source"),"local":a.get("local")} for a in accepted],"results":sorted(report,key=lambda r:(r["role"],r["name"].casefold()))},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")

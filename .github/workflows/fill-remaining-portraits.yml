@@ -18,6 +18,9 @@ jobs:
     timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -31,9 +34,12 @@ jobs:
           git add assets/portraits/
           git diff --cached --quiet && exit 0
           git commit -m "Fill remaining RTG player and coach photo gaps from identity-specific sources"
+          git fetch origin main
+          git rebase origin/main
           git push origin HEAD:main
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: remaining-portrait-report
-          path: assets/portraits/remaining-portrait-report.json
+          path: assets/portraits/
+          retention-days: 7
