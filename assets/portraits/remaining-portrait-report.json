@@ -1,0 +1,2061 @@
+{
+  "importedLocal": 1142,
+  "newLocal": 5,
+  "newRemote": 1,
+  "localBytes": 12170174,
+  "playerCards": 894,
+  "playerCardsWithLocal": 791,
+  "coachCards": 188,
+  "coachCardsWithLocal": 80,
+  "linkedProfiles": 23,
+  "accepted": [
+    {
+      "role": "coach",
+      "name": "김성회",
+      "source": "https://www.youtube.com/channel/UCZ0bi2aVJngKLwFTU5g_fLQ",
+      "local": "./assets/portraits/coach/ref-profile-profile-cc53b4651658.webp"
+    },
+    {
+      "role": "coach",
+      "name": "롤박사 해도리",
+      "source": "https://www.youtube.com/channel/UCCMQyaKDjQJY79VimTdaYYQ",
+      "local": "./assets/portraits/coach/ref-profile-profile-2c536cf79611.webp"
+    },
+    {
+      "role": "coach",
+      "name": "마왕루야",
+      "source": "https://www.youtube.com/channel/UCx0Mz28EHUJiADwJeofdibQ",
+      "local": null
+    },
+    {
+      "role": "coach",
+      "name": "서새봄",
+      "source": "https://www.youtube.com/channel/UCYtNOIg99pgGcrE4Uo44OdQ",
+      "local": "./assets/portraits/coach/ref-profile-profile-4a6208332208.webp"
+    },
+    {
+      "role": "coach",
+      "name": "우왁굳",
+      "source": "https://www.youtube.com/@woowakgood",
+      "local": "./assets/portraits/coach/ref-profile-profile-1890bdb718e1.webp"
+    },
+    {
+      "role": "coach",
+      "name": "침착맨",
+      "source": "https://www.youtube.com/channel/UCUj6rrhMTR9pipbAWBAMvUQ",
+      "local": "./assets/portraits/coach/ref-profile-profile-d66362e16260.webp"
+    }
+  ],
+  "results": [
+    {
+      "role": "coach",
+      "name": "Acorn",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Acorn"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Bengi",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Bengi"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Cain",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Cain"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "CaptainFlowers",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/CaptainFlowers"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "CaptainFlowers",
+      "status": "unavailable",
+      "reason": "title mismatch: Mike Vulpes"
+    },
+    {
+      "role": "coach",
+      "name": "cCarter",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/cCarter"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Chashao",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Chashao"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "CorGi",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/CorGi"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "CuVee",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/CuVee"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "cvMax",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/cvMax"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Daeny",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Daeny"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "DanDy",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/DanDy"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Deficio",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Deficio"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Deficio",
+      "status": "unavailable",
+      "reason": "404 Client Error: Not Found for url: https://www.youtube.com/@Deficio"
+    },
+    {
+      "role": "coach",
+      "name": "Despa1r",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Despa1r"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Dian",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Dian"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Dobby 도비",
+      "status": "unavailable",
+      "reason": "title mismatch: Dobby"
+    },
+    {
+      "role": "coach",
+      "name": "Duffman",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Duffman"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Dylan Falco",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Dylan_Falco"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Easyhoon",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Easyhoon"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Fury",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Fury"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "GBM",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/GBM"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "GrabbZ",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/GrabbZ"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Heart",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Heart"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Helper",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Helper"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Hirai",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Hirai"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Homme",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Homme"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Huni",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Huni"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "IWDominate",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/IWillDominate"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "IWDominate",
+      "status": "unavailable",
+      "reason": "title mismatch: IwillDOMINATE"
+    },
+    {
+      "role": "coach",
+      "name": "Jatt",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Jatt"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Jatt",
+      "status": "unavailable",
+      "reason": "title mismatch: DOPE"
+    },
+    {
+      "role": "coach",
+      "name": "KenZhu",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/KenZhu"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Khan",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Khan"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Kkramer",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Kkramer"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Locodoco",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Locodoco"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "LS",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/LS_(Caster)"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "LS",
+      "status": "unavailable",
+      "reason": "title mismatch: Ls  xyz"
+    },
+    {
+      "role": "coach",
+      "name": "Mac",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Mac"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Mafa",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Mafa"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Maokai",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Maokai"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Mata",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Mata"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Minit",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Minit"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Mithy",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Mithy"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Moment",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Moment"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Mowgli",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Mowgli"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Museong",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Museong"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "OnAir",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/OnAir"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Peter Dun",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Peter_Dun"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "PoohManDu",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/PoohManDu"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "PraY",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/PraY"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "RapidStar",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/RapidStar"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Reapered",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Reapered"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Reignover",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Reignover"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Roach",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Roach"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Ryu",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Ryu"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Score",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Score"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Shine",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Shine"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Shy",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Shy"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Sky",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Sky"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Sonstar",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Sonstar"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Tabe",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Tabe"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "WarHorse",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/WarHorse"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "YamatoCannon",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/YamatoCannon"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "YoungBuck",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/YoungBuck"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "Zaboutine",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Zaboutine"
+        }
+      ]
+    },
+    {
+      "role": "coach",
+      "name": "감스트",
+      "status": "unavailable",
+      "reason": "404 Client Error: Not Found for url: https://www.youtube.com/@gamst"
+    },
+    {
+      "role": "coach",
+      "name": "과로사",
+      "status": "unavailable",
+      "reason": "404 Client Error: Not Found for url: https://www.youtube.com/@gworosa"
+    },
+    {
+      "role": "coach",
+      "name": "김도",
+      "status": "unavailable",
+      "reason": "title mismatch: Kim Do"
+    },
+    {
+      "role": "coach",
+      "name": "김민교",
+      "status": "unavailable",
+      "reason": "title mismatch: MinKyo"
+    },
+    {
+      "role": "coach",
+      "name": "김성회",
+      "status": "imported",
+      "source": "https://www.youtube.com/channel/UCZ0bi2aVJngKLwFTU5g_fLQ"
+    },
+    {
+      "role": "coach",
+      "name": "김진우",
+      "status": "unavailable",
+      "reason": "title mismatch: jinu"
+    },
+    {
+      "role": "coach",
+      "name": "땅우양",
+      "status": "unavailable",
+      "reason": "404 Client Error: Not Found for url: https://www.youtube.com/@ddangwooyang"
+    },
+    {
+      "role": "coach",
+      "name": "롤박사 해도리",
+      "status": "imported",
+      "source": "https://www.youtube.com/channel/UCCMQyaKDjQJY79VimTdaYYQ"
+    },
+    {
+      "role": "coach",
+      "name": "롤읽남",
+      "status": "unavailable",
+      "reason": "404 Client Error: Not Found for url: https://www.youtube.com/@lolreadman"
+    },
+    {
+      "role": "coach",
+      "name": "롤한입",
+      "status": "unavailable",
+      "reason": "unverified candidate channel"
+    },
+    {
+      "role": "coach",
+      "name": "마왕루야",
+      "status": "linked",
+      "source": "https://www.youtube.com/channel/UCx0Mz28EHUJiADwJeofdibQ"
+    },
+    {
+      "role": "coach",
+      "name": "서새봄",
+      "status": "imported",
+      "source": "https://www.youtube.com/channel/UCYtNOIg99pgGcrE4Uo44OdQ"
+    },
+    {
+      "role": "coach",
+      "name": "아이리 칸나",
+      "status": "unavailable",
+      "reason": "title mismatch: Airi Kanna"
+    },
+    {
+      "role": "coach",
+      "name": "악어",
+      "status": "unavailable",
+      "reason": "title mismatch: ACAU Youtube"
+    },
+    {
+      "role": "coach",
+      "name": "연두부",
+      "status": "unavailable",
+      "reason": "title mismatch: 연두부 Yeondubu"
+    },
+    {
+      "role": "coach",
+      "name": "우왁굳",
+      "status": "imported",
+      "source": "https://www.youtube.com/@woowakgood"
+    },
+    {
+      "role": "coach",
+      "name": "이상호",
+      "status": "unavailable",
+      "reason": "404 Client Error: Not Found for url: https://www.youtube.com/@sangholee721"
+    },
+    {
+      "role": "coach",
+      "name": "저라뎃",
+      "status": "unavailable",
+      "reason": "title mismatch: Jordan Edmonds"
+    },
+    {
+      "role": "coach",
+      "name": "쫀득",
+      "status": "unavailable",
+      "reason": "title mismatch: 쫀득84"
+    },
+    {
+      "role": "coach",
+      "name": "침착맨",
+      "status": "imported",
+      "source": "https://www.youtube.com/channel/UCUj6rrhMTR9pipbAWBAMvUQ"
+    },
+    {
+      "role": "coach",
+      "name": "코렛트",
+      "status": "unavailable",
+      "reason": "404 Client Error: Not Found for url: https://www.youtube.com/@collet"
+    },
+    {
+      "role": "coach",
+      "name": "킴성태",
+      "status": "unavailable",
+      "reason": "title mismatch: KimSeongtae"
+    },
+    {
+      "role": "coach",
+      "name": "타요",
+      "status": "unavailable",
+      "reason": "title mismatch: Tayo the Little Bus"
+    },
+    {
+      "role": "coach",
+      "name": "텔론",
+      "status": "unavailable",
+      "reason": "404 Client Error: Not Found for url: https://www.youtube.com/@telon"
+    },
+    {
+      "role": "coach",
+      "name": "홍방장",
+      "status": "unavailable",
+      "reason": "404 Client Error: Not Found for url: https://www.youtube.com/@hongbangjang"
+    },
+    {
+      "role": "player",
+      "name": "Acce",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Acce"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Ackerman",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Ackerman_(Argentinian_Player)"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "ackerman",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Ackerman_(Chinese_Player)"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Adrian",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Adrian"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Akaadian",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Akaadian"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Altec",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Altec"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Apollo",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Apollo"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Big",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Big"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Bolulu",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Bolulu"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Brance",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Brance"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Caliste",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Caliste"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Ceos",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Ceos"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Cloud",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Cloud_(Chinese_Player)"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Cop",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Cop"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "CptJack",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/CptJack"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Croc",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Croc"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Crownshot",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Crownshot"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Crumbz",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Crumbz"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Cruzer",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Cruzer"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Dan Dinh",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Dan_Dinh"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Danny",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Danny"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Dreams",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Dreams"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Elementz",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Elementz"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Emperor",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Emperor"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Exileh",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Exileh"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "GBM",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/GBM"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Hachani",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Hachani"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Hybrid",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Hybrid"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "illuSioN",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/illuSioN"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Imaqtpie",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Imaqtpie"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "IWillDominate",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/IWillDominate"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "JoJo",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/JoJo_(Brazilian_Player)"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Junie",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Junie"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Keane",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Keane"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "KonKwon",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/KonKwon"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Krepo",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Krepo"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "kujaa",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/kujaa"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Kyeahoo",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Kyeahoo"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "LaMiaFinlandese",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/LaMiaFinlandese"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Lilballz",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Lilballz"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Linak",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Linak"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Loki",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Loki_(Korean_Player)"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Mellisan",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Mellisan"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "MikeYeung",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/MikeYeung"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Misaya",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Misaya"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "MiSTakE",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/MiSTakE"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "MoMa",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/MoMa"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Moon",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Moon"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Move",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Move_(Korean_Player)"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Neon",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Neon"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "NIXWATER",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Nixwater"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Norskeren",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Norskeren"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Optimus",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Optimus"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Overpow",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Overpow"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Patrik",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Patrik"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "PDD",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/PDD"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Pilot",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Pilot"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Pirean",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Pirean"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "QTV",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/QTV"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Reapered",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Reapered"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Saint",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Saint_(Korean_Player)"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Salce",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Salce"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Scarra",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Scarra"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Shadow",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Shadow_(Argentinian_Player)"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Shushei",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Shushei"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Shy",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Shy"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Snoopeh",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Snoopeh"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "SnowFlower",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/SnowFlower"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Space",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Space"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Ssong",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Ssong"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Stanley",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Stanley"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Stomaged",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Stomaged"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Sword",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Sword"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Tenacity",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Tenacity"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "TheRainMan",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/TheRainMan"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Trashy",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Trashy"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "UNFORGIVEN",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/UNFORGIVEN"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Vardags",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Vardags"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Violet",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Violet"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Voyboy",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Voyboy"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "WeiXiao",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/WeiXiao"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Werlyb",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Werlyb"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Westrice",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Westrice"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "WhiteLotus",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/WhiteLotus"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Woolite",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Woolite"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Xaxus",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Xaxus"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "XiaoXiao",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/XiaoXiao"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "yellowpete",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/yellowpete"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Zeitnot",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Zeitnot"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Zero",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Zero_(Korean_Player)"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "Zhuo",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Zhuo"
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "name": "zig",
+      "status": "unavailable",
+      "candidates": 0,
+      "errors": [
+        {
+          "provider": "liquid",
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/zig"
+        }
+      ]
+    }
+  ]
+}

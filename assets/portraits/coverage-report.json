@@ -1,13 +1,11 @@
 {
-  "importedLocal": 1107,
-  "localBytes": 11729318,
+  "importedLocal": 1142,
+  "newLocal": 5,
+  "newRemote": 1,
+  "localBytes": 12170174,
   "playerCards": 894,
   "playerCardsWithLocal": 791,
   "coachCards": 188,
-  "coachCardsWithLocal": 45,
-  "linkedProfiles": 22,
-  "unavailableSources": 4,
-  "manifestChecks": 1107,
-  "coachCoreChecks": 6284,
-  "scriptCount": 6
+  "coachCardsWithLocal": 80,
+  "linkedProfiles": 23
 }
