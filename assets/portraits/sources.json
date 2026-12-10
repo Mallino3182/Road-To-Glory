@@ -1,0 +1,210 @@
+{
+  "commons": [
+    {
+      "role": "coach",
+      "name": "메시",
+      "slug": "messi",
+      "file": "Lionel Messi 2018.jpg",
+      "year": 2018,
+      "author": "Ekaterina Laut / soccer.ru",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "role": "coach",
+      "name": "호날두",
+      "slug": "ronaldo",
+      "file": "Cristiano Ronaldo 2018.jpg",
+      "year": 2018,
+      "author": "Anna Nessi / soccer.ru",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "role": "coach",
+      "name": "kkOma",
+      "slug": "kkoma-2015",
+      "file": "KkOma at 2015 League of Legends World Championship.jpg",
+      "year": 2015,
+      "author": "Bruce Liu",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "role": "coach",
+      "name": "kkOma",
+      "slug": "kkoma-2024",
+      "file": "Kkoma 2024 post-match interview.jpg",
+      "year": 2024
+    },
+    {
+      "role": "coach",
+      "name": "Bengi",
+      "slug": "bengi-profile",
+      "file": "Bengi 2017 interview.jpg",
+      "year": 2017
+    },
+    {
+      "role": "player",
+      "name": "Bengi",
+      "slug": "bengi-2015",
+      "file": "2015 롤챔스 코리아 스프링 우승팀 SKT T1 인터뷰 (배성웅).jpg",
+      "year": 2015
+    },
+    {
+      "role": "player",
+      "name": "Mata",
+      "slug": "mata-2015",
+      "file": "Mata in 2015 LPL Summer.jpeg",
+      "year": 2015
+    },
+    {
+      "role": "player",
+      "name": "Chovy",
+      "slug": "chovy-2025",
+      "file": "Chovy MSI 2025 (cropped).jpg",
+      "year": 2025
+    },
+    {
+      "role": "player",
+      "name": "Chovy",
+      "slug": "chovy-2023",
+      "file": "Chovy Season Kickoff 2023.jpg",
+      "year": 2023
+    },
+    {
+      "role": "player",
+      "name": "Ruler",
+      "slug": "ruler-2022",
+      "file": "GEN Ruler 2022.jpg",
+      "year": 2022
+    },
+    {
+      "role": "player",
+      "name": "Peanut",
+      "slug": "peanut-2019",
+      "file": "GEN Peanut 2019.jpg",
+      "year": 2019
+    }
+  ],
+  "channels": [
+    {
+      "role": "coach",
+      "name": "아야츠노 유니",
+      "handle": "ayatsunoyuni",
+      "expected": "유니"
+    },
+    {
+      "role": "coach",
+      "name": "사키하네 후야",
+      "handle": "sakihanechannel",
+      "expected": "후야"
+    },
+    {
+      "role": "coach",
+      "name": "시라유키 히나",
+      "handle": "shirayukihina",
+      "expected": "히나"
+    },
+    {
+      "role": "coach",
+      "name": "네네코 마시로",
+      "handle": "neneko_mashiro",
+      "expected": "마시로"
+    },
+    {
+      "role": "coach",
+      "name": "아카네 리제",
+      "handle": "akanelize",
+      "expected": "리제"
+    },
+    {
+      "role": "coach",
+      "name": "아라하시 타비",
+      "handle": "arahashitabi",
+      "expected": "타비"
+    },
+    {
+      "role": "coach",
+      "name": "텐코 시부키",
+      "handle": "tenkoshibuki",
+      "expected": "시부키"
+    },
+    {
+      "role": "coach",
+      "name": "아오쿠모 린",
+      "handle": "aokumorin",
+      "expected": "린"
+    },
+    {
+      "role": "coach",
+      "name": "하나코 나나",
+      "handle": "hanako_nana",
+      "expected": "나나"
+    },
+    {
+      "role": "coach",
+      "name": "유즈하 리코",
+      "handle": "yuzuhariko",
+      "expected": "리코"
+    },
+    {
+      "role": "coach",
+      "name": "아이네",
+      "handle": "ine_",
+      "expected": "아이네"
+    },
+    {
+      "role": "coach",
+      "name": "징버거",
+      "handle": "jingburger",
+      "expected": "징버거"
+    },
+    {
+      "role": "coach",
+      "name": "릴파",
+      "handle": "lilpa",
+      "expected": "릴파"
+    },
+    {
+      "role": "coach",
+      "name": "주르르",
+      "handle": "ju_ruru",
+      "expected": "주르르"
+    },
+    {
+      "role": "coach",
+      "name": "고세구",
+      "handle": "gosegu",
+      "expected": "고세구"
+    },
+    {
+      "role": "coach",
+      "name": "비챤",
+      "handle": "viichan116",
+      "expected": "비챤"
+    },
+    {
+      "role": "coach",
+      "name": "아리사",
+      "handle": "Aesther_Arisa",
+      "expected": "아리사"
+    },
+    {
+      "role": "coach",
+      "name": "카린",
+      "handle": "Aesther_Karin",
+      "expected": "카린"
+    },
+    {
+      "role": "coach",
+      "name": "에리스",
+      "handle": "Aesther_Eris",
+      "expected": "에리스"
+    },
+    {
+      "role": "coach",
+      "name": "엘리",
+      "handle": "Aesther_Ellie",
+      "expected": "엘리"
+    }
+  ],
+  "notes": "Local rehosting is allowed only when the Commons file API confirms CC BY, CC BY-SA, CC0 or public domain. Official channel avatars are remote reference candidates, not redistributed assets."
+}
