@@ -3,7 +3,7 @@ const fs=require("node:fs"),assert=require("node:assert/strict"),path=require("n
 const root=path.join(__dirname,".."),read=p=>fs.readFileSync(path.join(root,p),"utf8");
 const s=read("index.html"),legacy=read("legacy-v0.6.18.html"),sw=read("sw.js");
 for(const m of s.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g))new Function(m[1]);new Function(sw);
-assert(s.includes("<title>RTG | Road to Glory v0.7.8</title>"));assert(s.includes("const STORE='rtg-v070-save'"));assert(legacy.includes("const STORE='rtg-v060-save'"));assert(s.includes("legacy-v0.6.18.html"));assert(s.includes("(function install71()"));
+assert(s.includes("<title>RTG | Road to Glory v0.7.9</title>"));assert(s.includes("const STORE='rtg-v070-save'"));assert(legacy.includes("const STORE='rtg-v060-save'"));assert(s.includes("legacy-v0.6.18.html"));assert(s.includes("(function install71()"));
 const data=JSON.parse(read("assets/portraits/index.json"));for(const a of data.entries)if(a.local){const p=path.resolve(root,a.local);assert(p.startsWith(path.resolve(root,"assets/portraits")+path.sep));const bytes=fs.readFileSync(p);assert(bytes.subarray(0,4).toString()==="RIFF"&&bytes.subarray(8,12).toString()==="WEBP");if(a.sha256)assert.equal(require("node:crypto").createHash("sha256").update(bytes).digest("hex"),a.sha256)}
 const fake=new Map([["rtg-v060-save","legacy"],["rtg07-synergy-preview-save",JSON.stringify({version:"0.6.3",S:{coachMode07:true},roster:Array(5).fill(null)})]]);const mig=[...s.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].find(m=>m[1].includes("function migrateRTG070"));assert(mig);new Function("localStorage",mig[1])({getItem:k=>fake.get(k)??null,setItem:(k,v)=>fake.set(k,v)});assert.equal(fake.get("rtg-v060-save"),"legacy");assert.equal(fake.get("rtg-v070-save"),fake.get("rtg07-synergy-preview-save"));
 console.log("Production HTML, legacy storage, and "+data.entries.filter(a=>a.local).length+" WebP hashes verified.");
@@ -49,12 +49,12 @@ assert(desktop16.includes('html:not(.mobile63) body>main,html:not(.mobile63) bod
 assert(desktop16.includes('width:100%;max-width:100%;margin-inline:auto;padding-inline:var(--desktopGutter16)'));
 assert(desktop16.includes('repeat(auto-fill,minmax(clamp(88px,5.6vw,144px),1fr))'));
 assert(desktop16.includes('repeat(auto-fill,minmax(clamp(158px,10vw,220px),1fr))'));
-assert([...desktop16.matchAll(/^([^\n{}]+)\{/gm)].filter(m=>!m[1].startsWith('@')).every(m=>m[1].split(',').every(x=>x.trim().startsWith('html:not(.mobile63)'))));
+assert([...desktop16.matchAll(/^([^\n{}]+)\{/gm)].filter(m=>!m[1].startsWith('@')).every(m=>m[1].split(/,(?![^()]*\))/).every(x=>x.trim().startsWith('html:not(.mobile63)'))));
 console.log('Fluid desktop width, adaptive grids and mobile preview isolation verified.');
 
 const comfort17=s.match(/<style id="desktopComfort17">([\s\S]*?)<\/style>/)[1];
 assert(comfort17.includes('@media(min-width:701px)'));
-assert([...comfort17.matchAll(/^([^\n{}]+)\{/gm)].filter(m=>!m[1].startsWith('@')).every(m=>m[1].split(',').every(x=>x.trim().startsWith('html:not(.mobile63)'))));
+assert([...comfort17.matchAll(/^([^\n{}]+)\{/gm)].filter(m=>!m[1].startsWith('@')).every(m=>m[1].split(/,(?![^()]*\))/).every(x=>x.trim().startsWith('html:not(.mobile63)'))));
 assert(comfort17.includes('grid-template-rows:18px var(--draftCard17) var(--draftCard17)'));
 assert(comfort17.includes('grid-template-columns:repeat(6,minmax(0,1fr))'));
 assert(comfort17.includes('@media(min-width:701px) and (max-width:900px)'));
@@ -66,3 +66,21 @@ for(const w of [768,900,1024,1366,1920,2560,3440]){
  assert((available-8*4)/5>=100);
 }
 console.log('Desktop draft/market responsive size bounds, six-slot grid and mobile isolation verified.');
+
+const type18=s.match(/<style id="responsiveTypography18">([\s\S]*?)<\/style>/)[1];
+const typeCore18=new Function(s.split('// TYPE18 CORE START')[1].split('// TYPE18 CORE END')[0]+";return {normalizeType18,typeOptions18}")();
+assert.deepEqual(typeCore18.typeOptions18.map(x=>x[0]),['auto','100','125','150']);
+assert.equal(typeCore18.normalizeType18(null),'auto');assert.equal(typeCore18.normalizeType18('bad'),'auto');assert.equal(typeCore18.normalizeType18('150'),'150');
+assert(type18.includes(':root{--rtgTextScale18:1}'));
+assert([...type18.matchAll(/^([^\n{}]+)\{/gm)].filter(m=>!m[1].startsWith('@')&&m[1]!==':root').every(m=>m[1].split(/,(?![^()]*\))/).every(x=>x.trim().startsWith('html:not(.mobile63)'))));
+assert((s.match(/font-size:\s*calc\(\d+(?:\.\d+)?px \* var\(--rtgTextScale18,1\)\)/g)||[]).length>700);
+assert(s.includes("localStorage.setItem('rtg-pc-type18',typeMode18)"));
+assert(s.includes('data-rtg-type18="125"')&&s.includes('data-rtg-type18="150"'));
+const breaks18=[...type18.matchAll(/@media\(min-width:(\d+)px\)\{html:not\(\.mobile63\)\{--rtgAutoScale18:([\d.]+)\}\}/g)].map(m=>[+m[1],+m[2]]);
+assert.deepEqual(breaks18,[[1200,1.2],[1600,1.3],[2200,1.42],[3000,1.5]]);
+for(const [w,expected] of [[390,1],[768,1.12],[1366,1.2],[1920,1.3],[2560,1.42],[3840,1.5]]){
+ const scale=w<701?1:breaks18.filter(a=>a[0]<=w).at(-1)?.[1]??1.12;assert.equal(scale,expected);
+ const h=Math.max(50,Math.min(64,w*.03),48*scale),font=Math.max(13,Math.min(17,w*.0082),14*scale),sub=Math.max(11,Math.min(14,w*.0066),11*scale);
+ if(w>=701)assert(font*1.15+sub*1.1+10<=h);
+}
+console.log('Responsive typography, manual preference normalization, draft text fit and mobile isolation verified.');
