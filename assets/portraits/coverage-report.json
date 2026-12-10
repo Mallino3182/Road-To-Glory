@@ -1,12 +1,12 @@
 {
-  "importedLocal": 1267,
-  "newLocal": 9,
+  "importedLocal": 1277,
+  "newLocal": 10,
   "newRemote": 0,
-  "localBytes": 13493734,
+  "localBytes": 13602950,
   "playerCards": 894,
-  "playerCardsWithLocal": 873,
+  "playerCardsWithLocal": 875,
   "coachCards": 188,
-  "coachCardsWithLocal": 134,
+  "coachCardsWithLocal": 142,
   "linkedProfiles": 23,
   "invalidLocal": 0,
   "invalidFiles": [],
@@ -23,20 +23,6 @@
       "year": 2017,
       "team": "GAM",
       "region": "VCS",
-      "alias": null
-    },
-    {
-      "name": "KonKwon",
-      "year": 2016,
-      "team": "NRG",
-      "region": "LCS",
-      "alias": null
-    },
-    {
-      "name": "Hybrid",
-      "year": 2016,
-      "team": "G2",
-      "region": "LEC",
       "alias": null
     },
     {
@@ -167,12 +153,6 @@
       "team": "EDG"
     },
     {
-      "name": "RapidStar",
-      "kind": "coach",
-      "year": 2017,
-      "team": "SKT"
-    },
-    {
       "name": "빛돌",
       "kind": "creator",
       "year": null,
@@ -189,12 +169,6 @@
       "kind": "coach",
       "year": 2020,
       "team": "SN"
-    },
-    {
-      "name": "Shine",
-      "kind": "coach",
-      "year": 2022,
-      "team": "DRX"
     },
     {
       "name": "Fury",
@@ -281,36 +255,6 @@
       "team": "RTG"
     },
     {
-      "name": "Tabe",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Mata",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "DanDy",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "YoungBuck",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Ryu",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
       "name": "OnAir",
       "kind": "coach",
       "year": null,
@@ -318,12 +262,6 @@
     },
     {
       "name": "cCarter",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Easyhoon",
       "kind": "coach",
       "year": null,
       "team": "STAFF"
@@ -575,12 +513,6 @@
       "team": "EDG"
     },
     {
-      "name": "RapidStar",
-      "kind": "coach",
-      "year": 2017,
-      "team": "SKT"
-    },
-    {
       "name": "빛돌",
       "kind": "creator",
       "year": null,
@@ -599,12 +531,6 @@
       "team": "SN"
     },
     {
-      "name": "Shine",
-      "kind": "coach",
-      "year": 2022,
-      "team": "DRX"
-    },
-    {
       "name": "Fury",
       "kind": "coach",
       "year": 2020,
@@ -617,36 +543,6 @@
       "team": "SN"
     },
     {
-      "name": "Tabe",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Mata",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "DanDy",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "YoungBuck",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Ryu",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
       "name": "OnAir",
       "kind": "coach",
       "year": null,
@@ -654,12 +550,6 @@
     },
     {
       "name": "cCarter",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Easyhoon",
       "kind": "coach",
       "year": null,
       "team": "STAFF"

@@ -1,12 +1,12 @@
 {
-  "importedLocal": 1267,
-  "newLocal": 9,
+  "importedLocal": 1277,
+  "newLocal": 10,
   "newRemote": 0,
-  "localBytes": 13493734,
+  "localBytes": 13602950,
   "playerCards": 894,
-  "playerCardsWithLocal": 873,
+  "playerCardsWithLocal": 875,
   "coachCards": 188,
-  "coachCardsWithLocal": 134,
+  "coachCardsWithLocal": 142,
   "linkedProfiles": 23,
   "invalidLocal": 0,
   "invalidFiles": [],
@@ -23,20 +23,6 @@
       "year": 2017,
       "team": "GAM",
       "region": "VCS",
-      "alias": null
-    },
-    {
-      "name": "KonKwon",
-      "year": 2016,
-      "team": "NRG",
-      "region": "LCS",
-      "alias": null
-    },
-    {
-      "name": "Hybrid",
-      "year": 2016,
-      "team": "G2",
-      "region": "LEC",
       "alias": null
     },
     {
@@ -167,12 +153,6 @@
       "team": "EDG"
     },
     {
-      "name": "RapidStar",
-      "kind": "coach",
-      "year": 2017,
-      "team": "SKT"
-    },
-    {
       "name": "빛돌",
       "kind": "creator",
       "year": null,
@@ -189,12 +169,6 @@
       "kind": "coach",
       "year": 2020,
       "team": "SN"
-    },
-    {
-      "name": "Shine",
-      "kind": "coach",
-      "year": 2022,
-      "team": "DRX"
     },
     {
       "name": "Fury",
@@ -281,36 +255,6 @@
       "team": "RTG"
     },
     {
-      "name": "Tabe",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Mata",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "DanDy",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "YoungBuck",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Ryu",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
       "name": "OnAir",
       "kind": "coach",
       "year": null,
@@ -318,12 +262,6 @@
     },
     {
       "name": "cCarter",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Easyhoon",
       "kind": "coach",
       "year": null,
       "team": "STAFF"
@@ -575,12 +513,6 @@
       "team": "EDG"
     },
     {
-      "name": "RapidStar",
-      "kind": "coach",
-      "year": 2017,
-      "team": "SKT"
-    },
-    {
       "name": "빛돌",
       "kind": "creator",
       "year": null,
@@ -599,12 +531,6 @@
       "team": "SN"
     },
     {
-      "name": "Shine",
-      "kind": "coach",
-      "year": 2022,
-      "team": "DRX"
-    },
-    {
       "name": "Fury",
       "kind": "coach",
       "year": 2020,
@@ -617,36 +543,6 @@
       "team": "SN"
     },
     {
-      "name": "Tabe",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Mata",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "DanDy",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "YoungBuck",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Ryu",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
       "name": "OnAir",
       "kind": "coach",
       "year": null,
@@ -654,12 +550,6 @@
     },
     {
       "name": "cCarter",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Easyhoon",
       "kind": "coach",
       "year": null,
       "team": "STAFF"
@@ -818,57 +708,63 @@
   "accepted": [
     {
       "role": "coach",
-      "name": "cvMax",
-      "source": "https://lol.fandom.com/wiki/cvMax",
-      "local": "./assets/portraits/coach/ref-cvmax-2019-85328862cc54.webp"
+      "name": "DanDy",
+      "source": "https://lol.fandom.com/wiki/DanDy",
+      "local": "./assets/portraits/coach/ref-dandy-2022-a56f4cee9601.webp"
     },
     {
       "role": "coach",
-      "name": "Daeny",
-      "source": "https://lol.fandom.com/wiki/Daeny",
-      "local": "./assets/portraits/coach/ref-daeny-2021-c2fafd0412ee.webp"
+      "name": "Easyhoon",
+      "source": "https://lol.fandom.com/wiki/Easyhoon",
+      "local": "./assets/portraits/coach/ref-easyhoon-2024-8e56ada95a6d.webp"
     },
     {
       "role": "coach",
-      "name": "PraY",
-      "source": "https://www.youtube.com/channel/UCSzHok6X5qXEO7cjvVnE62g",
-      "local": "./assets/portraits/coach/ref-pray-profile-9a2c463d88ff.webp"
+      "name": "Mata",
+      "source": "https://lol.fandom.com/wiki/Mata",
+      "local": "./assets/portraits/coach/ref-mata-2025-b83884ef0eab.webp"
     },
     {
       "role": "coach",
-      "name": "롤한입",
-      "source": "https://www.youtube.com/channel/UC6ZeliIDAOqjz5u-_1g0iRg",
-      "local": "./assets/portraits/coach/ref-profile-profile-9368d9885afb.webp"
+      "name": "RapidStar",
+      "source": "https://lol.fandom.com/wiki/RapidStar",
+      "local": "./assets/portraits/coach/ref-rapidstar-2019-c1d246a6fdc0.webp"
+    },
+    {
+      "role": "coach",
+      "name": "Ryu",
+      "source": "https://lol.fandom.com/wiki/Ryu",
+      "local": "./assets/portraits/coach/ref-ryu-2024-91337bbe3365.webp"
+    },
+    {
+      "role": "coach",
+      "name": "Shine",
+      "source": "https://lol.fandom.com/wiki/Shine_(Shin_Dong-wook)",
+      "local": "./assets/portraits/coach/ref-shine-2022-837f6bf8d22f.webp"
+    },
+    {
+      "role": "coach",
+      "name": "Tabe",
+      "source": "https://lol.fandom.com/wiki/Tabe",
+      "local": "./assets/portraits/coach/ref-tabe-2021-9051cd2e5547.webp"
+    },
+    {
+      "role": "coach",
+      "name": "YoungBuck",
+      "source": "https://lol.fandom.com/wiki/YoungBuck",
+      "local": "./assets/portraits/coach/ref-youngbuck-2021-e7b8282a928a.webp"
     },
     {
       "role": "player",
-      "name": "Apollo",
-      "source": "https://lol.fandom.com/wiki/Apollo_(Apollo_Price)",
-      "local": "./assets/portraits/player/ref-apollo-2015-a96c0d10b907.webp"
+      "name": "Hybrid",
+      "source": "https://lol.fandom.com/wiki/Hybrid_(Glenn_Doornenbal)",
+      "local": "./assets/portraits/player/ref-hybrid-2016-dd24433e97ff.webp"
     },
     {
       "role": "player",
-      "name": "Moon",
-      "source": "https://lol.fandom.com/wiki/Galen",
-      "local": "./assets/portraits/player/ref-moon-2017-30183d407b21.webp"
-    },
-    {
-      "role": "player",
-      "name": "Space",
-      "source": "https://lol.fandom.com/wiki/Space_(Seon_Ho-san)",
-      "local": "./assets/portraits/player/ref-space-profile-53cfe98d93b4.webp"
-    },
-    {
-      "role": "player",
-      "name": "Sword",
-      "source": "https://lol.fandom.com/wiki/Sw0rd",
-      "local": "./assets/portraits/player/ref-sword-2022-1908f514efa0.webp"
-    },
-    {
-      "role": "player",
-      "name": "zig",
-      "source": "https://lol.fandom.com/wiki/zig",
-      "local": "./assets/portraits/player/ref-zig-2017-e7a866d072cc.webp"
+      "name": "KonKwon",
+      "source": "https://lol.fandom.com/wiki/KonKwon",
+      "local": "./assets/portraits/player/ref-konkwon-2016-d806030480f4.webp"
     }
   ],
   "results": [
@@ -916,29 +812,10 @@
     },
     {
       "role": "coach",
-      "name": "cvMax",
-      "status": "imported",
-      "source": "https://lol.fandom.com/wiki/cvMax",
-      "year": 2019
-    },
-    {
-      "role": "coach",
-      "name": "Daeny",
-      "status": "imported",
-      "source": "https://lol.fandom.com/wiki/Daeny",
-      "year": 2021
-    },
-    {
-      "role": "coach",
       "name": "DanDy",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/DanDy"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/DanDy",
+      "year": 2022
     },
     {
       "role": "coach",
@@ -973,14 +850,9 @@
     {
       "role": "coach",
       "name": "Easyhoon",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Easyhoon"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Easyhoon",
+      "year": 2024
     },
     {
       "role": "coach",
@@ -1002,7 +874,7 @@
       "errors": [
         {
           "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Helper"
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Helper_(Korean_player)"
         }
       ]
     },
@@ -1086,21 +958,16 @@
       "errors": [
         {
           "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Maokai"
+          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Maokai_(Chinese_coach)"
         }
       ]
     },
     {
       "role": "coach",
       "name": "Mata",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Mata"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Mata",
+      "year": 2025
     },
     {
       "role": "coach",
@@ -1116,57 +983,24 @@
     },
     {
       "role": "coach",
-      "name": "PraY",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/PraY"
-        }
-      ]
-    },
-    {
-      "role": "coach",
-      "name": "PraY",
-      "status": "imported",
-      "source": "https://www.youtube.com/channel/UCSzHok6X5qXEO7cjvVnE62g"
-    },
-    {
-      "role": "coach",
       "name": "RapidStar",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/RapidStar"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/RapidStar",
+      "year": 2019
     },
     {
       "role": "coach",
       "name": "Ryu",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Ryu"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Ryu",
+      "year": 2024
     },
     {
       "role": "coach",
       "name": "Shine",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Shine"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Shine_(Shin_Dong-wook)",
+      "year": 2022
     },
     {
       "role": "coach",
@@ -1195,26 +1029,16 @@
     {
       "role": "coach",
       "name": "Tabe",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Tabe"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Tabe",
+      "year": 2021
     },
     {
       "role": "coach",
       "name": "YoungBuck",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/YoungBuck"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/YoungBuck",
+      "year": 2021
     },
     {
       "role": "coach",
@@ -1233,12 +1057,6 @@
       "name": "김진우",
       "status": "unavailable",
       "reason": "unverified candidate channel"
-    },
-    {
-      "role": "coach",
-      "name": "롤한입",
-      "status": "imported",
-      "source": "https://www.youtube.com/channel/UC6ZeliIDAOqjz5u-_1g0iRg"
     },
     {
       "role": "coach",
@@ -1269,13 +1087,6 @@
       "name": "텔론",
       "status": "unavailable",
       "reason": "404 Client Error: Not Found for url: https://www.youtube.com/@telon"
-    },
-    {
-      "role": "player",
-      "name": "Apollo",
-      "status": "imported",
-      "source": "https://lol.fandom.com/wiki/Apollo_(Apollo_Price)",
-      "year": 2015
     },
     {
       "role": "player",
@@ -1328,14 +1139,9 @@
     {
       "role": "player",
       "name": "Hybrid",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Hybrid"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/Hybrid_(Glenn_Doornenbal)",
+      "year": 2016
     },
     {
       "role": "player",
@@ -1352,14 +1158,9 @@
     {
       "role": "player",
       "name": "KonKwon",
-      "status": "unavailable",
-      "candidates": 0,
-      "errors": [
-        {
-          "provider": "liquid",
-          "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/KonKwon"
-        }
-      ]
+      "status": "imported",
+      "source": "https://lol.fandom.com/wiki/KonKwon",
+      "year": 2016
     },
     {
       "role": "player",
@@ -1423,13 +1224,6 @@
     },
     {
       "role": "player",
-      "name": "Moon",
-      "status": "imported",
-      "source": "https://lol.fandom.com/wiki/Galen",
-      "year": 2017
-    },
-    {
-      "role": "player",
       "name": "Optimus",
       "status": "unavailable",
       "candidates": 0,
@@ -1475,20 +1269,6 @@
           "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/Shadow_(Argentinian_Player)"
         }
       ]
-    },
-    {
-      "role": "player",
-      "name": "Space",
-      "status": "imported",
-      "source": "https://lol.fandom.com/wiki/Space_(Seon_Ho-san)",
-      "year": null
-    },
-    {
-      "role": "player",
-      "name": "Sword",
-      "status": "imported",
-      "source": "https://lol.fandom.com/wiki/Sw0rd",
-      "year": 2022
     },
     {
       "role": "player",
@@ -1549,13 +1329,6 @@
           "reason": "403 Client Error: Forbidden for url: https://liquipedia.net/leagueoflegends/XiaoXiao"
         }
       ]
-    },
-    {
-      "role": "player",
-      "name": "zig",
-      "status": "imported",
-      "source": "https://lol.fandom.com/wiki/zig",
-      "year": 2017
     }
   ]
 }
