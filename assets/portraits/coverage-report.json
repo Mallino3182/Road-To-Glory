@@ -1,30 +1,16 @@
 {
-  "importedLocal": 1229,
-  "newLocal": 21,
+  "importedLocal": 1258,
+  "newLocal": 29,
   "newRemote": 0,
-  "localBytes": 13084634,
+  "localBytes": 13400652,
   "playerCards": 894,
-  "playerCardsWithLocal": 862,
+  "playerCardsWithLocal": 868,
   "coachCards": 188,
-  "coachCardsWithLocal": 106,
+  "coachCardsWithLocal": 130,
   "linkedProfiles": 23,
   "invalidLocal": 0,
   "invalidFiles": [],
   "remainingPlayerCards": [
-    {
-      "name": "UNFORGIVEN",
-      "year": 2022,
-      "team": "MAD",
-      "region": "LEC",
-      "alias": null
-    },
-    {
-      "name": "Dreams",
-      "year": 2020,
-      "team": "S04",
-      "region": "LEC",
-      "alias": null
-    },
     {
       "name": "Shadow",
       "year": 2020,
@@ -37,20 +23,6 @@
       "year": 2019,
       "team": "GRF",
       "region": "LCK",
-      "alias": null
-    },
-    {
-      "name": "Crownshot",
-      "year": 2019,
-      "team": "SK",
-      "region": "LEC",
-      "alias": null
-    },
-    {
-      "name": "Dreams",
-      "year": 2019,
-      "team": "SK",
-      "region": "LEC",
       "alias": null
     },
     {
@@ -79,13 +51,6 @@
       "year": 2016,
       "team": "NRG",
       "region": "LCS",
-      "alias": null
-    },
-    {
-      "name": "Emperor",
-      "year": 2016,
-      "team": "G2",
-      "region": "LEC",
       "alias": null
     },
     {
@@ -227,13 +192,6 @@
       "team": "CJF",
       "region": "LCK",
       "alias": null
-    },
-    {
-      "name": "ackerman",
-      "year": 2014,
-      "team": "LMQ",
-      "region": "LCS",
-      "alias": null
     }
   ],
   "remainingCoachCards": [
@@ -256,18 +214,6 @@
       "team": "SKT"
     },
     {
-      "name": "PoohManDu",
-      "kind": "coach",
-      "year": 2021,
-      "team": "DK"
-    },
-    {
-      "name": "Roach",
-      "kind": "coach",
-      "year": 2024,
-      "team": "T1"
-    },
-    {
       "name": "빛돌",
       "kind": "creator",
       "year": null,
@@ -275,12 +221,6 @@
     },
     {
       "name": "포니",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
-      "name": "저라뎃",
       "kind": "creator",
       "year": null,
       "team": "CREATOR"
@@ -382,37 +322,13 @@
       "team": "RTG"
     },
     {
-      "name": "Score",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
       "name": "Tabe",
       "kind": "coach",
       "year": null,
       "team": "STAFF"
     },
     {
-      "name": "Bengi",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Dylan Falco",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
       "name": "Mata",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Cain",
       "kind": "coach",
       "year": null,
       "team": "STAFF"
@@ -442,18 +358,6 @@
       "team": "STAFF"
     },
     {
-      "name": "Heart",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Acorn",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
       "name": "OnAir",
       "kind": "coach",
       "year": null,
@@ -472,67 +376,7 @@
       "team": "STAFF"
     },
     {
-      "name": "Museong",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Minit",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Reignover",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Mithy",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "YamatoCannon",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Peter Dun",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Mac",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Moment",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
       "name": "Sky",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Sonstar",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Zaboutine",
       "kind": "coach",
       "year": null,
       "team": "STAFF"
@@ -580,12 +424,6 @@
       "team": "CREATOR"
     },
     {
-      "name": "감스트",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
       "name": "전용준",
       "kind": "creator",
       "year": null,
@@ -599,12 +437,6 @@
     },
     {
       "name": "김도",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
-      "name": "진영준",
       "kind": "creator",
       "year": null,
       "team": "CREATOR"
@@ -634,18 +466,6 @@
       "team": "CREATOR"
     },
     {
-      "name": "롤교매누이",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
-      "name": "롤읽남",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
       "name": "검을뽑아라",
       "kind": "creator",
       "year": null,
@@ -653,12 +473,6 @@
     },
     {
       "name": "롤모델",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
-      "name": "롤 사관학교",
       "kind": "creator",
       "year": null,
       "team": "CREATOR"
@@ -832,18 +646,6 @@
       "team": "SKT"
     },
     {
-      "name": "PoohManDu",
-      "kind": "coach",
-      "year": 2021,
-      "team": "DK"
-    },
-    {
-      "name": "Roach",
-      "kind": "coach",
-      "year": 2024,
-      "team": "T1"
-    },
-    {
       "name": "빛돌",
       "kind": "creator",
       "year": null,
@@ -851,12 +653,6 @@
     },
     {
       "name": "포니",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
-      "name": "저라뎃",
       "kind": "creator",
       "year": null,
       "team": "CREATOR"
@@ -886,37 +682,13 @@
       "team": "SN"
     },
     {
-      "name": "Score",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
       "name": "Tabe",
       "kind": "coach",
       "year": null,
       "team": "STAFF"
     },
     {
-      "name": "Bengi",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Dylan Falco",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
       "name": "Mata",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Cain",
       "kind": "coach",
       "year": null,
       "team": "STAFF"
@@ -946,18 +718,6 @@
       "team": "STAFF"
     },
     {
-      "name": "Heart",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Acorn",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
       "name": "OnAir",
       "kind": "coach",
       "year": null,
@@ -976,67 +736,7 @@
       "team": "STAFF"
     },
     {
-      "name": "Museong",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Minit",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Reignover",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Mithy",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "YamatoCannon",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Peter Dun",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Mac",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Moment",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
       "name": "Sky",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Sonstar",
-      "kind": "coach",
-      "year": null,
-      "team": "STAFF"
-    },
-    {
-      "name": "Zaboutine",
       "kind": "coach",
       "year": null,
       "team": "STAFF"
@@ -1084,12 +784,6 @@
       "team": "CREATOR"
     },
     {
-      "name": "감스트",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
       "name": "전용준",
       "kind": "creator",
       "year": null,
@@ -1103,12 +797,6 @@
     },
     {
       "name": "김도",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
-      "name": "진영준",
       "kind": "creator",
       "year": null,
       "team": "CREATOR"
@@ -1138,18 +826,6 @@
       "team": "CREATOR"
     },
     {
-      "name": "롤교매누이",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
-      "name": "롤읽남",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
       "name": "검을뽑아라",
       "kind": "creator",
       "year": null,
@@ -1157,12 +833,6 @@
     },
     {
       "name": "롤모델",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
-      "name": "롤 사관학교",
       "kind": "creator",
       "year": null,
       "team": "CREATOR"
