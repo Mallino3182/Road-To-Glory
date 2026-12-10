@@ -8,6 +8,9 @@ async function runScoutTests(html){
  const scout=new Function(core+';return RTGScout10')();
  equal(scout.weights.focus,[0,0,0,25,32,28,10,4,1],'focus weights');equal(scout.weights.deep,[0,0,0,3,7,15,42,26,7],'deep weights');
  assert(scout.rules.focus.charge===2&&scout.rules.deep.charge===4,'charges unchanged');
+ assert(scout.rules.focus.size===5&&scout.rules.deep.size===5,'both scouting modes show five target-role candidates');
+ assert(scout.rules.focus.affordable===1&&scout.rules.deep.affordable===2&&scout.rules.deep.premium===2,'guarantees unchanged');
+ assert(html.includes('2회 · 실매물 1+ / 5명')&&!html.includes('지정 포지션 2명')&&!html.includes('집중 · 2회 / 2명'),'focus UI count matches core');
  assert(html.includes('const TIER=[3,6,12,21,26,22,6,3,1]')&&html.includes("const STORE='rtg-v070-save'")&&html.includes("const V='0.6.3'"),'regular odds and save versions unchanged');
  const start=html.indexOf('const RTGSynergy08='),end=html.indexOf('if(typeof module!=="undefined"&&module.exports)',start);
  const syn=new Function(html.slice(start,end)+';return RTGSynergy08')();
@@ -57,7 +60,7 @@ async function runScoutTests(html){
  m.setPool(tiny);await m.scout(true);let a=m.state();assert(a.ask===1&&a.rerolls===10&&a.counter===0&&a.shop.length===1,'cancel costs and RNG unchanged');
  m.setPool([]);await m.scout(true);a=m.state();assert(a.rerolls===10&&a.counter===0&&a.calls===1,'empty costs unchanged');
  m.setPool(top);await m.scout(true);a=m.state();assert(a.rerolls===6&&a.counter===1&&a.shop.length===6&&a.lockedKey===key(foreign)&&a.shopMode==='deep','live deep charges once, foreign lock extra');
- await m.scout(false);a=m.state();assert(a.rerolls===4&&a.counter===2&&a.shop.length===3,'live focus charges once');
+ await m.scout(false);a=m.state();assert(a.rerolls===4&&a.counter===2&&a.shop.length===6&&a.shop.filter(p=>p.role===0).length===5,'live focus charges once and shows five plus foreign lock');
  m.setPool(tiny);m.setAllow(true);await m.scout(true);a=m.state();assert(a.rerolls===0&&a.counter===3&&a.shop.length===4&&a.ask===2,'confirmed shortage charges once');
  await m.scout(true);assert(m.state().counter===3,'insufficient rolls no charge');
  return {rolls,actualRoster:all.length,budget8:Object.fromEntries(Object.entries(summary).map(([m,x])=>[m,{affordable:x.aff/x.rolls,premium:x.high/x.rolls,rolls:x.rolls}]))};
