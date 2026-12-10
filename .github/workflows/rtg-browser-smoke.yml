@@ -1,0 +1,23 @@
+name: RTG browser smoke test (v0.6.16)
+on:
+  push:
+    branches: ['qa/browser-smoke-0616']
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright
+      - run: node qa/browser-smoke.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rtg-browser-qa-0616
+          path: qa-results/
+          retention-days: 7
