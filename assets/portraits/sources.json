@@ -94,8 +94,8 @@
     {
       "role": "coach",
       "name": "사키하네 후야",
-      "handle": "sakihanechannel",
-      "expected": "후야"
+      "expected": "후야",
+      "channelId": "UC0YQnenKBCu5sGb7H61n6HA"
     },
     {
       "role": "coach",
@@ -204,7 +204,31 @@
       "name": "엘리",
       "handle": "Aesther_Ellie",
       "expected": "엘리"
+    },
+    {
+      "role": "coach",
+      "name": "시즈키 토아",
+      "handle": "ShizukiToa",
+      "expected": "토아"
+    },
+    {
+      "role": "coach",
+      "name": "코가네 랑",
+      "handle": "coganerang",
+      "expected": "코가네 랑"
+    },
+    {
+      "role": "coach",
+      "name": "하나요 히요리",
+      "handle": "hanayo-hiyori",
+      "expected": "히요리"
+    },
+    {
+      "role": "coach",
+      "name": "토키노 메리",
+      "handle": "tokino-mary",
+      "expected": "메리"
     }
   ],
-  "notes": "Local rehosting is allowed only when the Commons file API confirms CC BY, CC BY-SA, CC0 or public domain. Official channel avatars are remote reference candidates, not redistributed assets."
+  "notes": "Public redistribution: only approved sources with confirmed reuse rights. Official individual channel profile images are remote references; do not copy them into the public repository without permission."
 }
