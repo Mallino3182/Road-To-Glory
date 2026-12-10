@@ -4,7 +4,16 @@
    Before launch: verify historical affiliations, implement mandatory registration and
    shared reroll accounting, migrate legacy saves, attach real/custom portraits,
    integrate both-side draft/tactics/combat, then run full season QA.
-   Coach effect magnitudes and premium bonuses are initial tuning, not measured win rates. */
+   Coach effect magnitudes and premium bonuses are initial tuning, not measured win rates.
+   Broadcast background reference (not endorsement or actual coaching skill ratings):
+   https://www.osen.co.kr/article/G1111872558
+   https://m.inven.co.kr/webzine/wznews.php?idx=280667
+   https://v.daum.net/v/20220825171243777?s=print_news
+   https://www.khgames.co.kr/news/articleView.html?idxno=118218
+   https://www.playforum.net/news/articleView.html?idxno=634978
+   https://rallyt.kr/event/%EB%A9%B8%EB%A7%9D%EC%A0%84
+   https://rallyt.kr/category/chzzk/League_of_Legends
+   https://www.semorank.kr/ranking/chzzk-lol */
 const RTGCoach07=(function makeCoachCore07(){
 "use strict";
 // Development only: not imported by the production index.html.
@@ -66,8 +75,24 @@ const rows=[
 [2024,"Roach","T1",9,"side","포지션 활용","coach",[0,1,3,1,1,0]],
 [2021,"CorGi","EDG",9,"balanced","보좌의 기술","coach",[0,1,1,2,1,0]],
 [2026,"Mallino","RTG",8,"combo","쵸비는 증명한다","creator",[]],
-[null,"CloudTemplar","CREATOR",8,"macro","정글의 해설","creator",[0,0,1,3,1,0]],
+[null,"CloudTemplar","CREATOR",8,"macro","정글의 해설","creator",[0,2,0,-4,1,1]],
 [null,"LS","CREATOR",8,"meta","이론과 메타","creator",[3,4,2,-2,-2,0]],
+[null,"강퀴","CREATOR",9,"side","탑의 해석","creator",[1,2,3,-2,-1,-3]],
+[null,"빛돌","CREATOR",8,"meta","승부처 분석","creator",[3,3,0,-2,-2,-2]],
+[null,"포니","CREATOR",8,"combo","조합의 연결","creator",[3,1,3,-2,-3,-2]],
+[null,"GorillA","CREATOR",9,"manager","서포터의 시선","creator",[1,0,0,0,3,-4]],
+[null,"Helios","CREATOR",8,"macro","정글 동선 해설","creator",[0,2,2,-3,0,-1]],
+[null,"Huni","CREATOR",9,"attack","탑 주도권","creator",[0,0,3,2,-3,-2]],
+[null,"CptJack","CREATOR",8,"protect","원딜 생존 설계","creator",[1,1,1,-2,1,-2]],
+[null,"Ambition","CREATOR",10,"series","베테랑의 복기","creator",[0,0,1,1,-3,1]],
+[null,"Wolf","CREATOR",9,"combo","한타의 연결고리","creator",[2,0,0,1,0,-3]],
+[null,"MadLife","CREATOR",9,"attack","메이킹의 미학","creator",[1,0,2,2,-3,-2]],
+[null,"Dopa","CREATOR",10,"side","미드의 시간표","creator",[0,3,3,-1,-3,-2]],
+[null,"김민교","CREATOR",7,"manager","멸망전 팀빌딩","creator",[0,-2,0,-1,4,-1]],
+[null,"이상호","CREATOR",7,"balanced","스크림 조율","creator",[0,0,0,-1,2,-1]],
+[null,"저라뎃","CREATOR",8,"attack","정글의 첫 수","creator",[-1,0,3,1,-2,-1]],
+[null,"괴물쥐","CREATOR",7,"protect","바텀 성장 플랜","creator",[0,1,1,0,-1,-1]],
+[null,"파카","CREATOR",8,"flex","솔로랭크 변수","creator",[2,2,0,-1,-2,-1]],
 [2020,"Helper","SN",8,"manager","훈련의 디테일","coach",[0,1,1,0,4,0]],
 [2019,"Despa1r","FPX",7,"combo","교전의 조합","coach",[2,0,4,1,-1,0]],
 [2022,"Shine","DRX",7,"series","백스테이지의 전략","coach",[0,0,2,-1,1,4]],
@@ -86,9 +111,11 @@ const rows=[
 [null,"Rune","RTG",4,"manager","선수단 보좌","fictional",[]],
 [null,"Nox","RTG",4,"flex","챔피언 연구","fictional",[]]
 ];
+// CREATOR card roles describe public broadcast backgrounds; mechanics are fictional.
+const creatorSpecials={"CloudTemplar":["해설·분석",1,"vision","objective","mid",85,0.7,"정글러 시야 능력 85 이상이면 중반 오브젝트 보정."],"LS":["해설·분석",null,"adapt","draftQuality",null,85,0.65,"선수단 평균 적응력 85 이상이면 밴픽 평가 보정."],"강퀴":["해설·분석",0,"lane","siege","mid",85,0.8,"탑 라인전 85 이상이면 중반 사이드·공성 보정."],"빛돌":["해설·분석",null,"adapt","draftQuality",null,85,0.65,"팀 평균 적응력 85 이상이면 밴픽 분석 보정."],"포니":["해설·분석",null,"fight","draftQuality",null,85,0.7,"팀 평균 한타 85 이상, 조합 평가 72 이상이면 밴픽 보정."],"GorillA":["해설·분석",4,"vision","teamwork",null,85,0.8,"서포터 시야 85 이상이면 팀워크 보정."],"Helios":["해설·분석",1,"play","gank","early",85,0.8,"정글러 메이킹 85 이상이면 초반 갱킹 보정."],"Huni":["해설·분석",0,"lane","gank","early",85,0.8,"탑 라인전 85 이상이면 초반 주도권 보정."],"CptJack":["해설·분석",3,"stable","fight","late",85,0.8,"원딜 안정성 85 이상이면 후반 교전 보정."],"Ambition":["전직 프로",1,"macro","adapt",null,85,0.8,"정글러 운영 85 이상일 때 직전 세트 패배 후 대응 보정."],"Wolf":["전직 프로",4,"play","fight","mid",85,0.8,"서포터 메이킹 85 이상, 조합 평가 72 이상이면 중반 교전 보정."],"MadLife":["전직 프로",4,"play","fight","early",85,0.8,"서포터 메이킹 85 이상이면 초반 교전 보정."],"Dopa":["스트리머",2,"farm","siege","mid",85,0.8,"미드 성장 능력 85 이상이면 중반 사이드·공성 보정."],"김민교":["스트리머",null,"low","teamwork",null,82,0.75,"평균 저자원 능력 82 이상인 선수단에서 팀워크 보정."],"이상호":["스트리머",null,"stable","teamwork",null,83,0.7,"평균 안정성 83 이상인 선수단에서 팀워크 보정."],"저라뎃":["스트리머",1,"play","gank","early",85,0.8,"정글러 메이킹 85 이상이면 초반 갱킹 보정."],"괴물쥐":["스트리머",3,"farm","fight","late",85,0.8,"원딜 성장 능력 85 이상이면 후반 교전 보정."],"파카":["스트리머",null,"adapt","draftQuality",null,85,0.65,"팀 평균 적응력 85 이상이면 변칙 밴픽 보정."]};
 const coaches=rows.map(([year,name,team,cost,style,trait,kind,variant])=>{
- const mallino=name==="Mallino",stats=mallino?[94,91,96,76,84,87]:normalStats(cost,style,variant),s=styles[style];
- return {id:[year??"special",name.toLowerCase(),team].join("|"),year,name,team,cost,price:cost,style,kind,stats,ovr:Math.round(avg(stats)),trait,traitText:mallino?"선발 Chovy 등록 시 감독 능력치 증폭. 조합 설계 강점과 순간 교전 약점 유지.":s.trait[1],weakness:mallino?"전투 디테일 부족":null,base:{...s.base},draft:[...s.draft],premium:cost>=13,historicalVerification:kind==="coach"?"pending":null};
+ const mallino=name==="Mallino",stats=mallino?[94,91,96,76,84,87]:normalStats(cost,style,variant),s=styles[style],special=creatorSpecials[name];
+ return {id:[year??"special",name.toLowerCase(),team].join("|"),year,name,team,cost,price:cost,style,kind,stats,ovr:Math.round(avg(stats)),trait,traitText:mallino?"선발 Chovy 등록 시 감독 능력치 증폭. 조합 설계 강점과 순간 교전 약점 유지.":special?special[7]:s.trait[1],creatorType:mallino?"제작자":special?.[0]||null,weakness:mallino?"전투 디테일 부족":null,base:{...s.base},draft:[...s.draft],premium:cost>=13,historicalVerification:kind==="coach"?"pending":null};
 });
 const coachBudget=(spent,reserve=0)=>clamp(Math.floor(TOTAL_CAP-Math.max(0,spent)-Math.max(0,reserve)),0,MAX_COST);
 const playerBudget=cost=>Math.min(PLAYER_CAP,TOTAL_CAP-clamp(Number(cost)||MIN_COST,MIN_COST,MAX_COST));
@@ -115,7 +142,8 @@ function effect(coach,team=[],context={}){
  const s=statsFor(coach,team),chem=fit(coach,team),factor=.85+(chem-50)*.005,[draft,meta,tactics,ops,people,series]=s;
  const gain=v=>clamp((v-80)*.46*factor,-3,8),phase=context.phase||"mid",kind=coach.style;
  let trait=clamp((chem-74)/18,0,1)*(coach.cost<=8?1.35:.85)+(coach.premium?.38:0);
- let gank=gain(.55*tactics+.45*ops),fight=gain(.7*ops+.3*tactics),objective=gain(.65*ops+.2*meta+.15*tactics),siege=gain(.5*ops+.5*tactics),teamwork=gain(.8*people+.2*tactics),draftQuality=gain(.6*draft+.25*meta+.15*tactics),adapt=gain(.7*series+.3*tactics);
+ let gank=gain(.65*tactics+.20*ops+.15*meta),fight=gain(.55*ops+.25*tactics+.20*people),objective=gain(.55*ops+.30*meta+.15*people),siege=gain(.50*tactics+.30*ops+.20*meta),teamwork=gain(.8*people+.2*tactics),draftQuality=gain(.6*draft+.25*meta+.15*tactics),adapt=gain(.7*series+.3*tactics);
+ const special=coach.kind==="creator"?creatorSpecials[coach.name]:null;if(special)trait*=.7;
  if(kind==="attack"&&phase==="early")gank+=trait;
  if(kind==="protect"&&phase==="late")fight+=trait;
  if(kind==="macro"){objective+=trait;siege+=trait*.45}
@@ -125,9 +153,15 @@ function effect(coach,team=[],context={}){
  if(kind==="combo"&&Number(context.composition??75)>=72){draftQuality+=trait;siege+=trait*.35}
  if(kind==="series"&&context.previousLoss)adapt+=trait;
  if(kind==="balanced"){teamwork+=trait*.5;objective+=trait*.5}
+ let specialActive=false;
+ if(special){
+  const [,role,skill,target,when,min,bonus]=special,ps=team.filter(Boolean),player=role===null?null:ps.find(p=>p.role===role)||(ps.length===5?ps[role]:null),score=role===null?(ps.length?profileScore(ps,skill):0):player?profileScore([player],skill):0;
+  const needsComp=coach.name==="포니"||coach.name==="Wolf",eligible=score>=min&&(!when||phase===when)&&(!needsComp||Number(context.composition??75)>=72)&&(target!=="adapt"||context.previousLoss);
+  if(eligible){specialActive=true;const b=bonus*clamp(.8+(chem-75)*.015,.6,1.15);switch(target){case "gank":gank+=b;break;case "fight":fight+=b;break;case "objective":objective+=b;break;case "siege":siege+=b;break;case "teamwork":teamwork+=b;break;case "draftQuality":draftQuality+=b;break;case "adapt":adapt+=b;break;}}
+ }
  if(isMallino(coach))fight-=.85;
  const cap=x=>Math.round(clamp(x,-3,8)*100)/100;
- return {fit:chem,stats:s,ovr:Math.round(avg(s)),traitActive:isMallino(coach)?hasChovy(team):trait>0,gank:cap(gank),fight:cap(fight),objective:cap(objective),siege:cap(siege),teamwork:cap(teamwork),draftQuality:cap(draftQuality),adapt:cap(adapt)};
+ return {fit:chem,stats:s,ovr:Math.round(avg(s)),traitActive:isMallino(coach)?hasChovy(team):special?specialActive:trait>0,gank:cap(gank),fight:cap(fight),objective:cap(objective),siege:cap(siege),teamwork:cap(teamwork),draftQuality:cap(draftQuality),adapt:cap(adapt)};
 }
 function selfCoach({name="PLAYER",cost=DEFAULT_SELF_COST,style="balanced",weights}={}){
  cost=clamp(Math.round(Number(cost)||DEFAULT_SELF_COST),MIN_COST,MAX_COST);if(!Object.hasOwn(styles,style))style="balanced";
@@ -142,7 +176,7 @@ return {PLAYER_CAP,TOTAL_CAP,MIN_COST,MAX_COST,DEFAULT_SELF_COST,STAT_NAMES,styl
 })();
 const runCoachCoreTests07=function runCoreTests(C){
 let checks=0;function assert(ok,m){checks++;if(!ok)throw Error(m)}
-assert(C.coaches.length===46,"card count");assert(new Set(C.coaches.map(x=>x.id)).size===46,"unique IDs");
+assert(C.coaches.length===62,"card count");assert(new Set(C.coaches.map(x=>x.id)).size===62,"unique IDs");assert(C.coaches.filter(c=>c.kind==="creator").length===19,"creator count");
 for(const c of C.coaches){assert(c.stats.length===6&&c.stats.every(v=>Number.isInteger(v)&&v>=64&&v<=99),"stat limits");assert(c.name==="Mallino"||c.stats.reduce((a,b)=>a+b,0)===C.statBudget(c.cost),"stat budget");assert(c.draft.reduce((a,b)=>a+b,0)===100,"draft weights")}
 for(let cap=4;cap<=14;cap++)for(let i=0;i<100;i++){const a=C.market(cap,"test-"+i),b=C.market(cap,"test-"+i);assert(a.length===5&&a.every(c=>c.cost<=cap)&&new Set(a.map(c=>c.id)).size===5,"market");assert(JSON.stringify(a)===JSON.stringify(b),"seeded reproducibility")}
 for(let cost=4;cost<=14;cost++){assert(C.validBudget(C.playerBudget(cost),cost),"shared budget");assert(!C.validBudget(C.playerBudget(cost)+1,cost),"budget ceiling");for(const style of Object.keys(C.styles)){const s=C.selfCoach({cost,style,weights:[99,80,70,0,20,42]});assert(s.stats.reduce((a,b)=>a+b,0)===C.statBudget(cost),"self stat budget");assert(s.stats.every(v=>v>=64&&v<=99),"self stat limits");assert(JSON.stringify(C.presetAtCost(s,cost).stats)===JSON.stringify(s.stats),"same-cost preset")}}
@@ -152,6 +186,15 @@ assert(C.statsFor(m,[]).join(",")===m.stats.join(","),"no Chovy");
 assert(C.statsFor(C.selfCoach({name:"Mallino"}),ps).join(",")===C.selfCoach({name:"Mallino"}).stats.join(","),"self name cannot unlock creator trait");
 assert(C.effect(m,ps).fight<C.effect(m,ps).draftQuality,"creator weakness");
 assert(C.market(3,"x").length===0,"below minimum");
+const full=Array.from({length:5},(_,role)=>({name:"P"+role,role,rating:90,skills:Object.fromEntries(["lane","play","fight","macro","stable","adapt","farm","vision","low"].map(k=>[k,90]))}));
+const weak=full.map(p=>({...p,rating:70,skills:Object.fromEntries(Object.keys(p.skills).map(k=>[k,70]))}));
+for(const c of C.coaches.filter(c=>c.kind==="creator"&&c.name!=="Mallino")){
+ const phases=["early","mid","late"];
+ assert(phases.some(phase=>C.effect(c,full,{phase,composition:90,previousLoss:true}).traitActive),"special can activate "+c.name);
+ assert(phases.every(phase=>!C.effect(c,weak,{phase,composition:90,previousLoss:true}).traitActive),"special not unconditional "+c.name);
+ for(const phase of phases)for(const team of [full,weak]){const e=C.effect(c,team,{phase,composition:90,previousLoss:true});assert(["gank","fight","objective","siege","teamwork","draftQuality","adapt"].every(k=>Number.isFinite(e[k])&&e[k]>=-3&&e[k]<=8),"bounded effects "+c.name)}
+}
+
 return {checks,seededDraws:1100,cardCount:C.coaches.length,creator:C.effect(m,ps)};
 };
 if(typeof module!=="undefined"&&module.exports){module.exports=RTGCoach07;if(typeof require!=="undefined"&&require.main===module)console.log(runCoachCoreTests07(RTGCoach07))}
