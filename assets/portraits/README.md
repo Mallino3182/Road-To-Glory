@@ -26,3 +26,6 @@ The importer can discover all current roster identities through exact Wikidata h
 - Approved local files always render before any external lookup, even if the available photo is from another year. The card labels the actual photo year or reference status. Player aliases are matched within the player role only.
 - The public-reference pack imports already mapped, openly reachable source images into 320px WebP on an isolated review branch; no access-denial bypass. Source credits and unverified reuse status are preserved, and previously reviewed licensed images are never overwritten. A public source is not automatic permission; remove any source whose owner requests removal.
 - The preview shows manifest status and local file count, and distinguishes missing mappings from connection failures. Existing save format, production index and URL remain unchanged.
+
+## Preview 3.11
+Published the completed public reference pack. The user-selected Messi coach portrait is locked to its own local WebP and never replaced by the earlier remote photo. The index is compact JSON and images remain lazy loaded. Reference sources and reuse status are retained.
