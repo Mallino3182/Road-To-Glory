@@ -7,6 +7,7 @@ on:
       - 'legacy-v0.6.18.html'
       - 'sw.js'
       - 'dev/production-release.test.js'
+      - 'dev/scout-market.test.js'
   workflow_dispatch:
 permissions:
   contents: read
@@ -20,3 +21,4 @@ jobs:
           node-version: '22'
       - run: node dev/production-release.test.js
       - run: node dev/portrait-sources.test.js
+      - run: node dev/scout-market.test.js
