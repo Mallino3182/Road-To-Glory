@@ -864,7 +864,7 @@
       "role": "player",
       "name": "Hybrid",
       "pages": [
-        "Hybrid",
+        "Hybrid (Glenn Doornenbal)",
         "Hybrid"
       ],
       "ambiguous": false,
@@ -2078,6 +2078,8 @@
       "role": "coach",
       "name": "Maokai",
       "pages": [
+        "Maokai (Chinese coach)",
+        "Maokai (Yang Jisong)",
         "Maokai"
       ],
       "ambiguous": true,
@@ -2089,6 +2091,40 @@
           "teamAliases": [
             "EDG",
             "Edward Gaming"
+          ]
+        }
+      ],
+      "coachHistory": [
+        {
+          "team": "EDG",
+          "year": 2021,
+          "teamAliases": [
+            "EDG",
+            "Edward Gaming"
+          ]
+        },
+        {
+          "team": "EDG",
+          "year": 2022,
+          "teamAliases": [
+            "EDG",
+            "Edward Gaming"
+          ]
+        },
+        {
+          "team": "EDG",
+          "year": 2023,
+          "teamAliases": [
+            "EDG",
+            "Edward Gaming"
+          ]
+        },
+        {
+          "team": "TES",
+          "year": 2024,
+          "teamAliases": [
+            "TES",
+            "Top Esports"
           ]
         }
       ]
@@ -2231,6 +2267,46 @@
             "SKT",
             "SK Telecom T1"
           ]
+        },
+        {
+          "team": "C9",
+          "year": 2018,
+          "teamAliases": [
+            "C9",
+            "Cloud9"
+          ]
+        },
+        {
+          "team": "C9",
+          "year": 2019,
+          "teamAliases": [
+            "C9",
+            "Cloud9"
+          ]
+        },
+        {
+          "team": "C9",
+          "year": 2020,
+          "teamAliases": [
+            "C9",
+            "Cloud9"
+          ]
+        },
+        {
+          "team": "KT",
+          "year": 2023,
+          "teamAliases": [
+            "KT",
+            "KT Rolster"
+          ]
+        },
+        {
+          "team": "TL",
+          "year": 2024,
+          "teamAliases": [
+            "TL",
+            "Team Liquid"
+          ]
         }
       ]
     },
@@ -2362,6 +2438,7 @@
       "role": "coach",
       "name": "Helper",
       "pages": [
+        "Helper (Korean player)",
         "Helper"
       ],
       "ambiguous": true,
@@ -2373,6 +2450,34 @@
           "teamAliases": [
             "SN",
             "Suning"
+          ]
+        }
+      ],
+      "coachHistory": [
+        {
+          "team": "PSG",
+          "year": 2021,
+          "teamAliases": [
+            "PSG",
+            "PSG Talon"
+          ]
+        },
+        {
+          "team": "GEN",
+          "year": 2024,
+          "teamAliases": [
+            "GEN",
+            "Gen.G",
+            "GenG"
+          ]
+        },
+        {
+          "team": "GEN",
+          "year": 2025,
+          "teamAliases": [
+            "GEN",
+            "Gen.G",
+            "GenG"
           ]
         }
       ]
@@ -2400,7 +2505,9 @@
       "role": "coach",
       "name": "Shine",
       "pages": [
-        "Shine"
+        "Shine (Shin Dong-wook)",
+        "Shine",
+        "Sereno"
       ],
       "ambiguous": true,
       "minYear": 2020,
@@ -2410,6 +2517,30 @@
           "team": "DRX",
           "teamAliases": [
             "DRX"
+          ]
+        }
+      ],
+      "coachHistory": [
+        {
+          "team": "DRX",
+          "year": 2022,
+          "teamAliases": [
+            "DRX"
+          ]
+        },
+        {
+          "team": "DRX",
+          "year": 2023,
+          "teamAliases": [
+            "DRX"
+          ]
+        },
+        {
+          "team": "HLE",
+          "year": 2025,
+          "teamAliases": [
+            "HLE",
+            "Hanwha Life"
           ]
         }
       ]
@@ -2490,7 +2621,33 @@
       ],
       "ambiguous": true,
       "minYear": 2016,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "RNG",
+          "year": 2021,
+          "teamAliases": [
+            "RNG",
+            "Royal Never Give Up"
+          ]
+        },
+        {
+          "team": "BLG",
+          "year": 2023,
+          "teamAliases": [
+            "BLG",
+            "Bilibili Gaming"
+          ]
+        },
+        {
+          "team": "AL",
+          "year": 2025,
+          "teamAliases": [
+            "AL",
+            "Anyone's Legend"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2589,7 +2746,33 @@
       ],
       "ambiguous": false,
       "minYear": 2020,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "GEN",
+          "year": 2024,
+          "teamAliases": [
+            "GEN",
+            "Gen.G",
+            "GenG"
+          ]
+        },
+        {
+          "team": "RNG",
+          "year": 2020,
+          "teamAliases": [
+            "RNG",
+            "Royal Never Give Up"
+          ]
+        },
+        {
+          "team": "T1",
+          "year": 2025,
+          "teamAliases": [
+            "T1"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2645,7 +2828,57 @@
       ],
       "ambiguous": false,
       "minYear": 2019,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "HLE",
+          "year": 2022,
+          "teamAliases": [
+            "HLE",
+            "Hanwha Life"
+          ]
+        },
+        {
+          "team": "HLE",
+          "year": 2023,
+          "teamAliases": [
+            "HLE",
+            "Hanwha Life"
+          ]
+        },
+        {
+          "team": "HLE",
+          "year": 2024,
+          "teamAliases": [
+            "HLE",
+            "Hanwha Life"
+          ]
+        },
+        {
+          "team": "HLE",
+          "year": 2025,
+          "teamAliases": [
+            "HLE",
+            "Hanwha Life"
+          ]
+        },
+        {
+          "team": "RNG",
+          "year": 2019,
+          "teamAliases": [
+            "RNG",
+            "Royal Never Give Up"
+          ]
+        },
+        {
+          "team": "NS",
+          "year": 2026,
+          "teamAliases": [
+            "NS",
+            "Nongshim RedForce"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2671,6 +2904,46 @@
           "teamAliases": [
             "G2",
             "G2 Esports"
+          ]
+        },
+        {
+          "team": "FNC",
+          "year": 2019,
+          "teamAliases": [
+            "FNC",
+            "Fnatic"
+          ]
+        },
+        {
+          "team": "XL",
+          "year": 2020,
+          "teamAliases": [
+            "XL",
+            "Excel"
+          ]
+        },
+        {
+          "team": "XL",
+          "year": 2021,
+          "teamAliases": [
+            "XL",
+            "Excel"
+          ]
+        },
+        {
+          "team": "XL",
+          "year": 2022,
+          "teamAliases": [
+            "XL",
+            "Excel"
+          ]
+        },
+        {
+          "team": "XL",
+          "year": 2023,
+          "teamAliases": [
+            "XL",
+            "Excel"
           ]
         }
       ]
@@ -2766,7 +3039,42 @@
       ],
       "ambiguous": true,
       "minYear": 2019,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "LSB",
+          "year": 2023,
+          "teamAliases": [
+            "LSB",
+            "Liiv SANDBOX"
+          ]
+        },
+        {
+          "team": "FOX",
+          "year": 2024,
+          "teamAliases": [
+            "FOX",
+            "FearX"
+          ]
+        },
+        {
+          "team": "BFX",
+          "year": 2025,
+          "teamAliases": [
+            "BFX",
+            "BNK FearX"
+          ]
+        },
+        {
+          "team": "GEN",
+          "year": 2026,
+          "teamAliases": [
+            "GEN",
+            "Gen.G",
+            "GenG"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
@@ -2922,7 +3230,49 @@
       ],
       "ambiguous": false,
       "minYear": 2019,
-      "cards": []
+      "cards": [],
+      "coachHistory": [
+        {
+          "team": "SN",
+          "year": 2019,
+          "teamAliases": [
+            "SN",
+            "Suning"
+          ]
+        },
+        {
+          "team": "WBG",
+          "year": 2022,
+          "teamAliases": [
+            "WBG",
+            "Weibo Gaming"
+          ]
+        },
+        {
+          "team": "WBG",
+          "year": 2023,
+          "teamAliases": [
+            "WBG",
+            "Weibo Gaming"
+          ]
+        },
+        {
+          "team": "BLG",
+          "year": 2024,
+          "teamAliases": [
+            "BLG",
+            "Bilibili Gaming"
+          ]
+        },
+        {
+          "team": "BLG",
+          "year": 2025,
+          "teamAliases": [
+            "BLG",
+            "Bilibili Gaming"
+          ]
+        }
+      ]
     },
     {
       "role": "coach",
