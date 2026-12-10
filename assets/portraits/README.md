@@ -29,3 +29,6 @@ The importer can discover all current roster identities through exact Wikidata h
 
 ## Preview 3.11
 Published the completed public reference pack. The user-selected Messi coach portrait is locked to its own local WebP and never replaced by the earlier remote photo. The index is compact JSON and images remain lazy loaded. Reference sources and reuse status are retained.
+
+## Additional coach profile coverage
+The coach profile workflow checks missing real-person cards against unique exact-name or explicit-alias verified public CHZZK/YouTube channels, and imports validated 320px profile WebPs. It publishes successful files with source links and rights-status metadata on main using a non-forced fast-forward push; a concurrent change rejects the push rather than overwriting it. Fictional cards, unverified or ambiguous matches, and inaccessible sources are not automatically assigned a photograph.

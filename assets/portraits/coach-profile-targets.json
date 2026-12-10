@@ -1,0 +1,831 @@
+{
+  "note": "Exact normalized name/approved aliases only. Require a platform-verified public profile and unique match; no player-photo reuse for coach cards.",
+  "pending": [
+    {
+      "name": "Homme",
+      "aliases": [
+        "Homme",
+        "옴므"
+      ]
+    },
+    {
+      "name": "Daeny",
+      "aliases": [
+        "Daeny",
+        "대니"
+      ]
+    },
+    {
+      "name": "Maokai",
+      "aliases": [
+        "Maokai"
+      ]
+    },
+    {
+      "name": "GrabbZ",
+      "aliases": [
+        "GrabbZ"
+      ]
+    },
+    {
+      "name": "WarHorse",
+      "aliases": [
+        "WarHorse"
+      ]
+    },
+    {
+      "name": "KenZhu",
+      "aliases": [
+        "KenZhu"
+      ]
+    },
+    {
+      "name": "Chashao",
+      "aliases": [
+        "Chashao"
+      ]
+    },
+    {
+      "name": "Mafa",
+      "aliases": [
+        "Mafa"
+      ]
+    },
+    {
+      "name": "Mowgli",
+      "aliases": [
+        "Mowgli"
+      ]
+    },
+    {
+      "name": "RapidStar",
+      "aliases": [
+        "RapidStar",
+        "빠른별"
+      ]
+    },
+    {
+      "name": "NoFe",
+      "aliases": [
+        "NoFe",
+        "노페"
+      ]
+    },
+    {
+      "name": "Duffman",
+      "aliases": [
+        "Duffman"
+      ]
+    },
+    {
+      "name": "PoohManDu",
+      "aliases": [
+        "PoohManDu"
+      ]
+    },
+    {
+      "name": "Roach",
+      "aliases": [
+        "Roach"
+      ]
+    },
+    {
+      "name": "CorGi",
+      "aliases": [
+        "CorGi"
+      ]
+    },
+    {
+      "name": "LS",
+      "aliases": [
+        "LS",
+        "LSXYZ"
+      ]
+    },
+    {
+      "name": "강퀴",
+      "aliases": [
+        "강퀴",
+        "KangQui"
+      ]
+    },
+    {
+      "name": "빛돌",
+      "aliases": [
+        "빛돌"
+      ]
+    },
+    {
+      "name": "포니",
+      "aliases": [
+        "포니",
+        "포니짱"
+      ]
+    },
+    {
+      "name": "Huni",
+      "aliases": [
+        "Huni",
+        "후니"
+      ]
+    },
+    {
+      "name": "Dopa",
+      "aliases": [
+        "Dopa",
+        "도파"
+      ]
+    },
+    {
+      "name": "김민교",
+      "aliases": [
+        "김민교",
+        "김민교_"
+      ]
+    },
+    {
+      "name": "이상호",
+      "aliases": [
+        "이상호",
+        "이상호_"
+      ]
+    },
+    {
+      "name": "저라뎃",
+      "aliases": [
+        "저라뎃"
+      ]
+    },
+    {
+      "name": "괴물쥐",
+      "aliases": [
+        "괴물쥐"
+      ]
+    },
+    {
+      "name": "파카",
+      "aliases": [
+        "파카"
+      ]
+    },
+    {
+      "name": "Helper",
+      "aliases": [
+        "Helper"
+      ]
+    },
+    {
+      "name": "Despa1r",
+      "aliases": [
+        "Despa1r"
+      ]
+    },
+    {
+      "name": "Shine",
+      "aliases": [
+        "Shine"
+      ]
+    },
+    {
+      "name": "Fury",
+      "aliases": [
+        "Fury"
+      ]
+    },
+    {
+      "name": "Dian",
+      "aliases": [
+        "Dian"
+      ]
+    },
+    {
+      "name": "Score",
+      "aliases": [
+        "Score",
+        "스코어"
+      ]
+    },
+    {
+      "name": "Tabe",
+      "aliases": [
+        "Tabe"
+      ]
+    },
+    {
+      "name": "Bengi",
+      "aliases": [
+        "Bengi",
+        "벵기"
+      ]
+    },
+    {
+      "name": "Reapered",
+      "aliases": [
+        "Reapered",
+        "래퍼드"
+      ]
+    },
+    {
+      "name": "Dylan Falco",
+      "aliases": [
+        "Dylan Falco"
+      ]
+    },
+    {
+      "name": "Mata",
+      "aliases": [
+        "Mata",
+        "마타"
+      ]
+    },
+    {
+      "name": "Cain",
+      "aliases": [
+        "Cain"
+      ]
+    },
+    {
+      "name": "Hirai",
+      "aliases": [
+        "Hirai"
+      ]
+    },
+    {
+      "name": "DanDy",
+      "aliases": [
+        "DanDy",
+        "댄디"
+      ]
+    },
+    {
+      "name": "YoungBuck",
+      "aliases": [
+        "YoungBuck"
+      ]
+    },
+    {
+      "name": "cvMax",
+      "aliases": [
+        "cvMax",
+        "씨맥",
+        "김대호"
+      ]
+    },
+    {
+      "name": "Ryu",
+      "aliases": [
+        "Ryu"
+      ]
+    },
+    {
+      "name": "Heart",
+      "aliases": [
+        "Heart"
+      ]
+    },
+    {
+      "name": "Acorn",
+      "aliases": [
+        "Acorn"
+      ]
+    },
+    {
+      "name": "OnAir",
+      "aliases": [
+        "OnAir"
+      ]
+    },
+    {
+      "name": "cCarter",
+      "aliases": [
+        "cCarter"
+      ]
+    },
+    {
+      "name": "Easyhoon",
+      "aliases": [
+        "Easyhoon"
+      ]
+    },
+    {
+      "name": "Museong",
+      "aliases": [
+        "Museong"
+      ]
+    },
+    {
+      "name": "Minit",
+      "aliases": [
+        "Minit"
+      ]
+    },
+    {
+      "name": "Reignover",
+      "aliases": [
+        "Reignover"
+      ]
+    },
+    {
+      "name": "Mithy",
+      "aliases": [
+        "Mithy"
+      ]
+    },
+    {
+      "name": "YamatoCannon",
+      "aliases": [
+        "YamatoCannon"
+      ]
+    },
+    {
+      "name": "Peter Dun",
+      "aliases": [
+        "Peter Dun"
+      ]
+    },
+    {
+      "name": "Mac",
+      "aliases": [
+        "Mac"
+      ]
+    },
+    {
+      "name": "Moment",
+      "aliases": [
+        "Moment"
+      ]
+    },
+    {
+      "name": "Sky",
+      "aliases": [
+        "Sky"
+      ]
+    },
+    {
+      "name": "Sonstar",
+      "aliases": [
+        "Sonstar"
+      ]
+    },
+    {
+      "name": "Zaboutine",
+      "aliases": [
+        "Zaboutine"
+      ]
+    },
+    {
+      "name": "Locodoco",
+      "aliases": [
+        "Locodoco",
+        "로코도코"
+      ]
+    },
+    {
+      "name": "Kkramer",
+      "aliases": [
+        "Kkramer"
+      ]
+    },
+    {
+      "name": "Khan",
+      "aliases": [
+        "Khan",
+        "칸"
+      ]
+    },
+    {
+      "name": "Flame",
+      "aliases": [
+        "Flame",
+        "플레임"
+      ]
+    },
+    {
+      "name": "CuVee",
+      "aliases": [
+        "CuVee",
+        "큐베"
+      ]
+    },
+    {
+      "name": "Shy",
+      "aliases": [
+        "Shy",
+        "샤이"
+      ]
+    },
+    {
+      "name": "GBM",
+      "aliases": [
+        "GBM",
+        "갱맘"
+      ]
+    },
+    {
+      "name": "Bang",
+      "aliases": [
+        "Bang",
+        "뱅"
+      ]
+    },
+    {
+      "name": "PraY",
+      "aliases": [
+        "PraY",
+        "프레이"
+      ]
+    },
+    {
+      "name": "InSec",
+      "aliases": [
+        "InSec",
+        "인섹"
+      ]
+    },
+    {
+      "name": "랄로",
+      "aliases": [
+        "랄로"
+      ]
+    },
+    {
+      "name": "피닉스박",
+      "aliases": [
+        "피닉스박",
+        "피닉스박1"
+      ]
+    },
+    {
+      "name": "과로사",
+      "aliases": [
+        "과로사"
+      ]
+    },
+    {
+      "name": "한동숙",
+      "aliases": [
+        "한동숙"
+      ]
+    },
+    {
+      "name": "감스트",
+      "aliases": [
+        "감스트"
+      ]
+    },
+    {
+      "name": "서새봄",
+      "aliases": [
+        "서새봄",
+        "서새봄냥"
+      ]
+    },
+    {
+      "name": "전용준",
+      "aliases": [
+        "전용준"
+      ]
+    },
+    {
+      "name": "성승헌",
+      "aliases": [
+        "성승헌"
+      ]
+    },
+    {
+      "name": "우왁굳",
+      "aliases": [
+        "우왁굳"
+      ]
+    },
+    {
+      "name": "침착맨",
+      "aliases": [
+        "침착맨"
+      ]
+    },
+    {
+      "name": "풍월량",
+      "aliases": [
+        "풍월량"
+      ]
+    },
+    {
+      "name": "녹두로",
+      "aliases": [
+        "녹두로"
+      ]
+    },
+    {
+      "name": "김도",
+      "aliases": [
+        "김도",
+        "김도_"
+      ]
+    },
+    {
+      "name": "소니쇼",
+      "aliases": [
+        "소니쇼"
+      ]
+    },
+    {
+      "name": "소풍왔니",
+      "aliases": [
+        "소풍왔니"
+      ]
+    },
+    {
+      "name": "진영준",
+      "aliases": [
+        "진영준",
+        "정글선생 진영준",
+        "정글선생 진 영준"
+      ]
+    },
+    {
+      "name": "IWDominate",
+      "aliases": [
+        "IWDominate",
+        "IWillDominate"
+      ]
+    },
+    {
+      "name": "Jatt",
+      "aliases": [
+        "Jatt"
+      ]
+    },
+    {
+      "name": "Deficio",
+      "aliases": [
+        "Deficio"
+      ]
+    },
+    {
+      "name": "CaptainFlowers",
+      "aliases": [
+        "CaptainFlowers"
+      ]
+    },
+    {
+      "name": "롤박사 해도리",
+      "aliases": [
+        "롤박사 해도리",
+        "해도리"
+      ]
+    },
+    {
+      "name": "프로관전러 P.S.",
+      "aliases": [
+        "프로관전러 P.S.",
+        "프로관전러PS",
+        "프로관전러"
+      ]
+    },
+    {
+      "name": "Dobby 도비",
+      "aliases": [
+        "Dobby 도비",
+        "도비"
+      ]
+    },
+    {
+      "name": "땅우양",
+      "aliases": [
+        "땅우양"
+      ]
+    },
+    {
+      "name": "롤교매누이",
+      "aliases": [
+        "롤교매누이"
+      ]
+    },
+    {
+      "name": "롤읽남",
+      "aliases": [
+        "롤읽남"
+      ]
+    },
+    {
+      "name": "검을뽑아라",
+      "aliases": [
+        "검을뽑아라"
+      ]
+    },
+    {
+      "name": "롤모델",
+      "aliases": [
+        "롤모델"
+      ]
+    },
+    {
+      "name": "롤 사관학교",
+      "aliases": [
+        "롤 사관학교"
+      ]
+    },
+    {
+      "name": "롤한입",
+      "aliases": [
+        "롤한입"
+      ]
+    },
+    {
+      "name": "롤데리아",
+      "aliases": [
+        "롤데리아"
+      ]
+    },
+    {
+      "name": "아이리 칸나",
+      "aliases": [
+        "아이리 칸나",
+        "아이리칸나"
+      ]
+    },
+    {
+      "name": "하나요 히요리",
+      "aliases": [
+        "하나요 히요리",
+        "하나요히요리"
+      ]
+    },
+    {
+      "name": "토키노 메리",
+      "aliases": [
+        "토키노 메리",
+        "토키노메리"
+      ]
+    },
+    {
+      "name": "허니츄러스",
+      "aliases": [
+        "허니츄러스"
+      ]
+    },
+    {
+      "name": "담유이",
+      "aliases": [
+        "담유이"
+      ]
+    },
+    {
+      "name": "디디디용",
+      "aliases": [
+        "디디디용"
+      ]
+    },
+    {
+      "name": "오화요",
+      "aliases": [
+        "오화요"
+      ]
+    },
+    {
+      "name": "아야",
+      "aliases": [
+        "아야",
+        "아야 AyaUke"
+      ]
+    },
+    {
+      "name": "망내",
+      "aliases": [
+        "망내"
+      ]
+    },
+    {
+      "name": "텔론",
+      "aliases": [
+        "텔론"
+      ]
+    },
+    {
+      "name": "악어",
+      "aliases": [
+        "악어"
+      ]
+    },
+    {
+      "name": "따효니",
+      "aliases": [
+        "따효니"
+      ]
+    },
+    {
+      "name": "얍얍",
+      "aliases": [
+        "얍얍"
+      ]
+    },
+    {
+      "name": "룩삼",
+      "aliases": [
+        "룩삼"
+      ]
+    },
+    {
+      "name": "철면수심",
+      "aliases": [
+        "철면수심"
+      ]
+    },
+    {
+      "name": "김진우",
+      "aliases": [
+        "김진우",
+        "김진우_"
+      ]
+    },
+    {
+      "name": "김성회",
+      "aliases": [
+        "김성회",
+        "김성회의 G식백과"
+      ]
+    },
+    {
+      "name": "타요",
+      "aliases": [
+        "타요",
+        "BJ타요"
+      ]
+    },
+    {
+      "name": "킴성태",
+      "aliases": [
+        "킴성태"
+      ]
+    },
+    {
+      "name": "남봉",
+      "aliases": [
+        "남봉"
+      ]
+    },
+    {
+      "name": "탬탬버린",
+      "aliases": [
+        "탬탬버린",
+        "탬탬버린_"
+      ]
+    },
+    {
+      "name": "꽃핀",
+      "aliases": [
+        "꽃핀"
+      ]
+    },
+    {
+      "name": "마왕루야",
+      "aliases": [
+        "마왕루야"
+      ]
+    },
+    {
+      "name": "코렛트",
+      "aliases": [
+        "코렛트"
+      ]
+    },
+    {
+      "name": "김뿡",
+      "aliases": [
+        "김뿡"
+      ]
+    },
+    {
+      "name": "릴카",
+      "aliases": [
+        "릴카"
+      ]
+    },
+    {
+      "name": "연두부",
+      "aliases": [
+        "연두부",
+        "연두부_"
+      ]
+    },
+    {
+      "name": "다주",
+      "aliases": [
+        "다주"
+      ]
+    },
+    {
+      "name": "쫀득",
+      "aliases": [
+        "쫀득"
+      ]
+    },
+    {
+      "name": "홍방장",
+      "aliases": [
+        "홍방장"
+      ]
+    }
+  ]
+}
