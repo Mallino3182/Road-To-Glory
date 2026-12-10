@@ -3,7 +3,7 @@ const fs=require("node:fs"),assert=require("node:assert/strict"),path=require("n
 const root=path.join(__dirname,".."),read=p=>fs.readFileSync(path.join(root,p),"utf8");
 const s=read("index.html"),legacy=read("legacy-v0.6.18.html"),sw=read("sw.js");
 for(const m of s.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g))new Function(m[1]);new Function(sw);
-assert(s.includes("<title>RTG | Road to Glory v0.7.9</title>"));assert(s.includes("const STORE='rtg-v070-save'"));assert(legacy.includes("const STORE='rtg-v060-save'"));assert(s.includes("legacy-v0.6.18.html"));assert(s.includes("(function install71()"));
+assert(s.includes("<title>RTG | Road to Glory v0.7.10</title>"));assert(s.includes("const STORE='rtg-v070-save'"));assert(legacy.includes("const STORE='rtg-v060-save'"));assert(s.includes("legacy-v0.6.18.html"));assert(s.includes("(function install71()"));
 const data=JSON.parse(read("assets/portraits/index.json"));for(const a of data.entries)if(a.local){const p=path.resolve(root,a.local);assert(p.startsWith(path.resolve(root,"assets/portraits")+path.sep));const bytes=fs.readFileSync(p);assert(bytes.subarray(0,4).toString()==="RIFF"&&bytes.subarray(8,12).toString()==="WEBP");if(a.sha256)assert.equal(require("node:crypto").createHash("sha256").update(bytes).digest("hex"),a.sha256)}
 const fake=new Map([["rtg-v060-save","legacy"],["rtg07-synergy-preview-save",JSON.stringify({version:"0.6.3",S:{coachMode07:true},roster:Array(5).fill(null)})]]);const mig=[...s.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].find(m=>m[1].includes("function migrateRTG070"));assert(mig);new Function("localStorage",mig[1])({getItem:k=>fake.get(k)??null,setItem:(k,v)=>fake.set(k,v)});assert.equal(fake.get("rtg-v060-save"),"legacy");assert.equal(fake.get("rtg-v070-save"),fake.get("rtg07-synergy-preview-save"));
 console.log("Production HTML, legacy storage, and "+data.entries.filter(a=>a.local).length+" WebP hashes verified.");
@@ -84,3 +84,17 @@ for(const [w,expected] of [[390,1],[768,1.12],[1366,1.2],[1920,1.3],[2560,1.42],
  if(w>=701)assert(font*1.15+sub*1.1+10<=h);
 }
 console.log('Responsive typography, manual preference normalization, draft text fit and mobile isolation verified.');
+
+const pin19=new Function(s.split('// PIN19 CORE START')[1].split('// PIN19 CORE END')[0]+";return pinRoom19")();
+for(const [view,top,panel,bottom,want] of [[1080,70,400,70,true],[768,70,350,65,true],[720,70,385,75,false],[600,65,350,60,false],[1440,90,510,95,true],[900,120,500,80,false],[1080,70,850,70,false],[0,0,0,0,false],[1080,70,-1,70,false],[1080,NaN,350,70,false]]){
+ assert.equal(pin19(view,top,panel,bottom),want);
+}
+const scroll19=s.match(/<style id="scrollComfort19">([\s\S]*?)<\/style>/)[1];
+assert(scroll19.includes('max-height:none!important;overflow:visible!important;overscroll-behavior:auto!important'));
+assert(scroll19.includes('grid-column:3;grid-row:1;justify-self:end;align-self:center'));
+assert(scroll19.includes('html:not(.mobile63) #miniRoster76 .budgetLine79>button'));
+assert(scroll19.includes('overscroll-behavior-y:auto'));
+assert(s.includes('active=!desktop||marketPinned09&&fits'));
+assert(s.includes('const active=mode.pin&&fits'));
+assert(s.includes('new ResizeObserver(syncDraftPin19)'));
+console.log('Scroll chaining, team shortcut alignment, measured sticky-panel safety and pin preference verified.');
