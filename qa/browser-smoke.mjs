@@ -21,7 +21,7 @@ const results=[];
 async function check(name,fn){try{await fn();results.push({name,pass:true});console.log('PASS',name)}catch(e){results.push({name,pass:false,error:e.message});console.log('FAIL',name,e.stack)}}
 const snap=p=>p.evaluate(()=>window.RTG60.snapshot());
 const settle=p=>p.waitForTimeout(150);
-async function closeWelcome(p){await p.waitForTimeout(800);let w=p.locator('#rtgWelcomeDismiss71');if(await w.isVisible())await w.click()}
+async function closeWelcome(p){await p.waitForTimeout(400);const name=p.locator('#rtgTeamDialog61');if(await name.isVisible()){await name.locator('#rtgTeamInput61').fill('RTG QA');await name.locator('button[type=submit]').click()}await p.waitForTimeout(800);let w=p.locator('#rtgWelcomeDismiss71');if(await w.isVisible())await w.click();await p.waitForTimeout(150);assert.equal(await p.locator('dialog[open]').count(),0,'first-run dialogs dismissed')}
 async function init(w,h,mobile){let ctx=await browser.newContext({viewport:{width:w,height:h},isMobile:mobile,hasTouch:mobile,deviceScaleFactor:1,serviceWorkers:'block',reducedMotion:'reduce'});const page=await ctx.newPage();page.setDefaultTimeout(8000);const errors=[];
  page.on('pageerror',e=>{errors.push(e.message);console.log('PAGEERROR',e.message)});
  await page.route('**/*',route=>{const url=route.request().url();return url.startsWith(origin)?route.continue():route.abort()});
@@ -47,7 +47,7 @@ try{
  });
  await check('sixth man scouting and sale refund',async()=>{
   let s=await snap(p);let r=await p.evaluate(()=>{let s=RTG60.snapshot();return s.roster.findIndex((x,i)=>RTG60.squadBudget(i)>=5)});
-  if(r<0){console.log('BENCH scenario unavailable in generated roster');return}
+  assert.ok(r>=0,'no eligible bench in test roster')
   await p.locator('#navAux68').click();await p.locator('#rtgRoster76 .benchTabs79 button').nth(r).click();await settle(p);
   s=await snap(p);assert.equal(s.shopMode,'bench');let i=await p.evaluate(()=>RTG60.snapshot().shop.findIndex(x=>RTG60.canMode(x,'bench')));assert.ok(i>=0);
   await p.locator('#picks .cardplayer').nth(i).locator('.hirebtn').click();await p.locator('#rtgRecruit button[onclick*="\'bench\'"]').click();await settle(p);
