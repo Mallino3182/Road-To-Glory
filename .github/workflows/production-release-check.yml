@@ -8,6 +8,7 @@ on:
       - 'sw.js'
       - 'dev/production-release.test.js'
       - 'dev/scout-market.test.js'
+      - 'dev/ux11.test.js'
   workflow_dispatch:
 permissions:
   contents: read
@@ -22,3 +23,4 @@ jobs:
       - run: node dev/production-release.test.js
       - run: node dev/portrait-sources.test.js
       - run: node dev/scout-market.test.js
+      - run: node dev/ux11.test.js
