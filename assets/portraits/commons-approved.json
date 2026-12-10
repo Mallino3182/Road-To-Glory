@@ -1,0 +1,110 @@
+{
+  "notes": "Curated identity-matched file titles found in Wikimedia Commons. The downloader separately checks current licensing, warnings, metadata and image validity before any binary is written. No guessed filenames, team photos, or automatic face selection.",
+  "entries": [
+    {
+      "role": "coach",
+      "name": "메시",
+      "slug": "messi-2018",
+      "file": "Lionel Messi 2018.jpg",
+      "year": 2018
+    },
+    {
+      "role": "coach",
+      "name": "호날두",
+      "slug": "ronaldo-2018",
+      "file": "Cristiano Ronaldo 2018.jpg",
+      "year": 2018
+    },
+    {
+      "role": "player",
+      "name": "Chovy",
+      "slug": "chovy-2023",
+      "file": "Chovy Season Kickoff 2023.jpg",
+      "year": 2023
+    },
+    {
+      "role": "player",
+      "name": "Chovy",
+      "slug": "chovy-2025",
+      "file": "Chovy MSI 2025.jpg",
+      "year": 2025
+    },
+    {
+      "role": "player",
+      "name": "Peanut",
+      "slug": "peanut-2019",
+      "file": "GEN Peanut 2019.jpg",
+      "year": 2019
+    },
+    {
+      "role": "player",
+      "name": "Ruler",
+      "slug": "ruler-2022",
+      "file": "GEN Ruler 2022.jpg",
+      "year": 2022
+    },
+    {
+      "role": "player",
+      "name": "Faker",
+      "slug": "faker-2023",
+      "file": "Faker at 2023 MSI (cropped).jpg",
+      "year": 2023
+    },
+    {
+      "role": "player",
+      "name": "Faker",
+      "slug": "faker-2024",
+      "file": "Faker at Worlds 2024.jpg",
+      "year": 2024
+    },
+    {
+      "role": "player",
+      "name": "Faker",
+      "slug": "faker-2026",
+      "file": "T1 Faker Lee Sang-Hyeok in a 2026 Interview.png",
+      "year": 2026
+    },
+    {
+      "role": "player",
+      "name": "Gumayusi",
+      "slug": "gumayusi-2021",
+      "file": "Gumayusi in 2021 interview.jpg",
+      "year": 2021
+    },
+    {
+      "role": "player",
+      "name": "Gumayusi",
+      "slug": "gumayusi-2023",
+      "file": "Gumayusi, 2023 worlds winning team interview.jpg",
+      "year": 2023
+    },
+    {
+      "role": "player",
+      "name": "Gumayusi",
+      "slug": "gumayusi-2026",
+      "file": "GumayusiPortrait2026.png",
+      "year": 2026
+    },
+    {
+      "role": "player",
+      "name": "Doran",
+      "slug": "doran-2025",
+      "file": "Doran 2025.jpg",
+      "year": 2025
+    },
+    {
+      "role": "player",
+      "name": "Bengi",
+      "slug": "bengi-2015",
+      "file": "2015 롤챔스 코리아 스프링 우승팀 SKT T1 인터뷰 (배성웅).jpg",
+      "year": 2015
+    },
+    {
+      "role": "player",
+      "name": "Bengi",
+      "slug": "bengi-2017",
+      "file": "Bengi 2017 interview.jpg",
+      "year": 2017
+    }
+  ]
+}

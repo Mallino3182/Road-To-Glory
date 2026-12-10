@@ -1,0 +1,41 @@
+name: Import licensed RTG portraits
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'dev/import_portraits.py'
+      - 'assets/portraits/commons-approved.json'
+      - '.github/workflows/portrait-import.yml'
+permissions:
+  contents: write
+concurrency:
+  group: rtg-portrait-import
+  cancel-in-progress: true
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow requests
+      - name: Import reviewed sources
+        run: python dev/import_portraits.py
+      - name: Save import result on separate review branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git checkout -b rtg-portrait-import-${{ github.run_id }}
+          git add assets/portraits/
+          git diff --cached --quiet && exit 0
+          git commit -m "Import licensed RTG portrait WebP files"
+          git push origin HEAD
+      - name: Import report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: portrait-import-report
+          path: assets/portraits/report.json
