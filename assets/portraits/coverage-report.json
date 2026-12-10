@@ -1,62 +1,20 @@
 {
-  "importedLocal": 1208,
-  "newLocal": 66,
+  "importedLocal": 1229,
+  "newLocal": 21,
   "newRemote": 0,
-  "localBytes": 12827220,
+  "localBytes": 13084634,
   "playerCards": 894,
-  "playerCardsWithLocal": 854,
+  "playerCardsWithLocal": 862,
   "coachCards": 188,
-  "coachCardsWithLocal": 93,
+  "coachCardsWithLocal": 106,
   "linkedProfiles": 23,
   "invalidLocal": 0,
   "invalidFiles": [],
   "remainingPlayerCards": [
     {
-      "name": "JoJo",
-      "year": 2026,
-      "team": "FUR",
-      "region": "CBLOL",
-      "alias": null
-    },
-    {
-      "name": "Ackerman",
-      "year": 2026,
-      "team": "LOS",
-      "region": "CBLOL",
-      "alias": null
-    },
-    {
-      "name": "Loki",
-      "year": 2026,
-      "team": "C9",
-      "region": "LCS",
-      "alias": null
-    },
-    {
-      "name": "Saint",
-      "year": 2026,
-      "team": "LYON",
-      "region": "LCS",
-      "alias": null
-    },
-    {
-      "name": "Danny",
-      "year": 2022,
-      "team": "EG",
-      "region": "LCS",
-      "alias": null
-    },
-    {
       "name": "UNFORGIVEN",
       "year": 2022,
       "team": "MAD",
-      "region": "LEC",
-      "alias": null
-    },
-    {
-      "name": "Neon",
-      "year": 2020,
-      "team": "S04",
       "region": "LEC",
       "alias": null
     },
@@ -152,13 +110,6 @@
       "alias": null
     },
     {
-      "name": "Move",
-      "year": 2015,
-      "team": "GV",
-      "region": "LCS",
-      "alias": null
-    },
-    {
       "name": "Apollo",
       "year": 2015,
       "team": "TIP",
@@ -176,13 +127,6 @@
       "name": "Cloud",
       "year": 2014,
       "team": "OMG",
-      "region": "LPL",
-      "alias": null
-    },
-    {
-      "name": "Zero",
-      "year": 2014,
-      "team": "RYL",
       "region": "LPL",
       "alias": null
     },
@@ -324,18 +268,6 @@
       "team": "T1"
     },
     {
-      "name": "LS",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
-      "name": "강퀴",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
       "name": "빛돌",
       "kind": "creator",
       "year": null,
@@ -343,24 +275,6 @@
     },
     {
       "name": "포니",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
-      "name": "Huni",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
-      "name": "김민교",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
-      "name": "이상호",
       "kind": "creator",
       "year": null,
       "team": "CREATOR"
@@ -654,7 +568,505 @@
       "team": "CREATOR"
     },
     {
-      "name": "GBM",
+      "name": "PraY",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "과로사",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "감스트",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "전용준",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "성승헌",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "김도",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "진영준",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "IWDominate",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "Jatt",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "Deficio",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "CaptainFlowers",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "롤교매누이",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "롤읽남",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "검을뽑아라",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "롤모델",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "롤 사관학교",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "롤한입",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "롤데리아",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "오화요",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "아야",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "망내",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "텔론",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "김진우",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "타요",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "킴성태",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "마왕루야",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "연두부",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    }
+  ],
+  "fictionalCoachCards": [
+    {
+      "name": "Vanguard",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Meridian",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Zenith",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Cipher",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Rook",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Aster",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Lumen",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Vesper",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Atlas",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Cinder",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Rune",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    },
+    {
+      "name": "Nox",
+      "kind": "fictional",
+      "year": null,
+      "team": "RTG"
+    }
+  ],
+  "remoteOnlyCoachCards": [
+    {
+      "name": "마왕루야",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    }
+  ],
+  "unlinkedRealCoachCards": [
+    {
+      "name": "Daeny",
+      "kind": "coach",
+      "year": 2020,
+      "team": "DWG"
+    },
+    {
+      "name": "Maokai",
+      "kind": "coach",
+      "year": 2021,
+      "team": "EDG"
+    },
+    {
+      "name": "RapidStar",
+      "kind": "coach",
+      "year": 2017,
+      "team": "SKT"
+    },
+    {
+      "name": "PoohManDu",
+      "kind": "coach",
+      "year": 2021,
+      "team": "DK"
+    },
+    {
+      "name": "Roach",
+      "kind": "coach",
+      "year": 2024,
+      "team": "T1"
+    },
+    {
+      "name": "빛돌",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "포니",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "저라뎃",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "Helper",
+      "kind": "coach",
+      "year": 2020,
+      "team": "SN"
+    },
+    {
+      "name": "Shine",
+      "kind": "coach",
+      "year": 2022,
+      "team": "DRX"
+    },
+    {
+      "name": "Fury",
+      "kind": "coach",
+      "year": 2020,
+      "team": "SN"
+    },
+    {
+      "name": "Dian",
+      "kind": "coach",
+      "year": 2020,
+      "team": "SN"
+    },
+    {
+      "name": "Score",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Tabe",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Bengi",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Dylan Falco",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Mata",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Cain",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "DanDy",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "YoungBuck",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "cvMax",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Ryu",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Heart",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Acorn",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "OnAir",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "cCarter",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Easyhoon",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Museong",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Minit",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Reignover",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Mithy",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "YamatoCannon",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Peter Dun",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Mac",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Moment",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Sky",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Sonstar",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Zaboutine",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Locodoco",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Kkramer",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "Khan",
+      "kind": "coach",
+      "year": null,
+      "team": "STAFF"
+    },
+    {
+      "name": "CuVee",
+      "kind": "creator",
+      "year": null,
+      "team": "CREATOR"
+    },
+    {
+      "name": "Shy",
       "kind": "creator",
       "year": null,
       "team": "CREATOR"
@@ -726,18 +1138,6 @@
       "team": "CREATOR"
     },
     {
-      "name": "Dobby 도비",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
-      "name": "땅우양",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
       "name": "롤교매누이",
       "kind": "creator",
       "year": null,
@@ -780,12 +1180,6 @@
       "team": "CREATOR"
     },
     {
-      "name": "아이리 칸나",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
       "name": "오화요",
       "kind": "creator",
       "year": null,
@@ -810,12 +1204,6 @@
       "team": "CREATOR"
     },
     {
-      "name": "악어",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
       "name": "김진우",
       "kind": "creator",
       "year": null,
@@ -834,31 +1222,7 @@
       "team": "CREATOR"
     },
     {
-      "name": "마왕루야",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
-      "name": "코렛트",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
       "name": "연두부",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
-      "name": "쫀득",
-      "kind": "creator",
-      "year": null,
-      "team": "CREATOR"
-    },
-    {
-      "name": "홍방장",
       "kind": "creator",
       "year": null,
       "team": "CREATOR"
