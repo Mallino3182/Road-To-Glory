@@ -5,6 +5,21 @@ on:
 permissions:
   contents: read
 jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rtg-local-browser-source-0616
+          path: |
+            index.html
+            sw.js
+            manifest.webmanifest
+            *.png
+            *.svg
+          retention-days: 1
   browser:
     runs-on: ubuntu-latest
     timeout-minutes: 8
