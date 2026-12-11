@@ -4057,18 +4057,18 @@ function suggestedTactic(coach,team,teamRecommendation={}){const s=statsFor(coac
  }
  function staffProfile(c,team=[]){
   const s=statsFor(c,team),g=grade(c),people=s[4],meta=s[1],series=s[5];
-  return {grade:g,condition:Math.round(clamp((people-80)*.07+(g-8)*.19,-2.5,1.8)*100)/100,
+  return {grade:g,condition:Math.round(clamp((people-80)*.07+(g-8)*.19,-2.5,1.8)*.55*100)/100,
    conditionRisk:clamp(.055+(88-people)*.008+(8-g)*.019,.025,.40),
-   meta:Math.round(clamp((meta-80)*.06+(g-8)*.13,-2.1,1.6)*100)/100,
+   meta:Math.round(clamp((meta-80)*.06+(g-8)*.13,-2.1,1.6)*.55*100)/100,
    metaRisk:clamp(.045+(88-meta)*.007+(8-g)*.017,.02,.37),
-   series:Math.round(clamp((series-80)*.055+(g-8)*.13,-1.9,1.5)*100)/100,
-   fatigue:clamp(.12+(84-people)*.008+(8-g)*.022,.025,.42),
-   variance:clamp(1.1+(82-people)*.025+(8-g)*.06,.45,2.1)};
+   series:Math.round(clamp((series-80)*.055+(g-8)*.13,-1.9,1.5)*.55*100)/100,
+   fatigue:clamp(.12+(84-people)*.008+(8-g)*.022,.025,.42)*.60,
+   variance:clamp(1.1+(82-people)*.025+(8-g)*.06,.45,2.1)*.65};
  }
  function staffGame(c,team,context){
   const p=staffProfile(c,team),rng=seeded(context.seed),sets=clamp(Number(context.sets)||0,0,4),conditionFail=rng()<p.conditionRisk,metaFail=rng()<p.metaRisk;
-  const form=Math.round(clamp(p.condition+(rng()-.5)*2*p.variance-sets*p.fatigue-(conditionFail?1.35:0),-4.5,2.6)*100)/100;
-  const meta=Math.round((p.meta-(metaFail?1.15:0))*100)/100;
+  const form=Math.round(clamp(p.condition+(rng()-.5)*2*p.variance-sets*p.fatigue-(conditionFail?.95:0),-4.5,2.6)*100)/100;
+  const meta=Math.round((p.meta-(metaFail?.75:0))*100)/100;
   const series=Math.round((sets? p.series*(context.previousLoss?1:.65):0)*100)/100;
   return {form,meta,series,conditionFail,metaFail,sets,grade:p.grade};
  }
@@ -4162,7 +4162,7 @@ if(typeof window!=="undefined")window.RTGCoach07=RTGCoach07;
   const tag=c.year&&c.kind==='coach'?c.year+' · '+c.team+' · ':'';
   const canonical=c.kind==="creator"&&c.name==="메시"?CC07.coaches.find(x=>x.id===c.id):null,traitName=canonical?.trait||c.trait,traitText=canonical?.traitText||c.traitText;
   const traitHTML=canonical?String(traitText).split("; ").map(line=>{const i=line.indexOf(": ");return i<0?"<span>"+esc(line)+"</span>":"<span class=\"messiTrait16\"><b>"+esc(line.slice(0,i))+"</b> · "+esc(line.slice(i+2))+"</span>"}).join(""):"<span>"+esc(traitText)+"</span>";
-  return '<article class="coach07card '+(rare?'premium07':'')+'"><div class="coach07identity"><div class="coach07avatar" data-coach-portrait="'+esc(c.id)+'" aria-hidden="true">'+initials+'</div><div><small>'+esc(tag+'감독 · '+CC07.styles[c.style].label)+'</small><strong>'+esc(c.name)+'</strong><small>'+shownOvr+' OVR'+(active?' · CHOVY SYNERGY':'')+'</small></div><div class="coach07cost">'+c.cost+'<small>COST</small></div></div>'+(!compact?'<div class="coach07stats">'+CC07.STAT_NAMES.map((n,i)=>'<div class="coach07stat"><span>'+n+'</span><meter min="0" max="100" value="'+s[i]+'"></meter><b>'+s[i]+'</b></div>').join('')+'</div>':'')+'<div class="coach07trait">◆ '+esc(traitName)+traitHTML+'</div>'+(c.weakness?'<div class="coach07weak">− '+esc(c.weakness)+'</div>':'')+'<small class="coach07fit">선수단 궁합 '+(ps.length?fit+'%':'선수 영입 후 확인')+'</small><p class="coach07sub">'+esc(tacticText(c.base))+'</p>'+action+'</article>'
+  return '<article class="coach07card '+(rare?'premium07':'')+'"><div class="coach07identity"><div class="coach07avatar" data-coach-portrait="'+esc(c.id)+'" aria-hidden="true">'+initials+'</div><div><small>'+esc(tag+'감독 · '+CC07.styles[c.style].label)+'</small><strong>'+esc(c.name)+'</strong><small>'+shownOvr+' OVR'+(active?' · CHOVY SYNERGY':'')+'</small></div><div class="coach07cost">'+c.cost+'<small>'+(c.gradeCost&&c.gradeCost!==c.cost?'계약 COST · 기준 '+c.gradeCost:'COST')+'</small></div></div>'+(!compact?'<div class="coach07stats">'+CC07.STAT_NAMES.map((n,i)=>'<div class="coach07stat"><span>'+n+'</span><meter min="0" max="100" value="'+s[i]+'"></meter><b>'+s[i]+'</b></div>').join('')+'</div>':'')+'<div class="coach07trait">◆ '+esc(traitName)+traitHTML+'</div>'+(c.weakness?'<div class="coach07weak">− '+esc(c.weakness)+'</div>':'')+'<small class="coach07fit">선수단 궁합 '+(ps.length?fit+'%':'선수 영입 후 확인')+'</small><p class="coach07sub">'+esc(tacticText(c.base))+'</p>'+action+'</article>'
  }
  function showCoach07(){
   if(!S)return;const cap=coachCap07(),spent=total(roster);
@@ -4238,7 +4238,7 @@ if(typeof window!=="undefined")window.RTGCoach07=RTGCoach07;
  window.sellCoach07=async()=>{if(!S?.coach||run||running||restoring)return;const c=S.coach;if(!await ask73('감독 계약 해지',coachName07(c)+' · '+c.cost+' COST를 반환합니다. 시즌 시작 전 새 감독을 등록해야 합니다.','계약 해지',true)||S.coach!==c||run)return;S.coach=null;message='감독 계약 해지 · '+c.cost+' COST 환급';renderDraft();persist();if(rosterDialog76.open)openRoster76()};
  function coachPanel07(){
   const c=S.coach,cap=coachCap07();
-  return '<div class="rtg-sectionhead"><div><small>COACHING STAFF / REQUIRED</small><h3>'+(c?'감독 등록 완료':'감독 등록 · 필수')+'</h3></div><b>'+(c?'1/1':'0/1')+'</b></div>'+(c?coachCard07(c,{compact:true}):'<p>감독 영입 또는 셀프 감독 생성 중 선택하세요.</p><p>전체 60 COST 공유 · 감독 최대 '+cap+' COST · 계약 제안 '+negLeft23(false)+'/3</p>')+'<div class="coach07actions"><button class="primary" onclick="openCoach07()">'+(c?'감독 변경':'감독 시장 / 셀프 생성')+' ↗</button>'+(c?'<button onclick="sellCoach07()">계약 해지</button>':'')+'</div>'
+  return '<div class="rtg-sectionhead"><div><small>COACHING STAFF / REQUIRED</small><h3>'+(c?'감독 등록 완료':'감독 등록 · 필수')+'</h3></div><b>'+(c?'1/1':'0/1')+'</b></div>'+(c?coachCard07(c,{compact:true,action:'<button type="button" onclick="registeredCoach23()">감독 상세 정보 ↗</button>'}):'<p>감독 영입 또는 셀프 감독 생성 중 선택하세요.</p><p>전체 60 COST 공유 · 감독 최대 '+cap+' COST · 계약 제안 '+negLeft23(false)+'/3</p>')+'<div class="coach07actions"><button class="primary" onclick="openCoach07()">'+(c?'감독 변경':'감독 시장 / 셀프 생성')+' ↗</button>'+(c?'<button onclick="sellCoach07()">계약 해지</button>':'')+'</div>'
  }
  totals76=function(){const used=total(roster),full=used+(S.coach?.cost||0);return {used,full,n:roster.filter(Boolean).length,b:S.coach?1:0}};
  rosterSlots76=function(){return [...ROLES.map((r,i)=>({r,p:roster[i]})),{r:'COACH',p:S.coach?{...S.coach,rating:S.coach.ovr,price:S.coach.cost}:null}]};
@@ -4785,7 +4785,7 @@ function migrateManagerTactic09(state){if(!state||Object.prototype.hasOwnPropert
  const draftBefore23=window.renderDraft;window.renderDraft=function(){if(S&&roster&&!run)cash=playerCap07()-total(roster);const v=draftBefore23();if(S&&!run){$('draftProgress').style.width=clamp(total(roster)/playerCap07()*100,0,100)+'%';const hero=$('hero')?.querySelector('.muted');if(hero)hero.textContent='선수 5명과 감독 1명 · 통합 60 COST. 감독 계약에 따라 선수단 예산이 달라집니다.'}return v};
  function dbCard23(c){
   const ps=teamProfiles07(roster),s=CC07.statsFor(c,ps),id=CC07.coaches.indexOf(c),bounds=CC07.offerBounds(c,coachCap07()),possible=bounds.min<=bounds.max&&coachValid07(roster,CC07.contractCard(c,bounds.min)),own=S.coach?.id===c.id;
-  return '<button type="button" class="coachDBCard23 '+(c.cost>=11?'premium23':'')+'" onclick="coachDetail23('+id+')" aria-label="'+esc(coachName07(c)+' 상세 정보')+'"><span class="coach07avatar" data-coach-portrait="'+esc(c.id)+'">'+esc(Array.from(c.name).slice(0,2).join('').toUpperCase())+'</span><span class="coachDBText23"><small>'+esc((c.year?c.year+' '+c.team+' · ':'')+CC07.styles[c.style].label)+'</small><b>'+esc(c.name)+'</b><small>'+Math.round(mean(s))+' OVR · '+(ps.length?'궁합 '+CC07.fit(c,ps)+'%':'궁합 미확정')+' · '+(own?'등록 중':possible?'제안 가능':'예산/등록 조건 부족')+'</small></span><span class="coachDBCost23"><strong>'+c.cost+'</strong><small>기준 COST</small></span><span aria-hidden="true" class="coachDBArrow23">›</span></button>'
+  return '<button type="button" class="coachDBCard23 '+(c.cost>=11?'premium23':'')+'" onclick="coachDetail23('+id+')" aria-label="'+esc(coachName07(c)+' 상세 정보')+'"><span class="coach07avatar" data-coach-portrait="'+esc(c.id)+'">'+esc(Array.from(c.name).slice(0,2).join('').toUpperCase())+'</span><span class="coachDBText23"><small>'+esc((c.year?c.year+' '+c.team+' · ':'')+CC07.styles[c.style].label)+'</small><b>'+esc(c.name)+'</b><small>'+Math.round(mean(s))+' OVR · '+(ps.length?'궁합 '+CC07.fit(c,ps)+'%':'궁합 미확정')+' · '+(own?'등록 중':!possible?'예산/등록 조건 부족':negLeft23()?'제안 가능':!transferMode07&&c.cost<=6&&coachValid07(roster,CC07.contractCard(c,c.cost))?'기본 계약 가능':'제안권 소진')+'</small></span><span class="coachDBCost23"><strong>'+c.cost+'</strong><small>기준 COST</small></span><span aria-hidden="true" class="coachDBArrow23">›</span></button>'
  }
  let selectedCoach23=-1,offer23=null,returnScroll23=0,returnLimit23=24;
  const css23=document.createElement('style');css23.textContent=String.raw`
@@ -4801,15 +4801,15 @@ function migrateManagerTactic09(state){if(!state||Object.prototype.hasOwnPropert
   const c=CC07.coaches[selectedCoach23],root=$('coach07body');if(!c||!root)return;
   const ps=teamProfiles07(roster),cap=coachCap07(),bounds=CC07.offerBounds(c,cap),p=currentNegotiation23(c),any=pendingInMode23(),own=S.coach?.id===c.id,eligible=bounds.max>=bounds.min&&coachValid07(roster,CC07.contractCard(c,bounds.min)),left=negLeft23(),baseAffordable=coachValid07(roster,CC07.contractCard(c,c.cost)),fallback=!transferMode07&&left===0&&c.cost<=6&&baseAffordable&&!own&&(!any||any.status==='reject');
   offer23=clamp(Number.isInteger(offer23)?offer23:c.cost,bounds.min,Math.max(bounds.min,bounds.max));
-  let contract='<section class="coachContract23"><h3>계약 제안</h3><p class="coach07note">기준 '+c.cost+' COST · 계약금에 따라 능력치가 바뀌지 않습니다. 남은 제안 '+left+'/'+(transferMode07?1:3)+'</p>';
-  if(own)contract+='<p>현재 등록된 감독입니다. 계약 '+S.coach.cost+' COST.</p>';
+  let contract='<section class="coachContract23"><h3>계약 제안</h3><p class="coach07note">기준 '+c.cost+' COST · 계약금에 따라 능력치가 바뀌지 않습니다. 남은 제안 '+left+'/'+(transferMode07?1:3)+'</p>'+(p?.status==='reject'?'<p class="coach23Bad" role="status">직전 제안 '+p.price+' COST 거절</p>':'');
+  if(own)contract+='<p>현재 등록된 감독입니다. 계약 '+S.coach.cost+' COST · 기준 '+c.cost+' COST.</p>';
   else if(p&&['accept','counter'].includes(p.status)){contract+='<div class="coach23Pending"><b>'+ (p.status==='accept'?'감독이 제안을 수락했습니다.':'감독의 역제안')+'</b><p>계약 '+p.price+' COST · 선수단 최대 '+CC07.playerBudget(p.price)+' COST</p><div class="coach07actions"><button class="primary" onclick="resolveContract23(true)" '+(!coachValid07(roster,CC07.contractCard(c,p.price))?'disabled':'')+'>계약 확정</button><button onclick="resolveContract23(false)">거절</button></div></div>'}
   else if(any&&any.id!==c.id&&['accept','counter'].includes(any.status)){const other=CC07.coaches.findIndex(x=>x.id===any.id);contract+='<p>다른 감독과의 협상 결과를 먼저 확정하거나 거절하세요.</p><button onclick="coachDetail23('+other+')">진행 중인 협상 ↗</button>'}
   else if(!eligible)contract+='<p>현재 예산 또는 동일 인물 등록 조건상 제안할 수 없습니다. (최소 제안 '+bounds.min+' COST)</p>';
   else if(fallback)contract+='<p>협상권 소진 · 저코스트 감독은 기준가로 기본 계약할 수 있습니다.</p><button class="primary" onclick="fallbackCoach23()">기본 계약 · '+c.cost+' COST</button>';
   else if(left===0)contract+='<p>계약 제안 기회를 모두 사용했습니다. '+(transferMode07?'선수 교체 또는 이적시장 건너뛰기를 이용하세요.':'4~6 COST 감독 기본 계약 또는 셀프 감독 생성을 이용하세요.')+'</p>';
   else{const offers=Array.from({length:bounds.max-bounds.min+1},(_,i)=>bounds.min+i).filter(v=>coachValid07(roster,CC07.contractCard(c,v)));if(!offers.includes(offer23))offer23=offers.at(-1)??bounds.min;
-   if(p?.status==='reject')contract+='<p class="coach23Bad" role="status">직전 제안 '+p.price+' COST 거절 · 다른 제안 또는 감독을 선택하세요.</p>';
+
    contract+='<label>제안 COST<select aria-label="계약 제안 COST" onchange="changeOffer23(this.value)">'+offers.map(v=>'<option value="'+v+'" '+(v===offer23?'selected':'')+'>'+v+' COST'+(v<c.cost?' · 할인 제안':v>c.cost?' · 우선 계약':' · 기준가')+'</option>').join('')+'</select></label><div class="coachOfferGrid23"><div><small>예상 수락 확률</small><strong>'+chanceText23(CC07.offerChance(c,ps,offer23))+'</strong></div><div><small>계약 후 선수단 한도</small><strong>'+CC07.playerBudget(offer23)+' COST</strong></div></div><p class="coach07sub">실패 시 역제안 또는 거절이 발생할 수 있습니다. 구단 인연, 선수단 궁합·체급이 확률에 반영됩니다.</p><button class="primary" onclick="sendOffer23()" '+(!offers.length?'disabled':'')+'>계약 제안 · '+offer23+' COST</button>'}
   contract+='</section>';
   root.innerHTML='<div class="coach23DBTop"><button onclick="backCoachDB23()">‹ 감독 DB</button><b>감독 상세 정보</b></div>'+coachCard07(c,{compact:false})+prepHTML23(c,ps)+contract;
@@ -4832,6 +4832,7 @@ function migrateManagerTactic09(state){if(!state||Object.prototype.hasOwnPropert
  const commitBefore23=commitCoach07;commitCoach07=function(c){if(!c||!coachValid07(roster,c)||run)return false;const n=negState23(),p=n.pending;n.pending=null;const ok=commitBefore23(c);if(!ok)n.pending=p;else{cash=playerCap07()-total(roster);persist()}return ok};
  function openCoachMode23(mid=false){if(!S||running||restoring||mid&&(!run||run.done||!S.pendingTransfer||S.transferUsed)||!mid&&run)return;if(rosterDialog76.open)rosterDialog76.close();if($('submitDialog').open)$('submitDialog').close();if(mid&&$('rtgInfo').open)$('rtgInfo').close();transferMode07=mid;coachMsg07='';selfDraft07=newSelfDraft07();coachView07='db';coachDB07();if(!coachModal07.open)coachModal07.showModal();const p=pendingInMode23();if(p&&['accept','counter'].includes(p.status)){const i=CC07.coaches.findIndex(c=>c.id===p.id);if(i>=0)coachDetail23(i)}else coachModal07.scrollTop=0}
  window.openCoach07=()=>openCoachMode23(false);
+ window.registeredCoach23=function(){if(!S?.coach||running||restoring)return;if(rosterDialog76.open)rosterDialog76.close();transferMode07=false;coachView07='registered';const c=S.coach;$('coach07body').innerHTML='<div class="coach23DBTop"><b>등록 감독 상세</b>'+(!run?'<button onclick="coachDB07()">감독 DB ↗</button>':'')+'</div>'+coachCard07(c,{compact:false})+prepHTML23(c,teamProfiles07(roster));if(!coachModal07.open)coachModal07.showModal();coachModal07.scrollTop=0;attachPortraits()};
  window.coachTab07=function(v){if(v==='self'&&!transferMode07){coachView07='self';coachMsg07='';showCoach07();coachModal07.scrollTop=0}else coachDB07()};
  window.rerollCoach07=()=>{};window.hireCoach07=()=>{};window.commitTransferCoach07=()=>{};
  window.transferCoach07=()=>openCoachMode23(true);
@@ -4846,7 +4847,7 @@ function migrateManagerTactic09(state){if(!state||Object.prototype.hasOwnPropert
   for(let i=0;i<2;i++){const p=g.staff23[i];if(!p)continue;g.logs.push({time:'00:00',side:i,text:'감독 준비 · 컨디션 '+signed23(p.form)+' / 메타 '+signed23(p.meta)+(sets?' / 다전제 '+signed23(p.series):'')+(p.conditionFail?' · 컨디션 관리 실패':'')+(p.metaFail?' · 메타 준비 미흡':'')})}
   return g
  };
- const strengthBefore23=strengthAt;strengthAt=function(s,roles,kind){const v=strengthBefore23(s,roles,kind),p=game?.staff23?.[s];if(v<=-100||!p)return v;return v+clamp(p.form+p.meta*(kind==='objective'||kind==='gank'?1:.7)+p.series,-6,5)};
+ const strengthBefore23=strengthAt;strengthAt=function(s,roles,kind){const v=strengthBefore23(s,roles,kind),p=game?.staff23?.[s];if(v<=-100||!p)return v;return v+clamp(p.form+p.meta*(kind==='objective'||kind==='gank'?1:.7)+p.series,-4.5,3.5)};
  const resultBefore23=window.renderSetResult;window.renderSetResult=function(){const v=resultBefore23();if(headless||!game?.done||!game.staff23)return v;const root=$('setResult'),p=game.staff23[0],q=game.staff23[1];if(!p||!q)return v;root.querySelector('.staffReview23')?.remove();const html='<section class="coachPrep23 staffReview23"><h3>감독 준비 및 선수 컨디션</h3><dl>'+[['컨디션 관리','form'],['메타 실행력','meta'],['다전제 대응','series']].map(([label,k])=>'<dt>'+label+'</dt><dd>우리 '+signed23(p[k])+' / 상대 '+signed23(q[k])+'</dd>').join('')+'</dl><small>'+(p.conditionFail?'컨디션 관리 실패 발생. ':'')+(p.metaFail?'메타 준비 미흡 발생. ':'')+'유저의 직접 밴픽·전술 지시와 별개로 경기 엔진에 반영된 보정입니다.</small></section>';const foot=root.querySelector('.draftfooter');if(foot)foot.insertAdjacentHTML('beforebegin',html);else root.insertAdjacentHTML('beforeend',html);return v};
  window.RTGCoachContract23={state:()=>negState23(),left:negLeft23};
 
