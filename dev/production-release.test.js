@@ -3,7 +3,7 @@ const fs=require("node:fs"),assert=require("node:assert/strict"),path=require("n
 const root=path.join(__dirname,".."),read=p=>fs.readFileSync(path.join(root,p),"utf8");
 const s=read("index.html"),legacy=read("legacy-v0.6.18.html"),sw=read("sw.js");
 for(const m of s.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g))new Function(m[1]);new Function(sw);
-assert(s.includes("<title>RTG | Road to Glory v0.7.10</title>"));assert(s.includes("const STORE='rtg-v070-save'"));assert(legacy.includes("const STORE='rtg-v060-save'"));assert(s.includes("legacy-v0.6.18.html"));assert(s.includes("(function install71()"));
+const release=s.match(/<title>RTG \| Road to Glory v(\d+\.\d+\.\d+)<\/title>/)?.[1];assert(release);assert(s.includes("const UI64='"+release+"'"));assert(sw.includes("rtg-pwa-"+release.replace(/\./g,"")+"-"));assert(s.includes("const STORE='rtg-v070-save'"));assert(legacy.includes("const STORE='rtg-v060-save'"));assert(s.includes("legacy-v0.6.18.html"));assert(s.includes("(function install71()"));
 const data=JSON.parse(read("assets/portraits/index.json"));for(const a of data.entries)if(a.local){const p=path.resolve(root,a.local);assert(p.startsWith(path.resolve(root,"assets/portraits")+path.sep));const bytes=fs.readFileSync(p);assert(bytes.subarray(0,4).toString()==="RIFF"&&bytes.subarray(8,12).toString()==="WEBP");if(a.sha256)assert.equal(require("node:crypto").createHash("sha256").update(bytes).digest("hex"),a.sha256)}
 const fake=new Map([["rtg-v060-save","legacy"],["rtg07-synergy-preview-save",JSON.stringify({version:"0.6.3",S:{coachMode07:true},roster:Array(5).fill(null)})]]);const mig=[...s.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].find(m=>m[1].includes("function migrateRTG070"));assert(mig);new Function("localStorage",mig[1])({getItem:k=>fake.get(k)??null,setItem:(k,v)=>fake.set(k,v)});assert.equal(fake.get("rtg-v060-save"),"legacy");assert.equal(fake.get("rtg-v070-save"),fake.get("rtg07-synergy-preview-save"));
 console.log("Production HTML, legacy storage, and "+data.entries.filter(a=>a.local).length+" WebP hashes verified.");
@@ -98,3 +98,21 @@ assert(s.includes('active=!desktop||marketPinned09&&fits'));
 assert(s.includes('const active=mode.pin&&fits'));
 assert(s.includes('new ResizeObserver(syncDraftPin19)'));
 console.log('Scroll chaining, team shortcut alignment, measured sticky-panel safety and pin preference verified.');
+
+
+// Balance24: deterministic limited coach market, pressure order, individual roles.
+const balance24=new Function(s.split('// BALANCE24 CORE START')[1].split('// BALANCE24 CORE END')[0].replace(/^.*\n/,'')+';return {market24,pressure24,mental24,skillProfile24,resourceEffect24,PROMOTIONS24}')();
+const coachStart24=s.indexOf("const RTGCoach07=(function makeCoachCore07(){"),coachEnd24=s.indexOf('if(typeof module!=="undefined"&&module.exports){module.exports=RTGCoach07');
+const coach24=new Function(s.slice(coachStart24,coachEnd24)+";return RTGCoach07")();
+for(let i=0;i<1000;i++){const a=balance24.market24("market"+i,coach24.coaches),b=balance24.market24("market"+i,coach24.coaches);assert.equal(a.length,24);assert.equal(new Set(a.map(c=>c.name.toLowerCase())).size,24);assert.deepEqual(a.map(c=>c.id),b.map(c=>c.id));assert.deepEqual([a.filter(c=>c.cost<=6).length,a.filter(c=>c.cost>=7&&c.cost<=9).length,a.filter(c=>c.cost>=10&&c.cost<=12).length,a.filter(c=>c.cost>=13).length],[6,8,7,3]);}
+assert.equal(balance24.pressure24({stage:3,sub:1,bo:5,score:[0,0]}),85);
+assert.equal(balance24.pressure24({world:true,round:0,sw:[0,0],bo:1,score:[0,0]}),55);
+assert.equal(balance24.pressure24({world:true,round:3,bo:5,score:[2,2],results:{a:true,b:true,c:true,d:true,e:true}}),125);
+const ps24={lane:80,farm:80,fight:80,play:80,macro:80,vision:80,adapt:80,stable:80,low:80,resource:1};
+const bengi24=balance24.skillProfile24({name:'Bengi',year:2016,role:1,rating:80},ps24),uzi24=balance24.skillProfile24({name:'Uzi',year:2018,role:3,rating:96},ps24);
+assert(bengi24.macro>uzi24.macro&&bengi24.low>uzi24.low&&bengi24.resource<uzi24.resource);
+assert(balance24.resourceEffect24(bengi24,1,3)>balance24.resourceEffect24(uzi24,1,3));
+assert.equal(balance24.PROMOTIONS24.length,4);
+assert(s.includes('!coachAvailable24(c)||!canNeg23()'));
+assert(s.includes('d.S.balance24=on'));
+console.log('Balance24: 1,000 seeded markets, pressure hierarchy, roles, and save/contract guards verified.');
