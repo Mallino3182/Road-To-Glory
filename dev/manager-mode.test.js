@@ -1,0 +1,40 @@
+/* Manager25 mode checks. Run: node dev/manager-mode.test.js. Uses a minimal DOM mock, not browser E2E. */
+const s=require('node:fs').readFileSync(require('node:path').join(__dirname,'../index.html'),'utf8');
+const core=s.split('// MANAGER25 CORE START')[1].split('// MANAGER25 CORE END')[0];
+const integration=s.split('// MANAGER25 INTEGRATION START')[1].split('// MANAGER25 INTEGRATION END')[0];
+const MOCK="\nconst nodes={};\nfunction el(id=''){\n const classes=new Set(),e={id,innerHTML:'',textContent:'',disabled:false,dataset:{},style:{setProperty(){}},classList:{toggle(k,v){if(v===undefined)v=!classes.has(k);if(v)classes.add(k);else classes.delete(k);return !!v},contains:k=>classes.has(k),remove:k=>classes.delete(k)},after(p){nodes[p.id]=p},querySelector(q){return q==='.resulthero'?nodes.hero:q==='.draftfooter button.primary'?nodes.foot:null},insertAdjacentHTML(pos,h){this.innerHTML=h+this.innerHTML}};\n if(id)nodes[id]=e;return e\n}\nfor(const k of ['draftScreen','next','autoSeries','matchRosters','selectedSummary','setResult','hero','foot','rtgInfo','rtgInfoBody','navAux68','navStatus68'])el(k);\nnodes.autoSeries.parentElement=el('skipRow');\nconst $=k=>nodes[k]||null;\nconst document={createElement:()=>el(),head:{append(){}},documentElement:el('html')};\ndocument.documentElement.classList.toggle('rtgMobileNav68',true);\nconst memory=new Map(),localStorage={getItem:k=>memory.get(k)??null,setItem:(k,v)=>memory.set(k,v)};\nlet S,run={done:false,score:[0,0],bo:3},game=null,cross={complete:false},headless=false,running=false,infoTab='',stage='draft',confirm=true,confirmCount=0,saveCount=0,advanced=0,manualAction=0,tacticAction=0;\nlet scopes=[],auxAction68=()=>{};const nav68={offsetHeight:60};\nconst window={\n autoRun60:async scope=>{scopes.push(scope)},\n renderChoices:()=>{nodes.next.textContent='수동 픽';nodes.next.disabled=false;nodes.next.onclick=()=>manualAction++},\n renderSetResult:()=>{nodes.foot.textContent='다음 세트 밴픽 →';nodes.foot.onclick=()=>advanced++;nodes.foot.dataset={}},\n openData60:()=>{}\n};\nlet ensureFreshState=()=>{S={coach:{name:'TEST',cost:12},managerTactic09:{resource:2}}},restore=d=>{S=d.S};\nlet syncNav68=()=>{};\nconst managerMode09=()=>!!S.managerTactic09,coachName07=c=>c?.name||'감독 없음',matchTactic=()=>({resource:2}),tacticText=()=>'미드 중심',esc=x=>String(x);\nfunction persist(){saveCount++}\nfunction queueNav68(){}\nfunction stage68(){return stage}\nfunction renderChoices(){return window.renderChoices()}\nfunction openData60(tab){return window.openData60(tab)}\nfunction autoRun60(scope){return window.autoRun60(scope)}\nfunction openNextDraft(){advanced++}\nfunction openManagerTactic09(){tacticAction++}\nfunction notify73(){}\nasync function ask73(){confirmCount++;return confirm}\nfunction navLabel68(e,icon,label){e.textContent=label}\n";
+const API="\nreturn {window,nodes,memory,fresh:()=>ensureFreshState(),restore:d=>restore(d),state:()=>S,confirm:v=>confirm=v,confirmCount:()=>confirmCount,scopes,saveCount:()=>saveCount,advanced:()=>advanced,manualAction:()=>manualAction,tacticAction:()=>tacticAction,context:(p)=>{if('stage'in p)stage=p.stage;if('run'in p)run=p.run;if('game'in p)game=p.game;if('cross'in p)cross=p.cross;if('running'in p)running=p.running;if('headless'in p)headless=p.headless},nav:()=>syncNav68(),aux:()=>auxAction68(),core:{managerModeValue25,managerModeAfterAuto25,managerModeCanStart25}};\n";
+
+(async()=>{
+ const q=new Function(MOCK+core+integration+API)(),a=require('node:assert/strict');
+ let n=0;const check=(v,m)=>{a.ok(v,m);n++};
+ for(const mode of [null,'unknown','manual','auto'])for(const scope of ['set','series','event','season','invalid'])for(const valid of [true,false])check(q.core.managerModeAfterAuto25(mode,scope,valid)===(valid&&['series','event','season'].includes(scope)||mode==='auto'?'auto':'manual'),'mode transition');
+ const r={done:false,score:[1,1],bo:3};
+ check(q.core.managerModeCanStart25('series',false,r,{done:true}),'unfinished series');
+ check(!q.core.managerModeCanStart25('series',false,{...r,score:[2,0]},{done:true}),'finished series');
+ check(!q.core.managerModeCanStart25('set',false,r,{done:true}),'finished set');
+ check(!q.core.managerModeCanStart25('season',true,r,null),'running guard');
+ check(!q.core.managerModeCanStart25('event',false,{...r,done:true},null),'done guard');
+ check(!q.core.managerModeCanStart25('event',false,null,null),'no run guard');
+ q.fresh();check(q.state().managerPlay25==='manual','new install defaults to manual before opt-in');
+ await q.window.autoRun60('set');check(q.state().managerPlay25==='manual','single set skip does not activate persistent mode');
+ await q.window.autoRun60('series');check(q.state().managerPlay25==='auto'&&q.memory.get('rtg-manager-mode25')==='auto','series activates and remembers auto');
+ check(q.state().managerTactic09.resource===2,'team strategy preserved');
+ q.window.renderChoices();check(q.nodes.draftScreen.classList.contains('manager25'),'compact draft view active');
+ check(q.nodes.next.textContent==='시리즈 자동 진행 →','primary draft CTA');await q.nodes.next.onclick();check(q.scopes.at(-1)==='series','primary dispatches automatic scope');
+ q.nav();check(q.nodes.navAux68.textContent==='팀 전술','mobile tactic label');q.aux();check(q.tacticAction()===1,'mobile tactic action');
+ q.fresh();check(q.state().managerPlay25==='auto','fresh season preserves mode');
+ q.restore({S:{coach:{name:'OLD',cost:8}}});check(q.state().managerPlay25==='manual','old saves remain manual');
+ q.restore({S:{coach:{name:'SAVE',cost:12},managerPlay25:'auto',managerTactic09:{resource:2}}});check(q.state().managerPlay25==='auto','saved auto mode restores');
+ q.confirm(false);await q.window.chooseManagerMode25('manual');check(q.state().managerPlay25==='auto','cancel manual switch preserves auto');
+ q.confirm(true);await q.window.chooseManagerMode25('manual');check(q.state().managerPlay25==='manual'&&q.memory.get('rtg-manager-mode25')==='manual','confirmed manual mode persists');
+ check(!q.nodes.draftScreen.classList.contains('manager25'),'manual view restored');
+ check(q.nodes.next.textContent==='수동 픽','manual primary restored');q.nodes.next.onclick();check(q.manualAction()===1,'manual action restored');check(q.confirmCount()===2,'explicit confirmations');
+ q.context({stage:'result',run:{done:false,score:[1,0],bo:3},game:{done:true}});await q.window.chooseManagerMode25('auto');q.window.renderSetResult();check(q.nodes.foot.textContent==='남은 시리즈 자동 진행 →','result continues same series');await q.nodes.foot.onclick();check(q.scopes.at(-1)==='series','result CTA routes same series');
+ q.context({run:{done:false,score:[2,0],bo:3}});q.window.renderSetResult();check(q.nodes.foot.textContent==='다음 대회 / 단계 준비 →','completed series stops at management stage');q.nodes.foot.onclick();check(q.advanced()===1,'next stage does not run automatically');
+ await q.window.chooseManagerMode25('manual');check(q.nodes.foot.textContent==='다음 대회 / 단계 →','manual result restored');await q.window.autoRun60('series');check(q.state().managerPlay25==='manual','completed series no-op does not opt in');
+ q.context({stage:'draft',game:null,run:{done:false,score:[0,0],bo:3},running:true});await q.window.chooseManagerMode25('auto');check(q.state().managerPlay25==='manual','no switching while running');
+ await q.window.autoRun60('event');check(q.state().managerPlay25==='manual','no opt in while already running');
+ q.context({running:false,cross:{complete:true}});await q.window.chooseManagerMode25('auto');q.window.renderChoices();check(q.nodes.managerDraft25.innerHTML.includes('이미 확정된 이번 세트 밴픽은 그대로 진행합니다.'),'confirmed draft preserved');
+ console.log('Manager25: '+n+' core and mocked integration checks passed.');
+})().catch(e=>{console.error(e);process.exitCode=1});
