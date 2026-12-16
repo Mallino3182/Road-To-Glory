@@ -160,3 +160,22 @@ console.log('Balance24: 1,000 seeded markets, pressure hierarchy, roles, and sav
  }
  console.log('Blue-left and red-right HUD, matchups, series score and gold chart verified.');
 }
+
+// Check that team condition enters the revised engine once, while old sets keep their original inputs.
+{
+ const core=s.split('// BALANCE24 CORE START')[1].split('// BALANCE24 CORE END')[0].replace(/^.*\n/,'');
+ const {individual24,staffBlend24}=new Function(core+';return {individual24,staffBlend24}')();
+ const player={role:2,year:2026,name:'MID',skills:{resource:1}}, coach={id:'test',name:'test'};
+ const condition=(form,modern)=>individual24(player,coach,{form},55,[0,0],0,'qa',90,90,80,2,false,modern).condition;
+ assert.equal(condition(1,true),condition(0,true));
+ assert(Math.abs(condition(1,false)-condition(0,false)-.37)<1e-9);
+ assert.equal(staffBlend24({form:1,meta:0,series:0},coach,55,0,false,0).form,.37);
+ const best=new Function('clamp',s.slice(s.indexOf('function bestPickChance30('),s.indexOf('function pickOne27('))+';return bestPickChance30')((v,l,h)=>Math.min(h,Math.max(l,v)));
+ assert.equal(best(80,true,true),.76);
+ assert.equal(best(80,true,false),.88);
+ for(let skill=45;skill<=100;skill++){
+  assert(best(skill,true,true)<best(skill,true,false));
+  assert.equal(best(skill,false,true),best(skill,false,false));
+ }
+ console.log('Coach condition, draft difficulty and legacy picks verified.');
+}
