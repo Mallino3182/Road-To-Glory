@@ -116,3 +116,47 @@ assert.equal(balance24.PROMOTIONS24.length,4);
 assert(s.includes('!coachAvailable24(c)||!canNeg23()'));
 assert(s.includes('d.S.balance24=on'));
 console.log('Balance24: 1,000 seeded markets, pressure hierarchy, roles, and save/contract guards verified.');
+
+// A team's simulation index does not change when it drafts on the red side.
+// Exercise the production HUD and gold history with both sides and both pick orders.
+{
+ const section=(from,to)=>{
+  const a=s.indexOf(from),b=s.indexOf(to,a+from.length);
+  assert(a>=0&&b>a);
+  return s.slice(a,b);
+ };
+ const functions=[
+  section('function sideView29(', 'function hiddenReport('),
+  section('function renderHud44(', 'window.renderGame=function(){origGame()'),
+  section('function paintChart(', 'function drawChart(')
+ ].join('\n');
+ const draw=new Function('game','cross','run','$',`
+  const esc=String,labelTeam=t=>t.name,ROLES=['TOP'],stamp=()=>'15:30';
+  const champion=String,dragonMark=String,objectiveClock=String,activeBuff=String,objectiveIcon51=String;
+  const chartMarkup=h=>h;
+  ${functions}
+  renderHud44();paintChart('chart');
+  return sideView29();
+ `);
+ const run={name:'DREAM TEAM',opponent:{name:'2026 G2'},score:[0,1],bo:3,label:'First Stand'};
+ const top=(name,gold)=>[{name,gold,cs:150,damage:2000,k:0,d:0,a:1,champ:'Test'}];
+ const game={players:[top('Smeb',5650),top('BrokenBlade',4782)],tick:31,history:[0,-2682],
+  gold:[24218,26900],kills:[1,9],tower:[1,2],grubs:[2,1],herald:[0,0],soul:[0,0],
+  dragonTypes:[['Ocean'],['Infernal','Cloud']],dragonOrder:[],drag:[1,2]};
+ const elements={},get=id=>elements[id]??={classList:{add(){}},setAttribute(){},getBoundingClientRect(){return {width:600}}};
+ for(const blue of [0,1])for(const first of [0,1]){
+  game.blueTeam63=blue;
+  const before=JSON.stringify(game),view=draw(game,{choice63:{blue,first}},run,get);
+  const hud=get('broadcastHud').innerHTML,lanes=get('broadcastMatchups').innerHTML;
+  assert(hud.includes('DREAM TEAM')&&hud.includes('2026 G2'));
+  assert.equal(hud.indexOf('DREAM TEAM')>hud.indexOf('2026 G2'),blue===1);
+  assert(hud.includes('BO3 · '+(blue?'1 : 0':'0 : 1')));
+  assert(hud.includes('<b>'+(blue?9:1)+'</b><span>'+(blue?'26.9':'24.2')+'K G</span>'));
+  assert.equal(lanes.indexOf('Smeb')>lanes.indexOf('BrokenBlade'),blue===1);
+  assert(lanes.includes(blue?'-868G':'+868G'));
+  assert.equal(view.gap(game.gold),blue?2682:-2682);
+  assert.equal(get('chart').innerHTML.at(-1),view.gap(game.gold));
+  assert.equal(JSON.stringify(game),before);
+ }
+ console.log('Blue-left and red-right HUD, matchups, series score and gold chart verified.');
+}
