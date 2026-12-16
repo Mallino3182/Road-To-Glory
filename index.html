@@ -5154,10 +5154,17 @@ function migrateManagerTactic09(state){if(!state||Object.prototype.hasOwnPropert
  const skipBefore23=window.S60skipTransfer;window.S60skipTransfer=function(){const n=negState23();if(n.pending?.mid)n.pending=null;return skipBefore23()};
  // COACH23 UI END
  // Both teams receive persistent pregame management effects independent of manual draft or tactics.
+ function logStaff30(g,sets){
+  for(let i=0;i<2;i++){
+   const p=g.staff23[i],a=g.staff24?.[i]||p;
+   if(!p)continue;
+   g.logs.push({time:'00:00',side:i,text:'감독 준비 · 컨디션 '+signed23(a.form)+' / 메타 '+signed23(a.meta)+(sets?' / 다전제 '+signed23(a.series):'')+(p.conditionFail?' · 컨디션 관리 실패':'')+(p.metaFail?' · 메타 준비 미흡':'')});
+  }
+ }
  const gameBefore23=window.makeGame;window.makeGame=function(){
   const g=gameBefore23(),sets=(run.score[0]||0)+(run.score[1]||0),last=run.setRecords?.at(-1),pair=[S.coach,opponentCoach07()];
   g.staff23=pair.map((c,i)=>c?CC07.staffGame(c,teamProfiles07(i?run.opponent.players:roster),{seed:g.rngSeed+'|staff23|'+i,sets,previousLoss:!!last&&last.win!==i}):null);
-  for(let i=0;i<2;i++){const p=g.staff23[i];if(!p)continue;g.logs.push({time:'00:00',side:i,text:'감독 준비 · 컨디션 '+signed23(p.form)+' / 메타 '+signed23(p.meta)+(sets?' / 다전제 '+signed23(p.series):'')+(p.conditionFail?' · 컨디션 관리 실패':'')+(p.metaFail?' · 메타 준비 미흡':'')})}
+  if(!g.balance30)logStaff30(g,sets);
   return g
  };
  const strengthBefore23=strengthAt;strengthAt=function(s,roles,kind){const v=strengthBefore23(s,roles,kind),p=game?.staff23?.[s];if(v<=-100||!p)return v;return v+clamp(p.form+p.meta*(kind==='objective'||kind==='gank'?1:.7)+p.series,-4.5,3.5)};
@@ -5274,6 +5281,7 @@ function migrateManagerTactic09(state){if(!state||Object.prototype.hasOwnPropert
   g.balance24=true;g.pressure24=[pressure24(run,0),pressure24(run,1)];g.coachMental24=cs.map(c=>mental24(c,true));g.cr24=cs.map(isCR24);
   g.players24=g.players.map((ps,i)=>ps.map(p=>{const base={...p,rating:p.baseRating??p.rating};return individual24(p,cs[i],g.staff23[i],g.pressure24[i],run.score,i,g.rngSeed,baseProfile24(p).stable,profile(base).stable,cs[i].stats[4],g.tactics[i].resource,final,g.balance30)}));
   g.staff24=g.staff23.map((p,i)=>staffBlend24(p,cs[i],g.pressure24[i],sets,final,i===0?run.history.filter(x=>x.win).length:0));
+  if(g.balance30)logStaff30(g,sets);
   g.crTraits24=cs.map((c,i)=>isCR24(c)?['꾸준한 관리',...(sets>=3?['뒷심']:[]),...(i===0&&run.history.filter(x=>x.win).length>=3?['기록의 사나이']:[]),...(final?['우승 청부사']:[])]:[]);
   g.logs.push({time:'00:00',side:0,text:'대회 압박 '+g.pressure24[0]+' · 감독 멘탈 '+g.coachMental24[0]+' / '+g.coachMental24[1]});return g
  };

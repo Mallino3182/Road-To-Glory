@@ -12,7 +12,7 @@ window.begin30=(blue)=>{
  roster=ROLES.map((_,i)=>({...ALL.find(p=>p.role===i&&baseCost(p)===9),price:9}));
  S.coach=CC07.coaches.find(c=>c.cost===9);cash=6;
  requestSubmit();$('manual27').click();
- run.name='DREAM TEAM';run.score=[0,1];
+ run.name='DREAM TEAM';run.score=[0,0];
  autoDraft();cross.choice63.blue=blue;
  nextGame();clearInterval(timer);game.tick=31;
  game.gold=[24218,26900];game.kills=[1,9];renderGame();series62();
@@ -55,7 +55,7 @@ try{
     pog:el.open&&!!el.querySelector('[data-award69="pog"]'),nav:document.querySelector('#navStatus68').textContent}
   });
   console.log(width,JSON.stringify(end));
-  const expected=end.score[blue]+' : '+end.score[1-blue];
+  assert.notEqual(end.score[0],end.score[1]);const expected=end.score[blue]+' : '+end.score[1-blue];
   assert(end.hero.includes(expected));assert(end.pog);
   if(width<600)assert(end.nav.includes(expected));
   await page.evaluate(()=>{document.querySelector('#awardSkip74').click();document.querySelector('#setResult .draftfooter .primary').click()});
