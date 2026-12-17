@@ -2,7 +2,8 @@
 import { chromium } from 'playwright';
 import { readFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
-const src=await readFile('index.html','utf8');
+const styles=await readFile('rtg-core-0722.css','utf8');
+const src=(await readFile('index.html','utf8')).replace('<link rel="stylesheet" href="./rtg-core-0722.css">',()=>'<style>'+styles+'</style>');
 const anchor='ensureFreshState();let restored=';
 assert(src.includes(anchor));
 const html=src.replace(anchor,`
@@ -37,12 +38,12 @@ try{
    const rect=q=>document.querySelector(q).getBoundingClientRect();
    const t=rect('.hud-mid b'),box=rect('.hud-mid'),names=[...document.querySelectorAll('.hud-main .team29')].map(e=>e.textContent);
    const range=document.createRange();range.selectNodeContents(document.querySelector('.hud-mid b'));const ink=range.getBoundingClientRect();
-   return {names,time:range.toString(),fits:ink.left>=box.left-1&&ink.right<=box.right+1&&ink.height<=t.height*1.4,
+   return {names,ours:document.querySelector('.series-score62 b').textContent,time:range.toString(),fits:ink.left>=box.left-1&&ink.right<=box.right+1&&ink.height<=t.height*1.4,
     clock:[t.width,box.width],recordsTop:rect('.battle-details h3').top,seriesBottom:rect('#rtgSeries62').bottom,
     leftTop:rect('.battle-pinhead').top,overflow:document.documentElement.scrollWidth-innerWidth};
   });
   console.log(width,JSON.stringify(live));
-  assert.equal(live.names[blue],'DREAM TEAM');
+  assert.equal(live.names[blue],'DREAM TEAM');assert.equal(live.ours,'DREAM TEAM');
   assert.equal(live.time,'15:30');assert(live.fits);
   assert(live.leftTop>=live.seriesBottom-1);assert(live.overflow<=2);
   if(width>=1001)assert(live.recordsTop>=live.seriesBottom && live.recordsTop<height);
@@ -55,7 +56,7 @@ try{
     pog:el.open&&!!el.querySelector('[data-award69="pog"]'),nav:document.querySelector('#navStatus68').textContent}
   });
   console.log(width,JSON.stringify(end));
-  assert.notEqual(end.score[0],end.score[1]);const expected=end.score[blue]+' : '+end.score[1-blue];
+  assert.notEqual(end.score[0],end.score[1]);const expected=end.score.join(' : ');
   assert(end.hero.includes(expected));assert(end.pog);
   if(width<600)assert(end.nav.includes(expected));
   await page.evaluate(()=>{document.querySelector('#awardSkip74').click();document.querySelector('#setResult .draftfooter .primary').click()});
@@ -66,3 +67,4 @@ try{
  }
  console.log('PASS: six layouts, red/blue score, time, records, POG and next set');
 }finally{await browser.close()}
+

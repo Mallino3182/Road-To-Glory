@@ -2,10 +2,10 @@
 const ROOT=new URL("./",self.location.href);
 const INDEX=new URL("index.html",ROOT).href;
 const MANIFEST=new URL("assets/portraits/index.json",ROOT).href;
-const CACHE="rtg-pwa-0721-v1",LOCAL_CACHE="rtg-local-portraits-v2",META_CACHE="rtg-portrait-manifest-v1";
+const CACHE="rtg-pwa-0722-v1",LOCAL_CACHE="rtg-local-portraits-v2",META_CACHE="rtg-portrait-manifest-v1";
 const REMOTE_PREFIX="rtg-portraits-v3-",WEEK=7*86400000,LOCAL_LIMIT=1500;
 const REMOTE_HOSTS=new Set(["100thieves.com", "25years.sk-gaming.com", "ak-deeplol-ddragon-cdn.deeplol.gg", "as.com", "assets.draftlol.ai", "bcassetcdn.com", "cdn.artivenews.co.kr", "cdn.escharts.com", "cdn.imweb.me", "cdn.myportfolio.com", "cdn.pandascore.co", "cdn.uc.assets.prezly.com", "cdnmedia.webthethao.vn", "cdnportal.mobalytics.gg", "cf-cdn.ps-analytics.org", "cgeimage.commutil.kr", "derivates.kicker.de", "distribution.faceit-cdn.net", "dpm.lol", "e1.365dm.com", "esportbet.com", "esports.kabum.com.br", "genk.mediacdn.vn", "i.17173cdn.com", "image.pngaaa.com", "image.static.bstage.in", "images.crunchbase.com", "images.seeklogo.com", "img.redbull.com", "lolstatic-a.akamaihd.net", "media.vandalsports.com", "minio.yalispor.com.tr", "mir-s3-cdn-cf.behance.net", "patchwiki.biligame.com", "pbs.twimg.com", "penji.co", "res.gengesports.cn", "s-qwer.op.gg", "seeklogo.com", "shop.opticgaming.com", "ssb.wiki.gallery", "static-cdn.jtvnw.net", "static.gosugamers.net", "teamliquid.com", "thumbnews.nateimg.co.kr", "tu.duoduocdn.com", "www.breakflip.com", "www.lequipe.fr", "www.pngitem.com", "www.pngkit.com", "www.ssbwiki.com","upload.wikimedia.org","yt3.ggpht.com","yt3.googleusercontent.com","static.wikia.nocookie.net","static.lolesports.com","images.loldle.net","lol.fandom.com","image.ajunews.com","static.invenglobal.com","static.inven.co.kr","images.squarespace-cdn.com","cdn.oneesports.vn","liquipedia.net","image.xportsnews.com","moegirl.uk","news.nateimg.co.kr","kprofiles.com"]);
-const ASSETS=["manifest.webmanifest","rtg-icon.svg","rtg-icon-180.png","rtg-icon-192.png","rtg-icon-512.png"].map(p=>new URL(p,ROOT).href);
+const ASSETS=["rtg-core-0722.css","rtg-map-0722.jpg","manifest.webmanifest","rtg-icon.svg","rtg-icon-180.png","rtg-icon-192.png","rtg-icon-512.png"].map(p=>new URL(p,ROOT).href);
 const NAVS=new Set(["index.html","synergy-preview.html","coach-preview.html","legacy-v0.6.18.html"].map(p=>new URL(p,ROOT).pathname));
 const pendingPortraits=new Map();
 let lastRemoteCache="";
