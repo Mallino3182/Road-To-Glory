@@ -127,6 +127,7 @@ console.log('Balance24: 1,000 seeded markets, pressure hierarchy, roles, and sav
  };
  const functions=[
   section('function sideView29(', 'function hiddenReport('),
+  section('function series62(){','const oldShow62='),
   section('function renderHud44(', 'window.renderGame=function(){origGame()'),
   section('function paintChart(', 'function drawChart(')
  ].join('\n');
@@ -135,7 +136,8 @@ console.log('Balance24: 1,000 seeded markets, pressure hierarchy, roles, and sav
   const champion=String,dragonMark=String,objectiveClock=String,activeBuff=String,objectiveIcon51=String;
   const chartMarkup=h=>h;
   ${functions}
-  renderHud44();paintChart('chart');
+  const headless=true;
+  series62();renderHud44();paintChart('chart');
   return sideView29();
  `);
  const run={name:'DREAM TEAM',opponent:{name:'2026 G2'},score:[0,1],bo:3,label:'First Stand'};
@@ -150,7 +152,14 @@ console.log('Balance24: 1,000 seeded markets, pressure hierarchy, roles, and sav
   const hud=get('broadcastHud').innerHTML,lanes=get('broadcastMatchups').innerHTML;
   assert(hud.includes('DREAM TEAM')&&hud.includes('2026 G2'));
   assert.equal(hud.indexOf('DREAM TEAM')>hud.indexOf('2026 G2'),blue===1);
-  assert(hud.includes('BO3 · '+(blue?'1 : 0':'0 : 1')));
+  const series=get('rtgSeries62').innerHTML;
+  assert.equal(get('matchTitle').textContent,'First Stand · DREAM TEAM vs 2026 G2');
+  assert(series.indexOf('DREAM TEAM')<series.indexOf('<strong>0 : 1</strong>'));
+  assert(series.indexOf('<strong>0 : 1</strong>')<series.indexOf('2026 G2'));
+  assert(!/blue63|red63|규칙/.test(series));
+  assert.equal((series.match(/class="won32"/g)||[]).length,1);
+  assert.equal((series.match(/<i[ >]/g)||[]).length,4);
+  assert(hud.includes('GAME 2')&&!hud.includes('BO3 · '));
   assert(hud.includes('<b>'+(blue?9:1)+'</b><span>'+(blue?'26.9':'24.2')+'K G</span>'));
   assert.equal(lanes.indexOf('Smeb')>lanes.indexOf('BrokenBlade'),blue===1);
   assert(lanes.includes(blue?'-868G':'+868G'));
@@ -158,6 +167,13 @@ console.log('Balance24: 1,000 seeded markets, pressure hierarchy, roles, and sav
   assert.equal(get('chart').innerHTML.at(-1),view.gap(game.gold));
   assert.equal(JSON.stringify(game),before);
  }
+ run.bo=5;run.score=[1,0];game.blueTeam63=1;
+ draw(game,{choice63:{blue:1,first:0}},run,get);
+ const series=get('rtgSeries62').innerHTML;
+ assert(series.includes('<strong>1 : 0</strong>'));
+ assert.equal((series.match(/<i[ >]/g)||[]).length,6);
+ assert(series.indexOf('won32')<series.indexOf('<strong>'));
+ assert(!s.includes('rtgPhotoBuild20'));
  console.log('Blue-left and red-right HUD, matchups, series score and gold chart verified.');
 }
 
@@ -179,3 +195,42 @@ console.log('Balance24: 1,000 seeded markets, pressure hierarchy, roles, and sav
  }
  console.log('Coach condition, draft difficulty and legacy picks verified.');
 }
+
+// Run the shipped review and commit functions with a controlled confirm dialog.
+(async function testTransfers(){
+ const part=(from,to)=>{
+  const start=s.indexOf(from),end=s.indexOf(to,start);
+  assert(start>=0&&end>start,from);return s.slice(start,end);
+ };
+ const market=part('function marketOpen32()', 'function coachOVR32(');
+ const projection=part('function transferProjection32(', 'window.transferCandidates60=');
+ const review=part('window.reviewTransfer32=', 'transferValid=function(p,m)');
+ const commit=part('window.commitTransfer60=', '// Automatic play yields');
+ const fixture=new Function('assert',`return async function(){
+  const window={},run={},S={pendingTransfer:true,transferUsed:false},ROLES=['TOP'];
+  const old={name:'Siwoo',year:2026,team:'DK',rating:85,price:9,role:0};
+  const candidate={name:'Doran',year:2023,team:'GEN',rating:86,price:8,role:0};
+  const roster=[old],transfer={old,m:'replace',ps:[candidate]},recruited=new Set();
+  const SY08={calc:ps=>({total:ps[0]===old?1.25:.75})},id=p=>p.name;
+  const playerCap07=()=>48,total=ps=>39+ps[0].price,transferValid=()=>true;
+  const persist=()=>{},dialog={open:true,close(){this.open=false}},$=()=>dialog;
+  let answer=false,cash=0,builds=0;
+  const buildChoices=()=>builds++,ask73=async (title,body)=>{
+   assert(body.includes('2026 DK · Siwoo → 2023 GEN · Doran'));return answer;
+  };
+  ${market}
+  ${projection}
+  ${commit}
+  const commitTransfer60=window.commitTransfer60;
+  ${review}
+  assert.deepEqual(transferProjection32(old,candidate),{ovr:1,left:1,synergy:-.5});
+  await window.reviewTransfer32(0);
+  assert.equal(roster[0],old);assert(S.pendingTransfer&&!S.transferUsed&&dialog.open);
+  answer=true;
+  await Promise.all([window.reviewTransfer32(0),window.reviewTransfer32(0)]);
+  assert.equal(roster[0],candidate);assert(!S.pendingTransfer&&S.transferUsed&&!dialog.open);
+  assert.equal(cash,1);assert.equal(builds,1);
+ }`)(assert);
+ await fixture();
+ console.log('Transfer comparison, cancellation and a single confirmed swap verified.');
+})().catch(e=>{console.error(e);process.exitCode=1});
